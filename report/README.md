@@ -2,7 +2,7 @@
 
 - Cover
 - Research questions
-- About the data
+- [About the data](about-the-data.md) · [Cleaning report](../exercises/04-cleaning-report.md)
 - [Sources and licences](sources-and-licences.md) · [Chart credit examples](../data/README.md#chart-credits-for-the-report)
 - Methodology
 - Findings
