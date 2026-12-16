@@ -1,0 +1,4 @@
+# Preserve Eurostat responses byte for byte, including CSV line endings.
+data/raw/eurostat/20??-??-??/*.csv -text
+data/raw/eurostat/20??-??-??/*.xml -text
+data/raw/eurostat/20??-??-??/*.htm -text
