@@ -1,0 +1,132 @@
+{
+  "provider": "Eurostat",
+  "opensdmx": "0.35.0",
+  "files": {
+    "tour_occ_nin2m_dataflow.xml": {
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/sdmx/2.1/dataflow/ESTAT/TOUR_OCC_NIN2M",
+      "retrieved_utc": "2026-12-16T15:02:37.043384+00:00",
+      "sha256": "e4c7df0da7b4e9bb3c1dab7ca200aa5a186b006500fae42690f53df314a5e3db"
+    },
+    "tour_occ_nin2m_datastructure.xml": {
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/sdmx/2.1/datastructure/ESTAT/TOUR_OCC_NIN2M",
+      "retrieved_utc": "2026-12-16T15:02:37.425957+00:00",
+      "sha256": "e4533c3ce3d7c1fa7661d93c776faa85f85c63ec1e6402913d57126a157c89e1"
+    },
+    "tour_occ_nin2m.csv": {
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/sdmx/2.1/data/TOUR_OCC_NIN2M/A.DOM+FOR+TOTAL.I551-I553.M01+M02+M03+M04+M05+M06+M07+M08+M09+M10+M11+M12.NR.ITC1+ITC2+ITC3+ITC4+ITF1+ITF2+ITF3+ITF4+ITF5+ITF6+ITG1+ITG2+ITH1+ITH2+ITH3+ITH4+ITH5+ITI1+ITI2+ITI3+ITI4?format=SDMX-CSV&startPeriod=2020&endPeriod=2025",
+      "retrieved_utc": "2026-12-16T15:02:39.031777+00:00",
+      "sha256": "d431810d7d51698b9927e1c5daabdfa3e46489310f7e459abfdab283986f6547"
+    },
+    "tour_occ_nim_dataflow.xml": {
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/sdmx/2.1/dataflow/ESTAT/TOUR_OCC_NIM",
+      "retrieved_utc": "2026-12-16T15:02:39.180711+00:00",
+      "sha256": "7c898775ca7987c6244ae42c9dff69c99a35837dbc3f1424534d5448c3deae39"
+    },
+    "tour_occ_nim_datastructure.xml": {
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/sdmx/2.1/datastructure/ESTAT/TOUR_OCC_NIM",
+      "retrieved_utc": "2026-12-16T15:02:39.736978+00:00",
+      "sha256": "311a683de29bd488a09287453860b2fa465d6edfaea8f35bef9124064932644d"
+    },
+    "tour_occ_nim.csv": {
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/sdmx/2.1/data/TOUR_OCC_NIM/M.DOM+FOR+TOTAL.NR.I551-I553.IT?format=SDMX-CSV&startPeriod=2020-01&endPeriod=2025-12",
+      "retrieved_utc": "2026-12-16T15:02:40.962818+00:00",
+      "sha256": "ac4b073285282405b35618f1966e48e9a8eaad882932f162a97f983e26b94266"
+    },
+    "tour_occ_esms.htm": {
+      "url": "https://ec.europa.eu/eurostat/cache/metadata/en/tour_occ_esms.htm",
+      "retrieved_utc": "2026-12-16T15:03:39.776242+00:00",
+      "sha256": "3086810a953717fa03f85980d8f19e01f7a483a06c84109927e2569bfbad8595"
+    }
+  },
+  "queries": {
+    "TOUR_OCC_NIN2M": [
+      {
+        "c_resid": [
+          "DOM",
+          "FOR",
+          "TOTAL"
+        ],
+        "unit": "NR",
+        "nace_r2": "I551-I553",
+        "freq": "A",
+        "geo": [
+          "ITC1",
+          "ITC2",
+          "ITC3",
+          "ITC4",
+          "ITF1",
+          "ITF2",
+          "ITF3",
+          "ITF4",
+          "ITF5",
+          "ITF6",
+          "ITG1",
+          "ITG2",
+          "ITH1",
+          "ITH2",
+          "ITH3",
+          "ITH4",
+          "ITH5",
+          "ITI1",
+          "ITI2",
+          "ITI3",
+          "ITI4"
+        ],
+        "month": [
+          "M01",
+          "M02",
+          "M03",
+          "M04",
+          "M05",
+          "M06",
+          "M07",
+          "M08",
+          "M09",
+          "M10",
+          "M11",
+          "M12"
+        ]
+      },
+      "2020",
+      "2025"
+    ],
+    "TOUR_OCC_NIM": [
+      {
+        "c_resid": [
+          "DOM",
+          "FOR",
+          "TOTAL"
+        ],
+        "unit": "NR",
+        "nace_r2": "I551-I553",
+        "freq": "M",
+        "geo": "IT"
+      },
+      "2020-01",
+      "2025-12"
+    ]
+  },
+  "regional_geo_constraints": {
+    "ITC1": "Piemonte",
+    "ITC2": "Valle d’Aosta/Vallée d’Aoste",
+    "ITC3": "Liguria",
+    "ITC4": "Lombardia",
+    "ITF1": "Abruzzo",
+    "ITF2": "Molise",
+    "ITF3": "Campania",
+    "ITF4": "Puglia",
+    "ITF5": "Basilicata",
+    "ITF6": "Calabria",
+    "ITG1": "Sicilia",
+    "ITG2": "Sardegna",
+    "ITH1": "Provincia Autonoma di Bolzano/Bozen",
+    "ITH2": "Provincia Autonoma di Trento",
+    "ITH3": "Veneto",
+    "ITH4": "Friuli-Venezia Giulia",
+    "ITH5": "Emilia-Romagna",
+    "ITI1": "Toscana",
+    "ITI2": "Umbria",
+    "ITI3": "Marche",
+    "ITI4": "Lazio"
+  }
+}
