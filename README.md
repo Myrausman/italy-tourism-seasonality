@@ -2,7 +2,7 @@
 
 Individual Data Visualization project · MSc in Data Science · University of Milano-Bicocca · 2026/27
 
-**Current stage** — [Exercises 1–3](exercises/README.md) are complete under the available instructions. Both Eurostat tables were downloaded and checked for coverage on 16 December 2026. Independent verification is pending.
+**Current stage** — [Exercises 1–3](exercises/README.md) are complete under the available instructions. The [initial exploration notebook](notebooks/01_initial_exploration.ipynb) profiles all four raw datasets separately. Cleaning and seasonality analysis have not started. Independent verification is pending.
 
 ## Current research questions
 
@@ -11,7 +11,7 @@ Individual Data Visualization project · MSc in Data Science · University of Mi
 3. How did winter tourism evolve nationally and regionally from 2020 to 2025, in nights and as a share of annual nights?
 4. Which regions have the most evenly distributed overnight stays throughout the year?
 
-The coastal comparison group, winter definition and measure of monthly variation remain open. The two Eurostat tables preserve domestic, foreign and total stays separately.
+The [indicator comparison](docs/indicator-options.md) outlines possible measures and COVID sensitivity checks. The coastal comparison group, winter definition and measure of monthly variation remain open. The two Eurostat tables preserve domestic, foreign and total stays separately.
 
 ## Repository guide
 
@@ -24,10 +24,25 @@ The coastal comparison group, winter definition and measure of monthly variation
 | [Notebooks](notebooks/) | Ordered Python, pandas and Jupyter workflows for quality checks, cleaning and analysis |
 | [Processed data](data/processed/) | Reproducible outputs, including the table behind each chart |
 | [Visualizations](visualizations/) | Editable chart files or code references and exported graphics |
-| [Report](report/README.md) | PDF outline and submission checks |
+| [Report](report/README.md) | PDF outline, [About the data](report/about-the-data.md) and submission checks |
 | [AI log](ai/README.md) | Actual interactions, verification and conversation records for Appendix A |
 
-## Method and reproduction
+## Initial exploration
+
+Open [01 · Initial exploration](notebooks/01_initial_exploration.ipynb) to review saved outputs. Sections 1–2 explore the Eurostat regional and national tables. Section 3 checks numeric completeness, residence totals and agreement between the regional and national figures. Sections 4–5 explore Lombardia and Piemonte from CKAN. Section 6 compares all four files. All four archived CSVs are read locally. The notebook keeps the original years, labels, codes and flags.
+
+Tested with Python 3.13.9, pandas 3.1.2 and JupyterLab 4.7.0. From the repository root, create a local environment once, then start JupyterLab.
+
+```bash
+python3 -m venv .venv
+source .venv/bin/activate
+python -m pip install pandas==3.1.2 jupyterlab==4.7.0
+jupyter lab notebooks/01_initial_exploration.ipynb
+```
+
+For later sessions, activate the environment and run the last command. Select **Restart Kernel and Run All Cells** to reproduce the tables. No data downloads are needed.
+
+## Source checks
 
 Run `python3 scripts/validate_eurostat.py` to check the archived Eurostat snapshot offline. The [OpenSDMX guide](exercises/03-opensdmx.md) explains how to download a fresh copy and reproduce the checks.
 
