@@ -1,2 +1,40 @@
-# italy-tourism-seasonality
-Exploring regional tourism patterns, seasonal dependence and tourism trends across Italy (2020–2025). Individual Data Visualization project at the University of Milano-Bicocca.
+# Beyond Summer: Visualizing Tourism Seasonality Across Italian Regions (2020–2025)
+
+Individual Data Visualization project · MSc in Data Science · University of Milano-Bicocca · 2026/27
+
+**Current stage** — [Exercises 1–3](exercises/README.md) are complete under the available instructions. Both Eurostat tables were downloaded and checked for coverage on 16 December 2026. Independent verification is pending.
+
+## Current research questions
+
+1. Which Italian NUTS 2 regions depend most on summer tourism, measured by the share of annual overnight stays in June–August?
+2. How do Lombardy’s monthly shares of annual overnight stays compare with those of selected coastal regions?
+3. How did winter tourism evolve nationally and regionally from 2020 to 2025, in nights and as a share of annual nights?
+4. Which regions have the most evenly distributed overnight stays throughout the year?
+
+The coastal comparison group, winter definition and measure of monthly variation remain open. The two Eurostat tables preserve domestic, foreign and total stays separately.
+
+## Repository guide
+
+| Location | Purpose |
+| --- | --- |
+| [Roadmap](docs/roadmap.md) | Stages, methodological choices and checks |
+| [Exercise tracker](exercises/README.md) | Status and links to evidence |
+| [Source register](data/README.md) | Provenance, terms of use and acquisition instructions |
+| [Raw data](data/raw/) | Unchanged originals where redistribution is permitted |
+| [Notebooks](notebooks/) | Ordered Python, pandas and Jupyter workflows for quality checks, cleaning and analysis |
+| [Processed data](data/processed/) | Reproducible outputs, including the table behind each chart |
+| [Visualizations](visualizations/) | Editable chart files or code references and exported graphics |
+| [Report](report/README.md) | PDF outline and submission checks |
+| [AI log](ai/README.md) | Actual interactions, verification and conversation records for Appendix A |
+
+## Method and reproduction
+
+Run `python3 scripts/validate_eurostat.py` to check the archived Eurostat snapshot offline. The [OpenSDMX guide](exercises/03-opensdmx.md) explains how to download a fresh copy and reproduce the checks.
+
+Run `python3 exercises/check_ckan.py` from the repository root to reproduce the preliminary [coverage checks](data/README.md). No seasonality analysis has been run. The [roadmap](docs/roadmap.md) identifies the decisions to make before calculating indicators. As notebooks are added, record the tested Python and package versions, download steps, execution order and expected outputs here. Each chart should be traceable from its plotted table through the notebook to the original observations.
+
+## Sources and licences
+
+The [source register](data/README.md) links the Eurostat tables retrieved with OpenSDMX and the regional datasets found through CKAN to their respective reuse terms and chart credits.
+
+**Proposed licence for the original report and visualizations** — [Creative Commons Attribution 4.0 International](https://creativecommons.org/licenses/by/4.0/). This would allow sharing and adaptation, including commercial reuse, with attribution. The author has yet to adopt a licence. The proposal excludes third-party data, software and project code.
