@@ -10,10 +10,6 @@ Track evidence separately in the [exercise tracker](../exercises/README.md). The
 6. **Test and communicate (7, 9, 10, 11).** Compare tools on the same small table. Use at least two visualization tools in the project. Choose an audience and message, make an alternative output and check accessibility. Record changes made after testing.
 7. **Prepare the [PDF](../report/README.md).** Rerun from the original inputs, check a reported number by hand, open the evidence links and rehearse explaining choices and limitations without AI.
 
-## Decisions for the data review
+## Measurement decisions
 
-- **Measure.** Arrivals count trips to accommodation establishments differently from nights spent. A longer stay can increase nights without increasing arrivals. Check the publisher's definitions before choosing.
-- **Summer dependence.** A seasonal share could compare regions of different sizes. Agree on the months and denominator first. A missing month could distort the share.
-- **Winter growth.** Volume and share answer different questions. Decide how to label a winter spanning two calendar years and how to handle incomplete winters at the endpoints.
-- **Consistency.** Compare full monthly profiles before choosing a summary measure. A low summer share could also indicate a sharp winter peak.
-- **Visitor origin and time.** Check whether origin refers to residence or citizenship. Examine whether the pandemic years affect the interpretation of changes over time.
+See the [indicator notes](indicator-options.md) for the agreed periods, coastal cases, winter definition and measure of evenness. Winter shares use July–June. Summer shares, monthly profiles and evenness use January–December. The choice of multi-year summaries remains open.
