@@ -2,16 +2,16 @@
 
 Individual Data Visualization project · MSc in Data Science · University of Milano-Bicocca · 2026/27
 
-**Current stage** — [Exercises 1–3](exercises/README.md) are complete under the available instructions. The [initial exploration notebook](notebooks/01_initial_exploration.ipynb) profiles all four raw datasets separately. Cleaning and seasonality analysis have not started. Independent verification is pending.
+**Current stage** — [Exercises 1–3](exercises/README.md) are complete under the available instructions. The [initial exploration notebook](notebooks/01_initial_exploration.ipynb) profiles all four raw datasets separately. I am working through [Exercise 4](exercises/04-cleaning-report.md). The existing working copies and indicators are preliminary. No charts or trend interpretations have been produced.
 
 ## Current research questions
 
 1. Which Italian NUTS 2 regions depend most on summer tourism, measured by the share of annual overnight stays in June–August?
-2. How do Lombardy’s monthly shares of annual overnight stays compare with those of selected coastal regions?
-3. How did winter tourism evolve nationally and regionally from 2020 to 2025, in nights and as a share of annual nights?
-4. Which regions have the most evenly distributed overnight stays throughout the year?
+2. How do Lombardy’s monthly shares of annual overnight stays compare with those of Liguria and Puglia?
+3. How did winter tourism evolve nationally and regionally from winter 2020/21 to winter 2024/25, in nights and as a share of annual nights?
+4. Which regions have the lowest annual coefficient of variation (CV) across the twelve monthly overnight-stay totals?
 
-The [indicator comparison](docs/indicator-options.md) outlines possible measures and COVID sensitivity checks. The coastal comparison group, winter definition and measure of monthly variation remain open. The two Eurostat tables preserve domestic, foreign and total stays separately.
+The [measurement decisions](docs/indicator-options.md) cover 2020–2025 with a separate 2022–2025 comparison. RQ3 uses complete December–February seasons, giving five winters in the full period and three in the shorter period. Winter shares use July–June totals. Summer shares, monthly profiles and the annual CV use January–December.
 
 ## Repository guide
 
@@ -21,6 +21,7 @@ The [indicator comparison](docs/indicator-options.md) outlines possible measures
 | [Exercise tracker](exercises/README.md) | Status and links to evidence |
 | [Source register](data/README.md) | Provenance, terms of use and acquisition instructions |
 | [Raw data](data/raw/) | Unchanged originals where redistribution is permitted |
+| [Cleaned data](data/cleaned/) | Earlier trial copies, pending replacement |
 | [Notebooks](notebooks/) | Ordered Python, pandas and Jupyter workflows for quality checks, cleaning and analysis |
 | [Processed data](data/processed/) | Reproducible outputs, including the table behind each chart |
 | [Visualizations](visualizations/) | Editable chart files or code references and exported graphics |
@@ -42,11 +43,15 @@ jupyter lab notebooks/01_initial_exploration.ipynb
 
 For later sessions, activate the environment and run the last command. Select **Restart Kernel and Run All Cells** to reproduce the tables. No data downloads are needed.
 
+## Cleaning in progress
+
+Start from the original CSVs in [data/raw](data/raw/). The [working notebook](notebooks/02a_cleaning.ipynb) is being revised one dataset at a time. The existing [indicator tables](data/processed/README.md) will need to be regenerated and checked after cleaning decisions are finalized.
+
 ## Source checks
 
 Run `python3 scripts/validate_eurostat.py` to check the archived Eurostat snapshot offline. The [OpenSDMX guide](exercises/03-opensdmx.md) explains how to download a fresh copy and reproduce the checks.
 
-Run `python3 exercises/check_ckan.py` from the repository root to reproduce the preliminary [coverage checks](data/README.md). No seasonality analysis has been run. The [roadmap](docs/roadmap.md) identifies the decisions to make before calculating indicators. As notebooks are added, record the tested Python and package versions, download steps, execution order and expected outputs here. Each chart should be traceable from its plotted table through the notebook to the original observations.
+Run `python3 exercises/check_ckan.py` from the repository root to reproduce the preliminary [coverage checks](data/README.md). The CKAN files remain supplementary and do not enter these indicators.
 
 ## Sources and licences
 
