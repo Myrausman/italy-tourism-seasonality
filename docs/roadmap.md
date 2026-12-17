@@ -10,6 +10,20 @@ Track evidence separately in the [exercise tracker](../exercises/README.md). The
 6. **Test and communicate (7, 9, 10, 11).** Compare tools on the same small table. Use at least two visualization tools in the project. Choose an audience and message, make an alternative output and check accessibility. Record changes made after testing.
 7. **Prepare the [PDF](../report/README.md).** Rerun from the original inputs, check a reported number by hand, open the evidence links and rehearse explaining choices and limitations without AI.
 
+## Cleaning notebooks
+
+Maira will clean each dataset separately. The proposed filenames follow the exploration order. The existing local draft `02a_cleaning.ipynb` still contains material from several sources.
+
+| Planned notebook under `notebooks/` | Original file |
+| --- | --- |
+| `02a_clean_eurostat_regional.ipynb` | `tour_occ_nin2m.csv` |
+| `02b_clean_eurostat_national.ipynb` | `tour_occ_nim.csv` |
+| `02c_clean_istat_arrivals.ipynb` | `arrivals.csv` |
+| `02d_clean_lombardia.ipynb` | `lombardia.csv` |
+| `02e_clean_piemonte.ipynb` | `piemonte.csv` |
+
+Each notebook should run independently from its [original input](data-trail.md). Keep cross-source joins for integration. Record checks and any changes in the [Exercise 4 log](../exercises/04-cleaning-report.md).
+
 ## Measurement decisions
 
 See the [indicator notes](indicator-options.md) for the agreed periods, coastal cases, winter definition and measure of evenness. Winter shares use July–June. Summer shares, monthly profiles and evenness use January–December. The choice of multi-year summaries remains open.

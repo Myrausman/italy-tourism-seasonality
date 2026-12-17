@@ -16,7 +16,7 @@ The section numbers refer to the [exploration notebook](../notebooks/01_initial_
 
 ## From inspection to analysis
 
-1. **Cleaning.** Work through each source separately in the local draft `notebooks/02a_cleaning.ipynb`. Record decisions, affected rows and file versions in the [Exercise 4 log](../exercises/04-cleaning-report.md). The earlier trial files in `data/cleaned/` are excluded from final use.
+1. **Cleaning.** Start each [dataset’s cleaning notebook](roadmap.md#cleaning-notebooks) from its original file above. Record decisions, affected rows and file versions in the [Exercise 4 log](../exercises/04-cleaning-report.md). The earlier trial files in `data/cleaned/` are excluded from final use.
 2. **Integration, proposed for Exercise 6.** Match ISTAT arrivals to Eurostat regional nights using a common area code and year-month. Require one row per key on each side after selecting the comparable totals. Record unmatched keys and counts before and after the join. Keep both original codes.
 3. **Analysis.** The local draft `notebooks/02_indicators.ipynb` calculates indicators. Regenerate and verify the tables after cleaning. Use published `c_resid=TOTAL`, `unit=NR`, `nace_r2=I551-I553` and nights in `OBS_VALUE`. Preserve flags and check for missing or duplicate months before calculating.
 4. **Visualisation.** Link each chart to its checked table and question when it exists.

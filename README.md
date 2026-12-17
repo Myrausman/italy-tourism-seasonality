@@ -56,7 +56,7 @@ For later sessions, activate the environment and run the last command. Select **
 
 ## Cleaning in progress
 
-Start from the original CSVs in [data/raw](data/raw/). The local draft `notebooks/02a_cleaning.ipynb` is being revised one dataset at a time. The preliminary [indicator tables described here](docs/data-trail.md) will need to be regenerated and checked after cleaning decisions are finalized.
+Start from the original CSVs in [data/raw](data/raw/). Each dataset will have its own [cleaning notebook](docs/roadmap.md#cleaning-notebooks) and an entry in the shared [Exercise 4 log](exercises/04-cleaning-report.md). The preliminary [indicator tables described here](docs/data-trail.md) will need to be regenerated and checked after cleaning decisions are finalized.
 
 ## Source checks
 
