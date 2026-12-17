@@ -1,0 +1,56 @@
+{
+  "provider": "ISTAT",
+  "opensdmx": "0.35.0",
+  "flow": "122_54_DF_DCSC_TUR_3",
+  "filters": {
+    "FREQ": "M",
+    "REF_AREA": [
+      "ITC1",
+      "ITC2",
+      "ITC3",
+      "ITC4",
+      "ITD1",
+      "ITD2",
+      "ITD3",
+      "ITD4",
+      "ITD5",
+      "ITE1",
+      "ITE2",
+      "ITE3",
+      "ITE4",
+      "ITF1",
+      "ITF2",
+      "ITF3",
+      "ITF4",
+      "ITF5",
+      "ITF6",
+      "ITG1",
+      "ITG2"
+    ],
+    "DATA_TYPE": "AR",
+    "ADJUSTMENT": "N",
+    "TYPE_ACCOMMODATION": "ALL",
+    "ECON_ACTIVITY_NACE_2007": "551_553",
+    "COUNTRY_RES_GUESTS": [
+      "IT",
+      "WRL_X_ITA",
+      "WORLD"
+    ],
+    "LOCALITY_TYPE": "ALL",
+    "URBANIZ_DEGREE": "ALL",
+    "COASTAL_AREA": "ALL",
+    "SIZE_BY_NUMBER_ROOMS": "TOT"
+  },
+  "files": {
+    "metadata.xml": {
+      "url": "https://esploradati.istat.it/SDMXWS/rest/dataflow/IT1/122_54_DF_DCSC_TUR_3/1.0?references=all",
+      "retrieved_utc": "2026-12-17T14:44:05.117504+00:00",
+      "sha256": "5f9f28bb7e1b02e051528f87b51d6d4d6f6f8185e3710ef67da0f14a819bdf15"
+    },
+    "arrivals.csv": {
+      "url": "https://esploradati.istat.it/SDMXWS/rest/data/IT1,122_54_DF_DCSC_TUR_3,1.0/M.ITC1+ITC2+ITC3+ITC4+ITD1+ITD2+ITD3+ITD4+ITD5+ITE1+ITE2+ITE3+ITE4+ITF1+ITF2+ITF3+ITF4+ITF5+ITF6+ITG1+ITG2.AR.N.ALL.551_553.IT+WRL_X_ITA+WORLD.ALL.ALL.ALL.TOT?startPeriod=2020-01&endPeriod=2025-12&format=csv",
+      "retrieved_utc": "2026-12-17T14:44:32.809052+00:00",
+      "sha256": "10a0366bdd0d9c102dfbb08d0b30418ccc7fbfb83d73d396643c42ae4d9de705"
+    }
+  }
+}
