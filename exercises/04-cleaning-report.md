@@ -5,7 +5,7 @@
 **Name:** Maira Usman  
 **Project:** Beyond Summer: Visualizing Tourism Seasonality Across Italian Regions (2020–2025)
 
-**Cleaning plan · In progress** · 16 December 2026
+**Cleaning plan · In progress** · Updated 17 December 2026
 
 [Exercise instructions](https://elearning.unimib.it/mod/page/view.php?id=1727294) · [Module 5 templates](https://elearning.unimib.it/mod/page/view.php?id=1727291)
 
@@ -19,12 +19,15 @@ I chose Eurostat because it covers all 21 Italian NUTS 2 regions and Italy as a 
 | --- | --- | ---: | ---: |
 | [Eurostat regional](../data/raw/eurostat/2026-12-16/tour_occ_nin2m.csv) | 21 regions, 2020–2025 | 4,536 | 12 |
 | [Eurostat national](../data/raw/eurostat/2026-12-16/tour_occ_nim.csv) | Italy, 2020–2025 | 216 | 11 |
+| [ISTAT arrivals](../data/raw/istat/2026-12-17/arrivals.csv) | 21 areas, 2020–2025 | 4,536 | 30 |
 | [Regione Lombardia](../data/raw/ckan/lombardia.csv) | 12 provinces, 2019–2025 | 75,172 | 10 |
 | [Regione Piemonte](../data/raw/ckan/piemonte.csv) | 8 provinces, 2020–2023 | 384 | 20 |
 
 ### Initial inspection
 
-The [inspection script](check_ex04.py) randomly selected five complete rows per file and checked all rows for missing values and duplicates. The [exploration notebook](../notebooks/01_initial_exploration.ipynb) shows the results in more detail.
+The [inspection script](check_ex04.py) randomly selected five complete rows from each of the four original files and checked all rows for missing values and duplicates. The [exploration notebook](../notebooks/01_initial_exploration.ipynb) shows the results in more detail.
+
+ISTAT was added later. Section 4 of the notebook covers its columns and codes. The [ISTAT checks](../exercises/03-opensdmx.md#istat-arrivals-for-q1) cover all arrival counts. Random sampling of ISTAT rows is still pending.
 
 **The Eurostat files have no missing overnight counts or duplicate records.** The main checks are to read the dates correctly and avoid counting the same nights twice.
 
@@ -41,11 +44,11 @@ The [inspection script](check_ex04.py) randomly selected five complete rows per 
 | Piemonte uses both `001` and `ITC11` for Torino. | **7. Disambiguation** — Keep both codes as text to preserve leading zeros. | Medium |
 | No duplicates were found in the four original files. | **8. Duplicates** — Check again after any changes and review matching rows before removal. | Low |
 
-The [preliminary indicators](../notebooks/02_indicators.ipynb) were calculated before this plan. No original records have been changed.
+The [preliminary indicators](../docs/data-trail.md) were calculated before this plan. No original records have been changed.
 
 ## 2. Cleaning log
 
-[Working notebook](../notebooks/02a_cleaning.ipynb) · Record each decision here after checking its effect.
+Local working notebook `notebooks/02a_cleaning.ipynb` · Record each decision here after checking its effect.
 
 | Step | What changed and why | Rows or cells affected | File version (before → after) |
 | --- | --- | --- | --- |

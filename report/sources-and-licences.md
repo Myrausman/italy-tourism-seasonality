@@ -1,6 +1,6 @@
 # Sources and licences
 
-All four sources were accessed on 16 December 2026. OpenSDMX 0.35.0 retrieved the two Eurostat tables. The CKAN MCP search identified the two regional datasets archived for Exercise 2.
+Sources 1–4 were accessed on 16 December 2026 and source 5 on 17 December 2026. OpenSDMX 0.35.0 retrieved the two Eurostat tables. The CKAN MCP search identified the two regional datasets archived for Exercise 2.
 
 ## Eurostat data for the regional and national comparisons
 
@@ -45,3 +45,17 @@ All four sources were accessed on 16 December 2026. OpenSDMX 0.35.0 retrieved th
 **Terms of use:** The CSV may be redistributed in the repository and adapted into charts. Credit Regione Piemonte, link the dataset and licence, and identify any changes. · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) · [Catalogue terms](https://www.dati.gov.it/note-legali)
 
 **Written permission:** Not needed for this use under CC BY 4.0.
+
+## ISTAT arrivals for the summer comparison
+
+### Source 5 · Monthly guest arrivals by accommodation type
+
+**Published by** Istituto Nazionale di Statistica (ISTAT) · [Survey page](https://www.istat.it/informazioni-sulla-rilevazione/movimento-dei-clienti-negli-esercizi-ricettivi/) · [Selected data (CSV)](https://esploradati.istat.it/SDMXWS/rest/data/IT1,122_54_DF_DCSC_TUR_3,1.0/M.ITC1+ITC2+ITC3+ITC4+ITD1+ITD2+ITD3+ITD4+ITD5+ITE1+ITE2+ITE3+ITE4+ITF1+ITF2+ITF3+ITF4+ITF5+ITF6+ITG1+ITG2.AR.N.ALL.551_553.IT+WRL_X_ITA+WORLD.ALL.ALL.ALL.TOT?startPeriod=2020-01&endPeriod=2025-12&format=csv) · Flow `122_54_DF_DCSC_TUR_3`, version 1.0, retrieved 17 December 2026 with OpenSDMX 0.35.0.
+
+**Licence** · [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/). [ISTAT Open Data](https://www.istat.it/dati/open-data/) covers the dissemination databases.
+
+**Terms of use** · [ISTAT’s legal notice](https://www.istat.it/note-legali/) permits redistribution in the repository and adaptation for charts. Credit ISTAT, link the licence and identify changes. Avoid implying endorsement or imposing additional restrictions.
+
+**Written permission** · No separate permission is needed for these uses under CC BY 4.0.
+
+[Archived ISTAT files](../data/raw/istat/2026-12-17/) · [Source register and chart credits](../data/README.md#chart-credits-for-the-report)

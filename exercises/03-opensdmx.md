@@ -61,3 +61,20 @@ The two CSVs report different release dates in the `LAST UPDATE` column, 20 Octo
 In the two browser links above, match the unit, accommodation category and residence filters. Compare a regional row such as `ITC4`, `2020`, `M01`, `DOM` and a national row such as `IT`, `2025-12`, `FOR` to the corresponding CSV values and flags. Record the date, selections and any differences in the [AI log](../ai/README.md). Check for a newer Eurostat release if a value differs.
 
 See the [source register](../data/README.md) for attribution and reuse terms.
+
+## ISTAT arrivals for Q1
+
+On 17 December 2026 OpenSDMX 0.35.0 retrieved [monthly guest arrivals](../data/raw/istat/2026-12-17/arrivals.csv) from ISTAT flow `122_54_DF_DCSC_TUR_3` (IT1, version 1.0). The [download script](../scripts/download_istat.py) selects provider `istat`, checks the dimension order in the [structure and code lists](../data/raw/istat/2026-12-17/metadata.xml), builds the key with `make_url_key` and uses `sdmx_request` to preserve the original response. The [manifest](../data/raw/istat/2026-12-17/manifest.json) records filters, URLs, UTC times and SHA-256 checksums.
+
+The request selects monthly unadjusted arrivals (`AR`) in accommodation group `551_553` across 21 areas, January 2020 through December 2025. In `COUNTRY_RES_GUESTS`, `IT` means residents of Italy, `WRL_X_ITA` residents abroad and `WORLD` all origins. Use only `WORLD` for Q1. Keep the original ISTAT codes until [geographical alignment](../docs/data-trail.md#istat-arrivals-for-q1).
+
+The [offline check](../scripts/validate_istat.py) found 4,536 observations, one per area, month and residence category. All counts were present and numeric. All 1,512 residence sums matched the published totals. All `OBS_STATUS` fields were blank. Independent student review remains pending.
+
+Run the offline check from the repository root with `python3 scripts/validate_istat.py`. To retrieve and check a fresh copy, use an unused folder. These commands require uv for the download.
+
+```bash
+uv run scripts/download_istat.py --out /tmp/istat-arrivals-repeat
+python3 scripts/validate_istat.py /tmp/istat-arrivals-repeat
+```
+
+Without `--out`, the download uses the current UTC date under `data/raw/istat/` and refuses to replace an existing folder.
