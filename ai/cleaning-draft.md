@@ -4,7 +4,7 @@ Codex generated and ran this trial. The student chose to redo the cleaning indep
 
 ## Trial log
 
-[Original CSVs (v1)](../data/raw/) → [Working copies (v2)](../data/cleaned/)
+[Original CSVs (v1)](../data/raw/) → Working copies (v2) (local trial `data/cleaned/`)
 
 All steps are reversible. The notebook keeps every original column and writes one working copy per file after the checks pass.
 
@@ -25,10 +25,10 @@ All steps are reversible. The notebook keeps every original column and writes on
 
 | File | Rows before → after | Columns before → after | Missing counts before → after | Duplicate keys before → after |
 | --- | ---: | ---: | ---: | ---: |
-| [Eurostat regional](../data/cleaned/tour_occ_nin2m.csv) | 4,536 → 4,536 | 12 → 13 | 0 → 0 | 0 → 0 |
-| [Eurostat national](../data/cleaned/tour_occ_nim.csv) | 216 → 216 | 11 → 12 | 0 → 0 | 0 → 0 |
-| [Lombardia](../data/cleaned/lombardia.csv) | 75,172 → 75,172 | 10 → 12 | 0 → 0 | 0 → 0 |
-| [Piemonte](../data/cleaned/piemonte.csv) | 384 → 384 | 20 → 21 | 0 → 0 | 0 → 0 |
+| Eurostat regional (local trial `data/cleaned/tour_occ_nin2m.csv`) | 4,536 → 4,536 | 12 → 13 | 0 → 0 | 0 → 0 |
+| Eurostat national (local trial `data/cleaned/tour_occ_nim.csv`) | 216 → 216 | 11 → 12 | 0 → 0 | 0 → 0 |
+| Lombardia (local trial `data/cleaned/lombardia.csv`) | 75,172 → 75,172 | 10 → 12 | 0 → 0 | 0 → 0 |
+| Piemonte (local trial `data/cleaned/piemonte.csv`) | 384 → 384 | 20 → 21 | 0 → 0 | 0 → 0 |
 
 Lombardia has 14 original province labels and 12 standardized labels. The notebook compared every original field after export and repeated the check on five random rows per file. For a manual check, compare Lombardia indices 7308, 49099 and 60445, one per spelling. The four indicator files were identical after recalculation from the cleaned Eurostat copies.
 
