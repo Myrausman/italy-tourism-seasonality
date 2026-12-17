@@ -1,6 +1,6 @@
 # From the original files to the report
 
-Use this page for the methodology section. The [source register](../data/README.md) records publishers, dates, terms and download instructions. All five originals stay unchanged. Cleaning is in progress.
+Use this page for the methodology section. The [source register](../data/README.md) records publishers, dates, terms and download instructions. The three original analysis files stay unchanged. Cleaning is in progress.
 
 ## Follow one dataset
 
@@ -9,8 +9,6 @@ Use this page for the methodology section. The [source register](../data/README.
 | [Eurostat regional](../data/raw/eurostat/2026-12-16/tour_occ_nin2m.csv) | [OpenSDMX script](../scripts/download_eurostat.py) | Sections 1 and 3 | Q1–Q4, 21 NUTS 2 areas. Combine year in `TIME_PERIOD` with `month`. |
 | [Eurostat Italy](../data/raw/eurostat/2026-12-16/tour_occ_nim.csv) | [OpenSDMX script](../scripts/download_eurostat.py) | Sections 2 and 3 | Q3, published national series. `TIME_PERIOD` already contains year and month. |
 | [ISTAT guest arrivals](../data/raw/istat/2026-12-17/arrivals.csv) | [OpenSDMX script](../scripts/download_istat.py) | Section 4 · [Coverage checks](../exercises/03-opensdmx.md#istat-arrivals-for-q1) | Q1, all origins (`WORLD`) |
-| [Lombardia](../data/raw/ckan/lombardia.csv) | [CKAN search](../exercises/02-ckan.md) | Section 5 | Supplementary provincial arrivals and nights, 2019–2025. |
-| [Piemonte](../data/raw/ckan/piemonte.csv) | [CKAN search](../exercises/02-ckan.md) | Section 6 | Supplementary provincial arrivals and nights, 2020–2023. |
 
 The section numbers refer to the [exploration notebook](../notebooks/01_initial_exploration.ipynb). The [Eurostat checks](../scripts/validate_eurostat.py) also run directly on the archived extracts.
 

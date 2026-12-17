@@ -12,15 +12,13 @@ Track evidence separately in the [exercise tracker](../exercises/README.md). The
 
 ## Cleaning notebooks
 
-Maira will clean each dataset separately. The proposed filenames follow the exploration order. The existing local draft `02a_cleaning.ipynb` still contains material from several sources.
+The three analysis tables each have a separate cleaning notebook planned. The earlier combined draft is outside this workflow.
 
 | Planned notebook under `notebooks/` | Original file |
 | --- | --- |
 | `02a_clean_eurostat_regional.ipynb` | `tour_occ_nin2m.csv` |
 | `02b_clean_eurostat_national.ipynb` | `tour_occ_nim.csv` |
 | `02c_clean_istat_arrivals.ipynb` | `arrivals.csv` |
-| `02d_clean_lombardia.ipynb` | `lombardia.csv` |
-| `02e_clean_piemonte.ipynb` | `piemonte.csv` |
 
 Each notebook should run independently from its [original input](data-trail.md). Keep cross-source joins for integration. Record checks and any changes in the [Exercise 4 log](../exercises/04-cleaning-report.md).
 

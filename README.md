@@ -2,7 +2,7 @@
 
 Individual Data Visualization project · MSc in Data Science · University of Milano-Bicocca · 2026/27
 
-**Current stage** — [Exercises 1–3](exercises/README.md) are complete under the available instructions. The [initial exploration notebook](notebooks/01_initial_exploration.ipynb) profiles all five datasets, including ISTAT arrivals and the geographical codes used by ISTAT and Eurostat. I am working through [Exercise 4](exercises/04-cleaning-report.md). The existing working copies and indicators are preliminary. No charts or trend interpretations have been produced.
+**Current stage** — [Exercises 1–3](exercises/README.md) are complete under the available instructions. The [initial exploration notebook](notebooks/01_initial_exploration.ipynb) profiles the three Eurostat and ISTAT tables, including ISTAT arrivals and the geographical codes used by ISTAT and Eurostat. I am working through [Exercise 4](exercises/04-cleaning-report.md). The existing working copies and indicators are preliminary. No charts or trend interpretations have been produced.
 
 ## Current research questions
 
@@ -41,7 +41,7 @@ The [measurement decisions](docs/indicator-options.md) cover 21 NUTS 2 areas, wi
 
 ## Initial exploration
 
-Open [01 · Initial exploration](notebooks/01_initial_exploration.ipynb) to review saved outputs. Sections 1–2 explore the Eurostat regional and national tables. Section 3 checks numeric completeness, residence totals and agreement between the regional and national figures. Section 4 explores ISTAT columns, destination codes, residence categories and arrival counts. Sections 5–6 explore Lombardia and Piemonte from CKAN. Section 7 compares all five files. All five archived CSVs are read locally. The notebook keeps the original years, labels, codes and flags.
+Open [01 · Initial exploration](notebooks/01_initial_exploration.ipynb) to review saved outputs. Sections 1–2 explore the Eurostat regional and national tables. Section 3 checks numeric completeness, residence totals and agreement between the regional and national figures. Section 4 explores ISTAT columns, destination codes, residence categories and arrival counts. Section 5 compares the coverage of the three local CSVs. The notebook keeps the original years, labels, codes and flags.
 
 Tested with Python 3.13.9, pandas 3.1.2 and JupyterLab 4.7.0. From the repository root, create a local environment once, then start JupyterLab.
 
@@ -64,10 +64,10 @@ Run `python3 scripts/validate_istat.py` to check the [ISTAT snapshot](data/raw/i
 
 Run `python3 scripts/validate_eurostat.py` to check the archived Eurostat snapshot offline. The [OpenSDMX guide](exercises/03-opensdmx.md) explains how to download a fresh copy and reproduce the checks.
 
-Run `python3 exercises/check_ckan.py` from the repository root to reproduce the preliminary [coverage checks](data/README.md). The CKAN files remain supplementary and do not enter these indicators.
+The provincial downloads for Lombardia and Piemonte are archived for [optional Exercise 2](exercises/02-ckan.md) only. Both regions remain in the Eurostat and ISTAT comparisons.
 
 ## Sources and licences
 
-The [source register](data/README.md) links the Eurostat and ISTAT tables retrieved with OpenSDMX and the regional datasets found through CKAN to their respective reuse terms and chart credits.
+The [source register](data/README.md) lists the Eurostat and ISTAT tables, reuse terms and chart credits.
 
 **Proposed licence for the original report and visualizations** — [Creative Commons Attribution 4.0 International](https://creativecommons.org/licenses/by/4.0/). This would allow sharing and adaptation, including commercial reuse, with attribution. The author has yet to adopt a licence. The proposal excludes third-party data, software and project code.

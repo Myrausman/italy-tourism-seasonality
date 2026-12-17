@@ -13,19 +13,17 @@
 
 ### About my data
 
-I chose Eurostat because it covers all 21 Italian NUTS 2 regions and Italy as a whole for 2020–2025. The two datasets found through CKAN provide extra detail for individual provinces.
+I chose Eurostat because it covers all 21 Italian NUTS 2 regions and Italy as a whole for 2020–2025. ISTAT adds monthly guest arrivals for the same 21 areas.
 
 | [Source](../data/README.md) | Coverage | Rows | Columns |
 | --- | --- | ---: | ---: |
 | [Eurostat regional](../data/raw/eurostat/2026-12-16/tour_occ_nin2m.csv) | 21 regions, 2020–2025 | 4,536 | 12 |
 | [Eurostat national](../data/raw/eurostat/2026-12-16/tour_occ_nim.csv) | Italy, 2020–2025 | 216 | 11 |
 | [ISTAT arrivals](../data/raw/istat/2026-12-17/arrivals.csv) | 21 areas, 2020–2025 | 4,536 | 30 |
-| [Regione Lombardia](../data/raw/ckan/lombardia.csv) | 12 provinces, 2019–2025 | 75,172 | 10 |
-| [Regione Piemonte](../data/raw/ckan/piemonte.csv) | 8 provinces, 2020–2023 | 384 | 20 |
 
 ### Initial inspection
 
-The [inspection script](check_ex04.py) randomly selected five complete rows from each of the four original files and checked all rows for missing values and duplicates. The [exploration notebook](../notebooks/01_initial_exploration.ipynb) shows the results in more detail.
+The [inspection script](check_ex04.py) randomly selected five complete rows from each Eurostat file and checked all rows for missing values and duplicates. The [exploration notebook](../notebooks/01_initial_exploration.ipynb) shows the results in more detail.
 
 ISTAT was added later. Section 4 of the notebook covers its columns and codes. The [ISTAT checks](../exercises/03-opensdmx.md#istat-arrivals-for-q1) cover all arrival counts. Random sampling of ISTAT rows is still pending.
 
@@ -50,18 +48,22 @@ The file supports comparisons of summer and winter shares and monthly variation.
 
 Start from the [original CSV](../data/raw/eurostat/2026-12-16/tour_occ_nin2m.csv) and save a version before each irreversible step. After cleaning, compare all 4,536 keys and their night counts with the original. Record each change and its effect in the log below.
 
-### Preliminary checks across datasets
+### Eurostat national overnight stays
 
-| Problem or observation | Task (checklist item) | Priority |
+The [national notebook](../notebooks/02b_clean_eurostat_national.ipynb) shows five randomly selected complete rows (`random_state=42`) and checks all 216 records. Each of the 72 months from January 2020 through December 2025 has three residence categories. This file provides the national benchmark for comparing winter tourism across Italy and its regions in Q3.
+
+| Problem | Task (checklist item) | Priority |
 | --- | --- | --- |
-| A row can represent a region, a province or all of Italy. | **1. Overall structure** — Check what each row represents before adding counts. | High |
-| Eurostat stores October 2022 as `2022` and `M10` in one file and `2022-10` in the other. | **2. Type and format** — Use the same month format in both working tables. | High |
-| Eurostat’s total already includes domestic and foreign guests. | **3. Measuring conventions** — Use only `TOTAL` for overnight stays. | High |
-| Eurostat’s status fields are blank. Lombardia records some zeros. | **4. NULL values** — Keep blank flags separate from missing counts. Check what zeros mean before changing them. | High |
-| Lombardia groups Switzerland and Liechtenstein under one label. | **5. Multiple values in one cell** — Keep the group together because separate counts are unavailable. | Low |
-| Monza appears as `Monza Brianza`, `Monza E Brianza` and `Monza e Brianza`. | **6. Spelling, wording and capitalisation** — Confirm they refer to the same province before renaming. | Medium |
-| Piemonte uses both `001` and `ITC11` for Torino. | **7. Disambiguation** — Keep both codes as text to preserve leading zeros. | Medium |
-| No duplicates were found in the four original files. | **8. Duplicates** — Check again after any changes and review matching rows before removal. | Low |
+| Six non-empty fields are constant, including `geo`. | **1. Overall structure** — Keep `geo` to identify Italy in comparisons. Preserve the other five fields in the archive if omitted from the analysis table. | Low |
+| `TIME_PERIOD` already uses `YYYY-MM`. The notebook reads counts as text. | **2. Type and format** — Use the existing month values directly and convert validated `OBS_VALUE` counts to integers in the working copy. | Medium |
+| `DOM + FOR = TOTAL` in all 72 months. Summing all three doubles the count. | **3. Measuring conventions** — Retain all groups and select only `TOTAL` for national indicators. | High |
+| Both status fields are blank across all 216 rows. All overnight counts are present. | **4. NULL values** — Check the metadata before omitting `OBS_FLAG` or `CONF_STATUS`. Keep every observation. | Medium |
+| `I551-I553` represents one combined accommodation category. | **5. Multiple values in one cell** — Keep the code intact because the file gives no separate counts. | Low |
+| No case or spacing variants were found. | **6. Spelling, wording and capitalisation** — Keep the original codes. | Low |
+| `IT` covers the whole country, including all 21 regional areas. | **7. Disambiguation** — Label `IT` as Italy and compare it separately with regional figures to avoid counting the same nights twice. | High |
+| No exact duplicates or repeated observation keys were found. | **8. Duplicates** — Recheck `geo`, `TIME_PERIOD` and `c_resid` together after all changes. Inspect matching pairs before removing any record. | Low |
+
+Start from the [original CSV](../data/raw/eurostat/2026-12-16/tour_occ_nim.csv) and save a copy before each irreversible step. Log each change below and verify that all 216 keys and overnight counts still match the original.
 
 The [preliminary indicators](../docs/data-trail.md) were calculated before this plan. No original records have been changed.
 
@@ -81,12 +83,11 @@ Use [one notebook per dataset](../docs/roadmap.md#cleaning-notebooks). In this s
 | --- | --- | --- | --- | --- |
 | Eurostat regional | 4,536 → | 12 → | 0 → | 0 → |
 | Eurostat national | 216 → | 11 → | 0 → | 0 → |
-| Lombardia | 75,172 → | 10 → | 0 → | 0 → |
-| Piemonte | 384 → | 20 → | 0 → | 0 → |
+| ISTAT arrivals | 4,536 → | 30 → | 0 → | 0 → |
 
 ## 4. Limits of my data
 
 - **Potential biases.** Overnight stays give longer trips more weight. Day visits are outside the measure.
 - **Inaccuracies.** [Italy’s metadata](https://ec.europa.eu/eurostat/cache/metadata/EN/tour_occ_esmssp_it.htm) describe estimates for non-response. Blank flags cannot rule these out.
 - **Changes in methodology.** Changes in accommodation classifications can affect comparisons over time. The metadata do not identify specific affected rows here.
-- **Missing information.** Piemonte ends in 2023. [Lombardia’s metadata](https://www.dati.lombardia.it/api/views/xzck-giqt) do not clarify whether any zeros represent withheld counts.
+- **Missing information.** The tables count check-ins and nights. They cannot identify unique visitors or link each arrival to a particular stay.

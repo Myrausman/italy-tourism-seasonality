@@ -41,16 +41,3 @@ national = inspect(euro / "tour_occ_nim.csv", common, ["OBS_VALUE"])
 names = json.loads((euro / "manifest.json").read_text(encoding="utf-8"))["regional_geo_constraints"]
 print("Regional IDs match labels", set(regional.geo) == set(names), len(set(names.values())))
 print("National period format exceptions", (~national.TIME_PERIOD.str.fullmatch(r"202[0-5]-(0[1-9]|1[0-2])")).sum())
-
-lombardy = inspect(raw / "ckan/lombardia.csv", ["anno", "mese", "provincia", "provenienza_turisti"],
-                   ["arrivi_totale", "presenze_totale", "arrivi_alberghiero", "presenze_alberghiero",
-                    "arrivi_extra_alberghiero", "presenze_extra_alberghiero"])
-print(lombardy.loc[lombardy.provincia.str.contains("Monza")].groupby(["provincia", "anno"]).size())
-print("Zero arrivals with positive nights",
-      (lombardy.arrivi_totale.eq("0") & pd.to_numeric(lombardy.presenze_totale).gt(0)).sum())
-
-piedmont = inspect(raw / "ckan/piemonte.csv", ["anno", "mese", "istat_provincia"],
-                   ["esercizi", "camere", "letti", "paese_origine_residente_arrivi",
-                    "paese_origine_non_residente_arrivi", "paese_origine_residente_presenze",
-                    "paese_origine_non_residente_presenze", "arrivi_totali", "presenza_totali"], sep=";")
-print(piedmont.groupby(["istat_provincia", "cod_nuts", "nuts3"]).size())

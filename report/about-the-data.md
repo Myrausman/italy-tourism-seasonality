@@ -28,4 +28,4 @@ The [cleaning log](../exercises/04-cleaning-report.md) is in progress. The origi
 
 ## Why these sources
 
-The [CKAN search](../exercises/02-ckan.md) found provincial arrivals and overnight stays for Lombardy (2019–2025) and Piedmont (2020–2023). Neither file covers all Italian destinations. Eurostat provides the same measure across all 21 units and a national series for the full six years. The CKAN files remain supplementary exploration material.
+Eurostat covers overnight stays across all 21 areas and Italy as a whole for 2020–2025. ISTAT adds arrivals for the same areas and months, so the summer comparison can distinguish guest check-ins from nights spent.

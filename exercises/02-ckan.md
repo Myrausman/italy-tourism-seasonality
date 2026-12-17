@@ -24,3 +24,7 @@ Two datasets from the national portal contained monthly figures by destination p
 | [Arrivi, presenze, pernottamenti mensili in Piemonte](https://www.dati.gov.it/view-dataset/dataset?id=917aabd7-1b3d-4dac-adfe-dc09c30ee917) · Regione Piemonte | 2020–2023, 8 provinces per month | Arrivals and overnight stays split by resident and non-resident visitors |
 
 The [downloaded files](../data/README.md) were checked with a [Python script](check_ckan.py). Lombardy covers all 72 months of the study period. Piedmont covers 48 months, ending in December 2023. Together, these files allow a comparison of two regions during 2020–2023. The search did not identify a single dataset covering all Italian destination regions.
+
+## Decision after extraction
+
+I downloaded and checked both provincial files for this optional exercise. My questions compare regions and Italy as a whole. Eurostat and ISTAT already cover all 21 areas for 2020–2025, so I decided to spend my remaining time on those comparisons. I kept the original downloads and coverage checks here and excluded the provincial files from the project cleaning plan and analysis.

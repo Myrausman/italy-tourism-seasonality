@@ -19,7 +19,7 @@ Use `OBS_VALUE` for nights spent in the covered accommodation categories (`nace_
 - [Regional CSV](../data/raw/eurostat/2026-12-16/tour_occ_nin2m.csv) · Use the 21 `geo` codes separately, including Bolzano/Bozen and Trento. Combine the reporting year in `TIME_PERIOD` with `month` (`M01`–`M12`). The reporting frequency is `A`.
 - [National CSV](../data/raw/eurostat/2026-12-16/tour_occ_nim.csv) · Use the published Italy series (`geo=IT`) for RQ3. Here `freq=M` and `TIME_PERIOD` already contains year and month.
 - For all visitors, select `c_resid=TOTAL` once. The two components, `DOM` and `FOR`, refer to residence. They can support separate checks using each group's own denominator. Adding them to `TOTAL` would double count nights.
-- The [exploration notebook](../notebooks/01_initial_exploration.ipynb) checks coverage, flags and consistency. The [source notes](../report/about-the-data.md) describe limits on comparability. Use the same Eurostat definition for all regions. The two CKAN files cover only Lombardy and Piedmont and have different observation keys.
+- The [exploration notebook](../notebooks/01_initial_exploration.ipynb) checks coverage, flags and consistency. The [source notes](../report/about-the-data.md) describe limits on comparability. Use the same Eurostat definition for all regions.
 
 For RQ1, RQ2 and RQ4, a year means January–December for a single destination. Calculate each indicator separately by year first. Require all twelve months and a positive annual total for shares or relative measures. If a future extract fails these checks, flag the affected year and leave the measure undefined. Retain recorded zeros.
 
