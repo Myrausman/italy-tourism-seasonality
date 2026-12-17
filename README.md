@@ -2,7 +2,7 @@
 
 Individual Data Visualization project · MSc in Data Science · University of Milano-Bicocca · 2026/27
 
-**Current stage** — [Exercises 1–3](exercises/README.md) are complete under the available instructions. The [initial exploration notebook](notebooks/01_initial_exploration.ipynb) profiles the three Eurostat and ISTAT tables, including ISTAT arrivals and the geographical codes used by ISTAT and Eurostat. I am working through [Exercise 4](exercises/04-cleaning-report.md). The existing working copies and indicators are preliminary. No charts or trend interpretations have been produced.
+**Current stage** — [Exercises 1–4](exercises/README.md) are complete under the available instructions. The [cleaning report](exercises/04-cleaning-report.md) documents how the three [v1 tables](data/cleaned/v1/) preserve all 9,288 observations. Integration and visualisation are still pending. The earlier indicator draft needs updating for v1.
 
 ## Current research questions
 
@@ -54,9 +54,13 @@ jupyter lab notebooks/01_initial_exploration.ipynb
 
 For later sessions, activate the environment and run the last command. Select **Restart Kernel and Run All Cells** to reproduce the tables. No data downloads are needed.
 
-## Cleaning in progress
+## Cleaning and verification
 
-Start from the original CSVs in [data/raw](data/raw/). Each dataset will have its own [cleaning notebook](docs/roadmap.md#cleaning-notebooks) and an entry in the shared [Exercise 4 log](exercises/04-cleaning-report.md). The preliminary [indicator tables described here](docs/data-trail.md) will need to be regenerated and checked after cleaning decisions are finalized.
+The three [cleaning notebooks](docs/roadmap.md#cleaning-notebooks) read the archived CSVs independently. See the [Exercise 4 report](exercises/04-cleaning-report.md) for the plan, log, samples and limits. The [v1 folder](data/cleaned/v1/) contains the analysis inputs. Ignore earlier trial files directly under `data/cleaned/`.
+
+With the environment above activated, run `python exercises/check_v1.py` from the repository root to verify the saved counts against the raw files. This command only reads data.
+
+To regenerate v1 without touching existing files, copy `data/raw/` and the three notebooks into a fresh folder with the same `data/raw/` and `notebooks/` layout. Run each notebook with a fresh kernel. The last cells create the three CSVs and refuse to overwrite an existing export. In a checkout containing v1, skip those final cells when reviewing the notebooks. Save revisions under a new version folder.
 
 ## Source checks
 

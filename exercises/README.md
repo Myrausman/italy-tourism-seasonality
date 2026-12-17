@@ -7,7 +7,7 @@ Priority follows the initial project brief. All eleven exercises are planned. Ex
 | 1 | Personal Learning Agreement | Mandatory | Complete | [Personal statement](01-learning-agreement.md) |
 | 2 | Find open data with ckan-mcp-server | Optional | Complete | [Search and coverage checks](02-ckan.md) |
 | 3 | Find statistical data with opensdmx | Optional | Complete | [Eurostat extraction and validation](03-opensdmx.md) |
-| 4 | Quality assessment and cleaning | Mandatory | In progress | [Cleaning plan and working log](04-cleaning-report.md) |
+| 4 | Quality assessment and cleaning | Mandatory | Complete | [Report and log](04-cleaning-report.md) · [v1 checks](check_v1.py) |
 | 5 | How data publishers judge data quality | Optional | Not started | — |
 | 6 | Merge different datasets | Optional | Not started | — |
 | 7 | Tests with several tools and libraries | Mandatory | Not started | — |

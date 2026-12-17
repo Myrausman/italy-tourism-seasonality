@@ -1,6 +1,6 @@
 # From the original files to the report
 
-Use this page for the methodology section. The [source register](../data/README.md) records publishers, dates, terms and download instructions. The three original analysis files stay unchanged. Cleaning is in progress.
+Use this page for the methodology section. The [source register](../data/README.md) records publishers, dates, terms and download instructions. The three original analysis files stay unchanged. The first cleaned version is available in [v1](../data/cleaned/v1/).
 
 ## Follow one dataset
 
@@ -14,9 +14,9 @@ The section numbers refer to the [exploration notebook](../notebooks/01_initial_
 
 ## From inspection to analysis
 
-1. **Cleaning.** Start each [dataset’s cleaning notebook](roadmap.md#cleaning-notebooks) from its original file above. Record decisions, affected rows and file versions in the [Exercise 4 log](../exercises/04-cleaning-report.md). The earlier trial files in `data/cleaned/` are excluded from final use.
-2. **Integration, proposed for Exercise 6.** Match ISTAT arrivals to Eurostat regional nights using a common area code and year-month. Require one row per key on each side after selecting the comparable totals. Record unmatched keys and counts before and after the join. Keep both original codes.
-3. **Analysis.** The local draft `notebooks/02_indicators.ipynb` calculates indicators. Regenerate and verify the tables after cleaning. Use published `c_resid=TOTAL`, `unit=NR`, `nace_r2=I551-I553` and nights in `OBS_VALUE`. Preserve flags and check for missing or duplicate months before calculating.
+1. **Cleaning.** The [three notebooks](roadmap.md#cleaning-notebooks) produce [regional nights](../data/cleaned/v1/regional_nights.csv), [national nights](../data/cleaned/v1/national_nights.csv) and [regional arrivals](../data/cleaned/v1/regional_arrivals.csv). The [Exercise 4 report](../exercises/04-cleaning-report.md) documents the changes and [verification script](../exercises/check_v1.py). Earlier trial files outside v1 are excluded.
+2. **Integration, proposed for Exercise 6.** For Q1 filter both regional tables to `residence=TOTAL`, then compare keys on `geo` and `period`. Expect 1,512 matched pairs if both inputs remain unchanged. For all groups include `residence` in the key. Keep national nights separate.
+3. **Analysis.** The older indicator draft predates v1. Use the cleaned `nights` and `arrivals` columns and select the published total once. Check coverage and positive denominators before calculating.
 4. **Visualisation.** Link each chart to its checked table and question when it exists.
 
 | Question | Draft file under `data/processed/` | Calculation |
