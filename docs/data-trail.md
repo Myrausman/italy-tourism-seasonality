@@ -1,0 +1,54 @@
+# From the original files to the report
+
+Use this page for the methodology section. The [source register](../data/README.md) records publishers, dates, terms and download instructions. All five originals stay unchanged. Cleaning is in progress.
+
+## Follow one dataset
+
+| Source and original file | How it was obtained | Where to inspect it | Intended use |
+| --- | --- | --- | --- |
+| [Eurostat regional](../data/raw/eurostat/2026-12-16/tour_occ_nin2m.csv) | [OpenSDMX script](../scripts/download_eurostat.py) | Sections 1 and 3 | Q1–Q4, 21 NUTS 2 areas. Combine year in `TIME_PERIOD` with `month`. |
+| [Eurostat Italy](../data/raw/eurostat/2026-12-16/tour_occ_nim.csv) | [OpenSDMX script](../scripts/download_eurostat.py) | Sections 2 and 3 | Q3, published national series. `TIME_PERIOD` already contains year and month. |
+| [ISTAT guest arrivals](../data/raw/istat/2026-12-17/arrivals.csv) | [OpenSDMX script](../scripts/download_istat.py) | Section 4 · [Coverage checks](../exercises/03-opensdmx.md#istat-arrivals-for-q1) | Q1, all origins (`WORLD`) |
+| [Lombardia](../data/raw/ckan/lombardia.csv) | [CKAN search](../exercises/02-ckan.md) | Section 5 | Supplementary provincial arrivals and nights, 2019–2025. |
+| [Piemonte](../data/raw/ckan/piemonte.csv) | [CKAN search](../exercises/02-ckan.md) | Section 6 | Supplementary provincial arrivals and nights, 2020–2023. |
+
+The section numbers refer to the [exploration notebook](../notebooks/01_initial_exploration.ipynb). The [Eurostat checks](../scripts/validate_eurostat.py) also run directly on the archived extracts.
+
+## From inspection to analysis
+
+1. **Cleaning.** Work through each source separately in the local draft `notebooks/02a_cleaning.ipynb`. Record decisions, affected rows and file versions in the [Exercise 4 log](../exercises/04-cleaning-report.md). The earlier trial files in `data/cleaned/` are excluded from final use.
+2. **Integration, proposed for Exercise 6.** Match ISTAT arrivals to Eurostat regional nights using a common area code and year-month. Require one row per key on each side after selecting the comparable totals. Record unmatched keys and counts before and after the join. Keep both original codes.
+3. **Analysis.** The local draft `notebooks/02_indicators.ipynb` calculates indicators. Regenerate and verify the tables after cleaning. Use published `c_resid=TOTAL`, `unit=NR`, `nace_r2=I551-I553` and nights in `OBS_VALUE`. Preserve flags and check for missing or duplicate months before calculating.
+4. **Visualisation.** Link each chart to its checked table and question when it exists.
+
+| Question | Draft file under `data/processed/` | Calculation |
+| --- | --- | --- |
+| Q1 | `summer.csv` | Current draft covers nights only. Plan the same calculation separately for both measures, 100 × June–August total / calendar-year total. |
+| Q2 | `monthly.csv` | 100 × monthly nights / calendar-year nights for Lombardia, Liguria and Puglia separately |
+| Q3 | `winter.csv` | December–February nights and 100 × those nights / July–June nights. Winter 2020/21 runs from December 2020 through February 2021 within July 2020–June 2021. |
+| Q4 | `consistency.csv` | Population standard deviation of the twelve monthly counts / their mean, by region and calendar year |
+
+See the [indicator decisions](indicator-options.md) for limitations and the shorter comparison period.
+
+## Trace one draft value
+
+In the regional CSV, filter to `geo=ITC4` (Lombardia), `TIME_PERIOD=2022` and the series above. Check that the twelve months each appear once. Compare the sum of M06, M07 and M08 with the sum of all twelve months.
+
+The preliminary row in `summer.csv` gives 14,848,287 / 38,971,545 × 100 = 38.10% rounded. This is a worked example for independent checking. Confirm it again after cleaning before using it in the report.
+
+## ISTAT arrivals for Q1
+
+On 16 December 2026 Codex checked the [ISTAT accommodation survey](https://www.istat.it/informazioni-sulla-rilevazione/movimento-dei-clienti-negli-esercizi-ricettivi/) as a candidate. OpenSDMX identified monthly flow `122_54_DF_DCSC_TUR_3`. The coverage check used temporary responses from the ISTAT SDMX API. Maira chose to compare both measures. The [17 December snapshot](../data/raw/istat/2026-12-17/) includes all three residence categories. The links below describe the earlier total-only comparison.
+
+- [Arrivals CSV](https://esploradati.istat.it/SDMXWS/rest/data/IT1,122_54_DF_DCSC_TUR_3,1.0/M..AR.N.ALL.551_553.WORLD.ALL.ALL.ALL.TOT?startPeriod=2020-01&endPeriod=2025-12&format=csv) · [Nights CSV](https://esploradati.istat.it/SDMXWS/rest/data/IT1,122_54_DF_DCSC_TUR_3,1.0/M..NI.N.ALL.551_553.WORLD.ALL.ALL.ALL.TOT?startPeriod=2020-01&endPeriod=2025-12&format=csv) · [ISTAT structure and area labels](https://esploradati.istat.it/SDMXWS/rest/dataflow/IT1/122_54_DF_DCSC_TUR_3/latest?references=all)
+- Select monthly unadjusted counts for all guest origins (`WORLD`) and accommodation group `551_553`. Restrict the response to the 21 areas and January 2020–December 2025. Other geographical levels also appear in the response.
+- Compare ISTAT `REF_AREA` labels with the [Eurostat geography labels](../data/raw/eurostat/2026-12-16/manifest.json). Twelve codes match directly. The other nine correspond in order as shown below. Preserve the original codes.
+
+| Areas in order | ISTAT | Eurostat |
+| --- | --- | --- |
+| Bolzano/Bozen, Trento, Veneto, Friuli-Venezia Giulia, Emilia-Romagna | ITD1–ITD5 | ITH1–ITH5 |
+| Toscana, Umbria, Marche, Lazio | ITE1–ITE4 | ITI1–ITI4 |
+
+Each measure had 1,512 unique area-months with numeric values, no duplicates and no missing months. All 1,512 ISTAT nights counts matched the archived Eurostat regional `TOTAL` counts. This checks alignment of the two extracts. The counts may share an underlying source.
+
+Proposed comparison for each region and year — divide June–August arrivals by all twelve months of arrivals and multiply by 100. Show this alongside the existing summer share of nights. [Arrivals count guests checking in](https://www.istat.it/wp-content/uploads/2022/09/22_ISTAT_MILeS2022_Diceglie_Cavedo.pdf#page=4). Guests can check in more than once. Both measures exclude day trips. The [source register](../data/README.md) records reuse terms. Independent review remains pending.

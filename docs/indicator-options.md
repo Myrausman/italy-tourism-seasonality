@@ -5,12 +5,12 @@
 | Decision | Choice for the [four research questions](../README.md#current-research-questions) |
 | --- | --- |
 | Study period | 2020–2025, with a separate 2022–2025 comparison using the same definitions |
-| Summer share | June–August nights as a percentage of January–December nights in the same year |
+| Summer share | Separate June–August shares of annual guest arrivals and annual nights for Q1 |
 | Coastal cases | Compare Lombardia with Liguria and Puglia individually |
 | Winter | Continuous December–February seasons, with shares based on July–June nights |
 | Evenness | Coefficient of variation (CV) of monthly overnight stays from January through December of each year |
 
-The alternatives below document the reasoning behind these choices. The [calculation notebook](../notebooks/02_indicators.ipynb) produces [four tables for review](../data/processed/README.md).
+The alternatives below document the reasoning behind these choices. The [data trail](data-trail.md) maps each question to its draft analysis table.
 
 ## What the files support
 
@@ -23,15 +23,16 @@ Use `OBS_VALUE` for nights spent in the covered accommodation categories (`nace_
 
 For RQ1, RQ2 and RQ4, a year means January–December for a single destination. Calculate each indicator separately by year first. Require all twelve months and a positive annual total for shares or relative measures. If a future extract fails these checks, flag the affected year and leave the measure undefined. Retain recorded zeros.
 
-## RQ1 · Which regions concentrate the most nights in June–August?
+## RQ1 · How does summer concentration compare across regions for arrivals and nights?
 
 | Candidate | What it measures | Limitation |
 | --- | --- | --- |
+| **Summer arrivals share** · 100 × June–August arrivals / annual arrivals | When guests check in at reporting establishments. | Repeat check-ins count again. Visits to friends without a recorded accommodation stay are outside the series. |
 | **Summer share** · 100 × June–August nights / annual nights | Percentage of a region’s own annual nights occurring in summer. Comparable across differently sized regions. | Can rise when nights outside summer fall, even if summer volume is unchanged. |
 | Summer nights · June + July + August | Scale of summer demand in the covered accommodation. | Large destinations can lead even with fairly even demand across the year. |
 | Daily summer intensity ratio · mean nights per day in June–August / mean nights per day in the other nine months | How much busier an average summer day is relative to the rest of the year. Accounts for month length. | Less intuitive than a share. A very small denominator makes the ratio unstable, and zero makes it undefined. |
 
-**Selected measure.** Use the summer share. Describe it as concentration of overnight stays. If one ranking is needed, use the median of each region’s annual shares and retain the yearly values to reveal unstable ranks. A pooled share would give busier years more weight.
+**Selected measures.** Compare both shares side by side. The original nights-only question combined the timing of check-ins with the duration of stays. Maira chose to add arrivals to distinguish these effects. Nights per arrival can help explain differences, but stays crossing a season boundary complicate interpretation. Multiplying that ratio by the arrivals used to calculate it gives back the original nights by construction. If one ranking is needed, use the median of each region’s annual shares and retain the yearly values to reveal unstable ranks. A pooled share would give busier years more weight.
 
 **COVID sensitivity.** Restrictions concentrated outside June–August could increase summer’s percentage through a smaller annual denominator. Check whether the ordering changes when 2020–2021 are excluded.
 
