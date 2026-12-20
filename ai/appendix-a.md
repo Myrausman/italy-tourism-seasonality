@@ -18,15 +18,15 @@ The 20 December entries require confirmation that the shared C1 link includes th
 | [C1][codex] | Cleaning trial · “now lets work on cleaning” | Restricted trial rejected. Maira chose to do cleaning herself with selective coding help | Record why AI was initially used, what was checked and why the trial was rejected |
 | [C1][codex] | Analysis · “compare possible indicators” | Student chose periods, cases and CV. Preliminary calculations await review | Recalculate one share and check the winter boundaries |
 | [C1][codex] | Report drafting · “linking it in 1 md file” | Source credits, context, Q1 and data trail drafted | Compare credits to publisher terms and follow one number to its source |
-| Link pending · 20 Dec 2026 | Notebook 03 · “Confirm the analytical data is ready” | Maira supplied the draft, flagged a pandas warning and requested all three previews. Codex revised the code, computed summer shares and drafted interpretations. | Record the reason for restricted use, reproduce a share and assess the conclusions against the data. |
+| Link pending · 20 Dec 2026 | Notebook 03 · “Confirm the analytical data is ready” | Maira supplied the initial code and interpreted the results herself. Codex revised the code, computed summer shares and provided preliminary interpretations. | Document the reason for AI assistance and the independent numerical checks. |
 | Link pending · 20 Dec 2026 | Exercise 5 and documentation · “Compare their approaches” | Codex drafted the publisher comparison and updated project documentation. | Check both publishers’ methods and justify the preferred approach. |
 
-## Notebook 03 · Personal verification pending
+## Notebook 03 · Numerical checks to document
 
-The [Learning Agreement](https://elearning.unimib.it/mod/page/view.php?id=1722584) permits analysis code assistance and classifies AI-computed results and interpretation as Restricted. The following checks are pending.
+The [Learning Agreement](https://elearning.unimib.it/mod/page/view.php?id=1722584) permits analysis code assistance and classifies AI-computed results and interpretation as Restricted. Maira confirmed that she interpreted the results herself. The numerical checks below remain to be documented.
 
 - Recalculate Calabria’s 2024 summer shares from the twelve monthly `TOTAL` rows for `ITF6` in each regional file. Compare the results with the [worked example](../docs/data-trail.md#calabria-in-2024).
-- Check which region ranked first for each measure in each year. Explain how the 2025 coverage change limits interpretation.
+- Verify the highest share for each measure and year across the 21 areas.
 
 ## Recording a check
 
