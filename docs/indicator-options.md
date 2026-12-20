@@ -89,6 +89,34 @@ Apply the same definitions to both windows. Report whether rankings or interpret
 
 [ISTAT’s 2021 statistical yearbook, tourism chapter](https://www.istat.it/storage/ASI/2021/ASI_2021.pdf#page=689) provides context on travel restrictions and shifts in the timing of stays in 2020. The effects discussed here are possible mechanisms to check. The archived Eurostat series starts in 2020, so it cannot establish a pre-pandemic baseline or isolate the causal effect of COVID-19.
 
-## Still open
+## Notebook 04
 
-- **Multi-year summaries.** Annual values can stand on their own. Decide whether the report also needs a typical-year profile or a single ranking across years.
+[Calculating indicators and analysing tourism seasonality](../notebooks/04_indicators_and_analysis.ipynb) builds on the descriptive analysis in Notebook 03. The following decisions were applied on 20 December 2026.
+
+### Monthly patterns and summer concentration
+
+The national series sums the 21 regions separately for each residence group. August recorded the most nights in all six years. In 2022 and 2023 arrivals peaked in July, so the timing of check-ins alone would place the peak in overnight demand a month early. A stay can cross a month boundary, and the sources cannot link a guest’s arrival with their individual nights.
+
+For Q1, the two heatmaps use the same scale and regional ordering. From 2022 through 2025, Calabria and Sardegna recorded over 60% of annual nights in June–August every year. Lazio remained below 34% throughout those years.
+
+### Comparing the shape of the year
+
+For Q2, the monthly index equals the monthly count divided by the twelve-month mean for the same region, year, measure and residence group. It is equivalent to multiplying the original monthly percentage by 12 and dividing by 100. An index of 1 represents an average month. A value of 1.5 means activity was 50% above that region’s own monthly mean.
+
+Lombardia, Liguria and Puglia illustrate progressively stronger summer concentration. Each year contributes equally to the mean index for each calendar month.
+
+| Mean index for nights, 2022–2025 | January | August |
+| --- | ---: | ---: |
+| Lombardia | 0.59 | 1.56 |
+| Liguria | 0.37 | 2.25 |
+| Puglia | 0.16 | 3.22 |
+
+Puglia’s August peak was stronger relative to its own baseline. Comparing the absolute number of nights in Puglia and Lombardia requires the original counts.
+
+For Q4, the population standard deviation of the twelve monthly indices equals the annual CV of the counts. A lower CV means a more even distribution across months. It does not imply greater volume, better performance or a longer tourist season. Month length is unadjusted. Piemonte had the lowest nights CV in 2020 and Lazio in 2021–2025. The [coverage sensitivity check](data-trail.md#including-2025) compares means of annual CVs, preserving variation within each year.
+
+### Residence and seasonal demand
+
+Residence share divides a group’s count by the corresponding total for the same period. Summer share divides its June–August count by that group’s annual count. The analysis uses `TOTAL` alone for overall demand and keeps `DOM` and `FOR` separate for comparisons.
+
+In the 2022–2025 national profiles, domestic nights peaked in August and foreign nights peaked in July. The regional ordering varied. In Puglia, the mean summer share was 69.9% of domestic nights and 46.5% of foreign nights. In Piemonte the corresponding shares were approximately 32% and 43%.

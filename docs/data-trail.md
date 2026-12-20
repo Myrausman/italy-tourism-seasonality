@@ -17,14 +17,14 @@ The section numbers refer to the [exploration notebook](../notebooks/01_initial_
 1. **Cleaning.** The [three notebooks](roadmap.md#cleaning-notebooks) produce [regional nights](../data/cleaned/v1/regional_nights.csv), [national nights](../data/cleaned/v1/national_nights.csv) and [regional arrivals](../data/cleaned/v1/regional_arrivals.csv). The [Exercise 4 report](../exercises/04-cleaning-report.md) documents the changes and [verification script](../exercises/check_v1.py). Earlier trial files outside v1 are excluded.
 2. **Integration.** [Exercise 6](../exercises/06-merge-log.md) joined both regional tables on `geo`, `period` and `residence`. Keeping all three residence groups until after the join allowed checks for domestic and foreign observations as well as totals. The [merged CSV](../data/merged/regional_arrivals_nights.csv) contains 4,536 unique matches. National nights remain separate because each count covers Italy as a whole.
 3. **Descriptive analysis.** [Notebook 03](../notebooks/03_descriptive_analysis.ipynb) verifies all 4,536 regional keys across the two sources. Regional nights agree with Italy in all 216 month and residence combinations. Selecting only `TOTAL` leaves 1,512 area-months per measure. The notebook calculates regional shares separately and displays results without exporting a merged dataset.
-4. **Visualisation.** Link each chart to its checked table and question when it exists.
+4. **Indicators and visualisation.** [Notebook 04](../notebooks/04_indicators_and_analysis.ipynb) checks the merged counts against both cleaned regional files and validates the monthly grid and residence totals. It creates the tables and charts in memory. The earlier trial CSVs in `data/processed/` are outside this workflow.
 
 | Question | Analysis or planned output | Calculation |
 | --- | --- | --- |
-| Q1 | Notebook 03, section 5 | 100 × June–August total / calendar-year total, separately for arrivals and nights. |
-| Q2 | `monthly.csv` | 100 × monthly nights / calendar-year nights for Lombardia, Liguria and Puglia separately |
-| Q3 | `winter.csv` | December–February nights and 100 × those nights / July–June nights. Winter 2020/21 runs from December 2020 through February 2021 within July 2020–June 2021. |
-| Q4 | `consistency.csv` | Population standard deviation of the twelve monthly counts / their mean, by region and calendar year |
+| Q1 | Notebook 03 §5 and Notebook 04 §3 | 100 × June–August total / calendar-year total, separately for arrivals and nights. |
+| Q2 | Notebook 04 §4.1 | Monthly nights divided by the region’s monthly mean for the same year, then averaged by calendar month for Lombardia, Liguria and Puglia |
+| Q3 | Planned v1 winter analysis | December–February nights and 100 × those nights / July–June nights. Winter 2020/21 runs from December 2020 through February 2021 within July 2020–June 2021. |
+| Q4 | Notebook 04 §§4.2–4.3 | Population standard deviation of the twelve monthly counts / their mean, by region and calendar year |
 
 See the [indicator decisions](indicator-options.md) for limitations and the shorter comparison period.
 
@@ -38,6 +38,25 @@ To reproduce Notebook 03’s separate calculations from a single file, filter th
 | Overnight stays | 5,890,673 | 8,143,970 | 72.33% |
 
 For Italy, the notebook sums regional arrivals and uses published national nights. The gap in percentage points equals the nights share minus the arrivals share, calculated before rounding. The 2020–2025 and 2022–2025 comparisons average annual national shares with equal weight per year.
+
+## Including 2025
+
+[Notebook 04, Section 4.3](../notebooks/04_indicators_and_analysis.ipynb) compares 2022–2024 with 2022–2025. Both periods exclude the first two years of COVID-19 disruption. The shorter period ends before [ISTAT expanded accommodation coverage](../exercises/04-cleaning-report.md#4-limits-of-my-data) in January 2025.
+
+To reproduce the comparison for Calabria, use the same region and residence filter as above and retain January 2022 through December 2025.
+
+1. For each calendar year, calculate the summer percentage and divide the population standard deviation of the twelve counts by their mean to obtain the CV.
+2. Average each annual indicator over the first three years and then over all four years. Round only the final results.
+3. For each month, average its annual indices over the same two periods. Find the highest of the twelve means in each period to identify the peak month.
+
+| Calabria · mean annual indicator | 2022–2024 | 2022–2025 |
+| --- | ---: | ---: |
+| Summer arrivals (%) | 62.71 | 61.62 |
+| Summer nights (%) | 75.30 | 74.17 |
+| Arrivals CV | 0.972 | 0.945 |
+| Nights CV | 1.343 | 1.307 |
+
+Across all 21 regions the peak month remained unchanged for each measure. The degree of concentration still varied. Calabria’s mean summer share of nights fell by 1.14 percentage points using unrounded values. The overlapping periods show sensitivity to including 2025. They cannot isolate the effect of changes in coverage, and it remains unclear whether Eurostat nights reflect the same expansion as ISTAT arrivals.
 
 ## ISTAT arrivals for Q1
 

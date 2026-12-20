@@ -4,6 +4,8 @@
 
 **[C3 · Codex conversation on Notebook 03 and Exercise 5][analysis-chat]** · Link provided by Maira on 20 December 2026.
 
+**[C5 · Notebook 04 and Exercise 7 setup][indicators-chat]** · Link provided by Maira on 20 December 2026.
+
 See the [grouped Appendix A draft](appendix-a.md) for the project conversations and personal checks.
 
 Use this working record to prepare Appendix A following the [Learning Agreement](https://elearning.unimib.it/mod/page/view.php?id=1722584) and [model appendix](https://elearning.unimib.it/mod/page/view.php?id=1722586). Record each consequential interaction, including rejected suggestions. Group similar uses with the same tool and purpose in the PDF, aiming for about one page and roughly eight rows. Include the reason for choosing AI for any Restricted task.
@@ -47,6 +49,8 @@ Use this working record to prepare Appendix A following the [Learning Agreement]
 | Clean and Present · 2026-12-20 | Codex, GPT-6 · Exercise 5 revision (Allowed) | “help me document it in exercise 5” · Maira supplied the ISTAT quality sheet and Eurostat metadata, her introduction and both publisher sections, detailed notes, the comparison, Exercise 4 findings and the 2025 limitation. | Codex verified the 2023 reference year and ISTAT policy history, distinguished 2023 indicators from transmission deadlines, summarised Maira’s comparison in Section 4, and formatted the report. Maira supplied Sections 5 and 6 and revised Codex’s initial preference for ISTAT. She chose ISTAT for arrivals and Eurostat for overnight stays. Maira then supplied the full revised text. Codex formatted it without abridging it and restored the source links. | [Report](../exercises/05-quality-comparison.pdf) · [C3][analysis-chat] |
 | Clean and Analyze · 2026-12-20 | Codex, GPT-6 · Exercise 6 merge and counts (Restricted) | “lets use three shared columns” · Maira chose cleaned ISTAT arrivals and Eurostat regional nights, specified `geo`, `period` and `residence`, and requested matched, unmatched and duplicate counts, the expected 4,536 observations, a merge log and separate output preserving both inputs. | Codex implemented a full outer join with one-to-one validation, checked both measures against their sources and selected five rows. The merge log records an independent comparison of all 4,536 keys and manual review of the five records. | [Merge log](../exercises/06-merge-log.md) · [Script](../scripts/merge_regional.py) · [C4][merge-chat] |
 | Present · 2026-12-20 | Codex, GPT-6 · Exercise 6 documentation | “finish documentation and do explain about all mergin stuff and ideas i have given to do” | Codex documented Maira’s choices, illustrated the three-field key with Calabria and updated the tracker, methodology and report. | [Data trail](../docs/data-trail.md) · [Report text](../report/about-the-data.md) · [C4][merge-chat] |
+| Analyze · 2026-12-20 | Codex, GPT-6 · Indicators and interpretation (Restricted) | “review and improve the **Calculating Indicators and Analysis** part” · Maira specified the indicators, asked to preserve Notebook 03 and proposed comparing 2022–2024 with 2022–2025. She clarified why the regional summer comparison belongs in Notebook 04 and distinguished stable peak timing from changes in concentration. | Codex restored Notebook 03, created and ran Notebook 04, drafted interpretations and checked peak months and Calabria’s results separately from the merged CSV. Maira’s independent verification and reason for using AI remain to be recorded. | [Notebook 04](../notebooks/04_indicators_and_analysis.ipynb) · [C5][indicators-chat] |
+| Present · 2026-12-20 | Codex, GPT-6 · Documentation | “document this part” | Codex documented the methods, findings, sensitivity check and division of work. | [Methods](../docs/indicator-options.md#notebook-04) · [Worked check](../docs/data-trail.md#including-2025) · [C5][indicators-chat] |
 
 **[C4 · Exercise 6][merge-chat]** — Maira’s reason for using AI for the direct merge and counts is pending.
 
@@ -55,3 +59,4 @@ Before submission, check that readers can open the shared conversations and find
 [codex]: https://chatgpt.com/s/cx_6b26efdc74308191b1e098d0adebfdc4
 [analysis-chat]: https://chatgpt.com/s/cx_6b2809b33f34819189096c2d6241530c
 [merge-chat]: https://chatgpt.com/s/cx_6b284edd92448191afc240e9dabf1b16
+[indicators-chat]: https://chatgpt.com/s/cx_6b285b1e68d48191b5c8bb6e0f3ab62c

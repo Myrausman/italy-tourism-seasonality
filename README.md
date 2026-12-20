@@ -2,7 +2,7 @@
 
 Individual Data Visualization project · MSc in Data Science · University of Milano-Bicocca · 2026/27
 
-**Current stage** — [Exercises 1–6](exercises/README.md) have deliverables in the repository. The [cleaning report](exercises/04-cleaning-report.md) accounts for all 9,288 source observations. The [quality comparison](exercises/05-quality-comparison.pdf) assesses both publishers. The [regional merge](#regional-merge) pairs arrivals and nights for all 4,536 keys. [Descriptive analysis](#descriptive-analysis) covers Q1. The remaining v1 indicators and visualisations are pending.
+**Current stage** — [Exercises 1–6](exercises/README.md) have deliverables in the repository. The [cleaning report](exercises/04-cleaning-report.md) accounts for all 9,288 source observations. The [quality comparison](exercises/05-quality-comparison.pdf) assesses both publishers. The [regional merge](#regional-merge) pairs arrivals and nights for all 4,536 keys. [Descriptive analysis](#descriptive-analysis) covers Q1. [Indicators and analysis](#indicators-and-analysis) extends Q1 and examines Q2 and Q4. The winter comparison remains pending in v1.
 
 ## Current research questions
 
@@ -48,7 +48,7 @@ Tested with Python 3.13.9, pandas 3.1.2 and JupyterLab 4.7.0. From the repositor
 ```bash
 python3 -m venv .venv
 source .venv/bin/activate
-python -m pip install pandas==3.1.2 jupyterlab==4.7.0
+python -m pip install pandas==3.1.2 jupyterlab==4.7.0 matplotlib==3.11.2
 jupyter lab notebooks/01_initial_exploration.ipynb
 ```
 
@@ -73,6 +73,12 @@ With the environment activated, run `python scripts/merge_regional.py` from the 
 [03 · Descriptive analysis](notebooks/03_descriptive_analysis.ipynb) verifies the cleaned tables against the archived sources, summarises monthly volumes and compares summer shares. With the environment above activated, run `jupyter lab notebooks/03_descriptive_analysis.ipynb` from the repository root and select **Restart Kernel and Run All Cells**. The notebook reads the archived files, crosswalk and v1 tables without modifying them.
 
 Calabria recorded the highest summer shares for both measures in all six years. The [2024 calculation](docs/data-trail.md#calabria-in-2024) illustrates how to reproduce the figures. ISTAT’s [coverage change in 2025](exercises/04-cleaning-report.md#4-limits-of-my-data) limits comparisons across years.
+
+## Indicators and analysis
+
+[04 · Indicators and analysis](notebooks/04_indicators_and_analysis.ipynb) uses the merged regional data to compare monthly activity, summer concentration and year-round variation by region and guest residence. It runs independently of Notebook 03. Open it in JupyterLab and select **Restart Kernel and Run All Cells**.
+
+The [methods and results](docs/indicator-options.md#notebook-04) explain how the monthly index relates to the original share measure. Adding 2025 to the 2022–2024 comparison left the peak month unchanged in every region for both arrivals and nights. The [worked sensitivity check](docs/data-trail.md#including-2025) shows how the strength of the peak can still change.
 
 ## Source checks
 
