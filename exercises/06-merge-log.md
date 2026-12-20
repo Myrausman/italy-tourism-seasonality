@@ -37,11 +37,11 @@ For example, the domestic and foreign arrivals add up to 265,255. Including the 
 
 ### How the script checks the join
 
-Run `python scripts/merge_regional.py` from the repository root with pandas installed. The script regenerates the [five-column CSV](../data/merged/regional_arrivals_nights.csv) after checking the keys and coverage.
+Run `python scripts/merge_regional.py --check` from the repository root with pandas installed to verify the [saved CSV](../data/merged/regional_arrivals_nights.csv) without changing any files. To rebuild it, run `python scripts/merge_regional.py`. The script checks a temporary CSV before replacing the saved copy.
 
 1. Read both cleaned files and check for missing values. The one-to-one validation rejects repeated keys in either input.
 2. Keep every key in the full outer join. The temporary `_merge` column identifies matches (`both`), arrivals alone (`left_only`) and nights alone (`right_only`). If any key appears on only one side, the script prints the affected keys and stops before export.
-3. Check every expected combination of area, month and residence. Save `geo`, `period`, `residence`, `arrivals` and `nights`. Reopen the CSV and compare each measure with its cleaned source.
+3. Check every combination of the 21 areas in the [crosswalk](../data/istat_eurostat_crosswalk.csv), 72 months and three residence groups. Save `geo`, `period`, `residence`, `arrivals` and `nights`. Reopen the CSV and compare each measure with its cleaned source.
 
 ## 2. Merge results
 
@@ -53,6 +53,8 @@ Run `python scripts/merge_regional.py` from the repository root with pandas inst
 | Unmatched codes | None | None |
 | Duplicate keys | 0 | 0 |
 | Duplicate rows | 0 | 0 |
+| Missing cells | 0 | 0 |
+| Source rows lost | 0 | 0 |
 | Observations | 4,536 | 4,536 |
 
 ## 3. Corrections
@@ -81,4 +83,4 @@ The script selected these rows with `sample(n=5, random_state=42)`. Find each ke
 | ITH3 | 2021-01 | TOTAL | 111,283 | 489,229 |
 | ITG2 | 2020-05 | DOM | 6,387 | 23,837 |
 
-AI assisted with the merge and automated checks. The independent verification was subsequently completed by comparing the merged dataset against both original cleaned datasets. All 4,536 records matched by key, and all arrivals and overnight stays values agreed with their corresponding source records. The five selected sample records were also checked manually. No unmatched records, duplicate keys, missing values or value discrepancies were found.
+AI assisted with the merge codes and automated checks. The independent verification was subsequently completed by comparing the merged dataset against both original cleaned datasets. All 4,536 records matched by key, and all arrivals and overnight stays values agreed with their corresponding source records. The five selected sample records were also checked manually. No unmatched records, duplicate keys, missing values or value discrepancies were found.
