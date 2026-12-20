@@ -5,6 +5,7 @@ Use the [detailed log](README.md) for dates, prompt excerpts and iterations. The
 - **[C1 · Codex project conversation][codex]** · GPT-6, link provided on 19 December 2026. [Partial setup record](conversations/2026-12-15-setup.md).
 - **C2** · ChatGPT, dataset discovery reported by Maira. Confirm the model, dates, wording and outcomes from the original chat.
 - **[C3 · Notebook 03 and Exercise 5][analysis-chat]** · Codex, GPT-6, link provided on 20 December 2026.
+- **C4 · Exercise 6** · Codex, GPT-6, 20 December 2026. Conversation link pending.
 
 Keep the complete project conversations. For each final row, link directly to the applicable conversation and give the date and a searchable prompt excerpt. A conversation link can appear in several rows. Test reader access before submission.
 
@@ -21,6 +22,7 @@ Keep the complete project conversations. For each final row, link directly to th
 | [C1][codex] | Report drafting · “linking it in 1 md file” | Source credits, context, Q1 and data trail drafted | Compare credits to publisher terms and follow one number to its source |
 | [C3][analysis-chat] · 20 Dec 2026 | Notebook 03 · “Confirm the analytical data is ready” | Maira supplied the initial code and interpreted the results herself. Codex revised the code, computed summer shares and provided preliminary interpretations. | Document the reason for AI assistance and the independent numerical checks. |
 | [C3][analysis-chat] · 20 Dec 2026 | Exercise 5 and documentation · “Compare their approaches” | Maira supplied the introduction, ISTAT and Eurostat sections, sources, comparison and limitations for the revised [report](../exercises/05-quality-comparison.pdf). Codex verified figures and edited the text. Maira chose complementary assessments for arrivals and nights, replacing Codex’s initial preference for ISTAT. | Check the final text against both publishers’ methods. |
+| C4 · 20 Dec 2026 | Exercise 6 · “lets use three shared columns” (Restricted) | Maira selected the regional sources, three keys, expected size and checks. Codex wrote and ran the join, verified counts and documented the method. | The [merge log](../exercises/06-merge-log.md) records independent verification of all 4,536 pairs and five manual checks. Reason for using AI pending. |
 
 ## Notebook 03 · Numerical checks to document
 
