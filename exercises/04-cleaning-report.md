@@ -5,7 +5,7 @@
 **Name:** Maira Usman  
 **Project:** Beyond Summer: Visualizing Tourism Seasonality Across Italian Regions (2020–2025)
 
-**Cleaning report · v1** · 18 December 2026
+**Cleaning report · v1** · 18 December 2026 · Checks updated 20 December 2026
 
 [Exercise instructions](https://elearning.unimib.it/mod/page/view.php?id=1727294) · [Module 5 templates](https://elearning.unimib.it/mod/page/view.php?id=1727291)
 
@@ -13,12 +13,12 @@
 
 ### About my data
 
-I am comparing when guests arrive with when they spend nights in accommodation. One guest staying five nights contributes one arrival and five nights. The two regional files cover the same 21 areas. The national file provides a separate winter benchmark. All three cover January 2020 to December 2025. I kept the Lombardia and Piemonte provincial files for [Exercise 2](02-ckan.md) only.
+I am comparing when guests arrive with when they spend nights in accommodation. One guest staying five nights contributes one arrival and five nights. The two regional files cover the same 21 areas. The national file gives Italy’s overnight stays for every month from January 2020 to December 2025. I use all 72 months to check the regional figures. Selecting winter months for Q3 is a later analysis step. Both regional files cover the same period. I kept the Lombardia and Piemonte provincial files for [Exercise 2](02-ckan.md) only.
 
 | Original dataset | Publisher | Rows | Columns | Purpose |
 | --- | --- | ---: | ---: | --- |
 | [Regional nights](../data/raw/eurostat/2026-12-16/tour_occ_nin2m.csv) | Eurostat | 4,536 | 12 | Regional comparisons for Q1–Q4 |
-| [National nights](../data/raw/eurostat/2026-12-16/tour_occ_nim.csv) | Eurostat | 216 | 11 | Italy’s published series for Q3 |
+| [National nights](../data/raw/eurostat/2026-12-16/tour_occ_nim.csv) | Eurostat | 216 | 11 | Monthly national totals, regional checks and Q3 |
 | [Regional arrivals](../data/raw/istat/2026-12-17/arrivals.csv) | ISTAT | 4,536 | 30 | Compare summer arrivals and nights for Q1 |
 
 ### Initial inspection
@@ -42,7 +42,7 @@ The original plan is preserved in Git commit `3893848` (`git show 3893848:exerci
 
 ## 2. Cleaning log
 
-I kept the dated raw files unchanged. Each notebook creates a working copy and a separate table called `clean` in memory. The only new files are the three `v1` exports. The log distinguishes these in-memory steps from saved versions.
+I kept the dated raw files unchanged. Each notebook creates a working copy and a separate table called `clean` in memory. The three four-column CSVs in [v1](../data/cleaned/v1/) are analytical copies. They retain every count and use standardised keys. The [raw files](../data/raw/) retain the source codes, flags, notes and original column names. The crosswalk is a separate lookup table. The log distinguishes these in-memory steps from saved versions.
 
 | Step | What changed | Rows or cells affected | File version (before → after) |
 | --- | --- | --- | --- |
@@ -61,7 +61,7 @@ I kept the dated raw files unchanged. Each notebook creates a working copy and a
 
 **What stays in the archive.** Both Eurostat files retain `DATAFLOW`, `LAST UPDATE`, `freq` (regional `A` with a separate month, national `M`), `unit=NR`, `nace_r2=I551-I553`, `OBS_FLAG` and `CONF_STATUS`. The last two were blank. ISTAT retains the flow, monthly frequency, arrivals measure, adjustment, accommodation, activity, locality, urbanisation, coastal and room-size fields. Its 16 empty fields were `OBS_STATUS`, 12 note columns, `BASE_PER`, `UNIT_MEAS` and `UNIT_MULT`. The notebooks display the excluded fields and values. The [source register](../data/README.md) records the metadata and terms.
 
-**Versioning.** The source files are the saved copies before column selection. Every later step can be reconstructed from them. No source was overwritten and no intermediate CSV versions were created. The export cells use `mode='x'` to protect existing files. Keep v1 before revising any transformation and write later revisions to a new folder such as `v2`. Preserve a copy before any future irreversible edit.
+**Versioning.** The source files are the saved copies before column selection. Every later step can be reconstructed from them. No source was overwritten and no intermediate CSV versions were created. The export cells use `mode='x'` to create missing files. If a file already exists, they compare it with the reconstructed table and stop on a difference without overwriting it. Keep v1 before revising any transformation and write later revisions to a new folder such as `v2`. Preserve a copy before any future irreversible edit.
 
 ## 3. Before and after
 
@@ -83,11 +83,29 @@ Each cell shows **before → after**.
 | Duplicate observation keys | 0 → 0 | 0 → 0 | 0 → 0 |
 | Months per destination and residence group | 72 → 72 | 72 → 72 | 72 → 72 |
 
-The blank cells disappeared because their entire columns were empty. No missing value was filled. The regional nights file lost one additional column when year and month became one field. The exports contain `geo`, `period`, `residence` and either `nights` or `arrivals`. A CSV stores text, so check the inferred count type when reopening it.
+### Why no values were filled
+
+All 82,080 blank cells belonged to entirely empty metadata columns. No column was partly empty. The notebooks read blanks as empty strings (`keep_default_na=False`) and explicitly checked for blanks and markers such as `:`, `..`, `NA` and `NULL`. Every expected destination, month and residence combination was present, and all 9,288 counts were numeric.
+
+I excluded the empty columns from the analysis copies and kept the originals. I did not fill any cells or delete any rows. A zero would mean a recorded count of zero. Calling a blank flag “confirmed” would claim a status the file does not establish.
+
+The regional nights file lost one additional column when year and month became one field. The exports contain `geo`, `period`, `residence` and either `nights` or `arrivals`. A CSV stores text, so check the inferred count type when reopening it.
+
+### Checking destination names
+
+The [geographical crosswalk](../data/istat_eurostat_crosswalk.csv) records the original ISTAT code and name and the corresponding Eurostat code and name for all 21 destinations. Nine codes differ. Comparing the [ISTAT labels](../data/raw/istat/2026-12-17/metadata.xml) with the [Eurostat labels](../data/raw/eurostat/2026-12-16/manifest.json) after ignoring case and repeated whitespace gave 18 matching names. I checked the three remaining labels separately.
+
+| Pair | Reason for the difference |
+| --- | --- |
+| ITC2 → ITC2 | Valle d’Aosta/Vallée d’Aoste uses different apostrophes and spacing around the slash. |
+| ITD1 → ITH1 | Eurostat includes “di” in the name of the autonomous province of Bolzano/Bozen. The slash spacing also differs. |
+| ITD2 → ITH2 | Eurostat includes “di” in the name of the autonomous province of Trento. |
+
+Both notebooks display the full table and check these exact exceptions before accepting the correspondence. Each code appears once on each side. The names support the pairing but cannot establish whether boundaries changed over time.
 
 ### Verification against the originals
 
-Run `python exercises/check_v1.py` from the repository root with pandas installed. The [read-only check](check_v1.py) translates each saved key back to its source format and compares the count with the original. It also prints the 15 seeded sample pairs. Examples below use zero-based pandas row indices.
+Run `python exercises/check_v1.py` from the repository root with pandas installed. The [read-only verification script](check_v1.py) checks the crosswalk against both sets of archived names, then translates each saved key back to its source format and compares the count with the original. It also prints the 15 seeded sample pairs. Examples below use zero-based pandas row indices.
 
 | Original row | Source fields | Saved fields | Count before → after |
 | --- | --- | --- | ---: |
@@ -95,7 +113,7 @@ Run `python exercises/check_v1.py` from the repository root with pandas installe
 | National nights 201 | IT, 2024-10, TOTAL | IT, 2024-10, TOTAL | 31,416,979 → 31,416,979 |
 | Regional arrivals 1334 | ITD3, 2023-03, IT | ITH3, 2023-03, DOM | 463,466 → 463,466 |
 
-All 9,288 counts matched. Domestic and foreign counts added up to the total for every destination-month. Regional nights summed to the national figure in all 216 month and residence combinations. The two regional files have identical sets of 4,536 keys. No datasets have been merged.
+All 9,288 counts matched. Domestic and foreign counts added up to the total for every destination-month. Regional nights summed to the national figure in all 216 month and residence combinations. The [exploration notebook](../notebooks/01_initial_exploration.ipynb) checks the raw files in section 3.3. The script repeats the comparison on v1. Both found zero differences in 72 domestic, 72 foreign and 72 total comparisons. The two regional files have identical sets of 4,536 keys. No datasets have been merged.
 
 I ran the cleaning cells and reviewed their outputs. Codex helped with pandas, metadata, documentation and verification. Codex also reproduced the four notebooks in a separate folder and obtained byte-identical exports. The [AI log](../ai/README.md) distinguishes these automated checks from my own review.
 
@@ -103,5 +121,5 @@ I ran the cleaning cells and reviewed their outputs. Codex helped with pandas, m
 
 - **Potential biases.** Nights give longer stays more weight. A guest changing hotels can generate several arrivals. Day trips and unpaid stays with relatives are outside these accommodation statistics. The pandemic years may distort seasonal comparisons, so I will also examine 2022–2025.
 - **Inaccuracies.** [Italy’s Eurostat quality report, section 18](https://ec.europa.eu/eurostat/cache/metadata/EN/tour_occ_esmssp_it.htm) describes estimates for non-response. Blank flags and matching totals cannot establish that every count is final or error-free.
-- **Changes of method.** Accommodation classifications and reporting coverage can change. The Italian report concerns 2021. I cannot identify a specific break in these extracts from these checks alone. The code mapping establishes matching names, but does not independently verify historical boundaries.
+- **Change in ISTAT coverage from January 2025.** The [monthly dataflow description](../data/raw/istat/2026-12-17/metadata.xml) for [122_54_DF_DCSC_TUR_3](https://esploradati.istat.it/SDMXWS/rest/dataflow/IT1/122_54_DF_DCSC_TUR_3/1.0?references=all) says holiday dwellings now include short-term or tourist rentals run on a non-business basis. ISTAT identifies a break in the non-hotel series and the totals. Our arrivals extract uses all accommodation types combined, so the change affects the scope of the 2025 figures. An increase could partly reflect wider reporting. Even the summer share could change if these rentals have a different seasonal pattern. The file cannot isolate their contribution. I kept all 2025 observations and will flag this limitation when comparing years. The archived Eurostat files do not establish whether the same change applies to nights.
 - **Missing information.** These tables cannot identify unique visitors, link arrivals to departure dates or separate the accommodation types within the published total. A stay starting in May can contribute nights in June. A difference between summer shares alone cannot establish its cause.

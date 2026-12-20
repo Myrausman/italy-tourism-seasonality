@@ -60,7 +60,7 @@ The three [cleaning notebooks](docs/roadmap.md#cleaning-notebooks) read the arch
 
 With the environment above activated, run `python exercises/check_v1.py` from the repository root to verify the saved counts against the raw files. This command only reads data.
 
-To regenerate v1 without touching existing files, copy `data/raw/` and the three notebooks into a fresh folder with the same `data/raw/` and `notebooks/` layout. Run each notebook with a fresh kernel. The last cells create the three CSVs and refuse to overwrite an existing export. In a checkout containing v1, skip those final cells when reviewing the notebooks. Save revisions under a new version folder.
+Run each cleaning notebook from start to finish with a fresh kernel. The last cell creates a missing export or checks the existing file without overwriting it. To regenerate v1 separately, copy `data/raw/`, the [geographical crosswalk](data/istat_eurostat_crosswalk.csv) and the notebooks into a fresh folder with the same relative paths. Save revisions under a new version folder.
 
 ## Source checks
 
