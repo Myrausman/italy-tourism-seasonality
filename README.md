@@ -2,7 +2,7 @@
 
 Individual Data Visualization project · MSc in Data Science · University of Milano-Bicocca · 2026/27
 
-**Current stage** — [Exercises 1–4](exercises/README.md) are complete under the available instructions. The [cleaning report](exercises/04-cleaning-report.md) documents how the three [v1 tables](data/cleaned/v1/) preserve all 9,288 observations. Integration and visualisation are still pending. The earlier indicator draft needs updating for v1.
+**Current stage** — [Exercises 1–4](exercises/README.md) are complete under the available instructions. The [cleaning report](exercises/04-cleaning-report.md) documents how the three [v1 tables](data/cleaned/v1/) preserve all 9,288 observations. The [descriptive analysis](#descriptive-analysis) covers Q1. Integration, the remaining indicators on v1 and visualisations are pending.
 
 ## Current research questions
 
@@ -10,7 +10,7 @@ Individual Data Visualization project · MSc in Data Science · University of Mi
 
 Which Italian regions have the highest summer concentration of tourism, and how do the results differ between guest arrivals and overnight stays?
 
-For each year from 2020 to 2025, compare the June–August share of each region’s annual arrivals with its share of annual nights. [ISTAT arrivals](docs/data-trail.md#istat-arrivals-for-q1) will be compared with Eurostat nights. The draft calculations currently cover nights only.
+For each year from 2020 to 2025, the analysis compares the June–August share of each region’s annual [ISTAT arrivals](docs/data-trail.md#istat-arrivals-for-q1) with its share of annual Eurostat nights.
 
 **Why it matters**
 
@@ -22,7 +22,7 @@ Regional tourism planners need to know when demand peaks to plan staffing and se
 - **Q3** How did winter tourism change across Italy and its regions from winter 2020/21 to 2024/25, in nights and as a share of the July–June total?
 - **Q4** Which regions have the most evenly distributed overnight stays across the twelve months of each year?
 
-The [measurement decisions](docs/indicator-options.md) cover 21 NUTS 2 areas, with Trento and Bolzano/Bozen reported separately. Compare the full period with 2022–2025 to see how including the pandemic years affects the picture. The choice of how to summarise several years remains open.
+The [measurement decisions](docs/indicator-options.md) cover 21 NUTS 2 areas, with Trento and Bolzano/Bozen reported separately. Compare the full period with 2022–2025 to see how including the pandemic years affects the picture. For Q1, the national averages give each year equal weight.
 
 ## Repository guide
 
@@ -61,6 +61,12 @@ The three [cleaning notebooks](docs/roadmap.md#cleaning-notebooks) read the arch
 With the environment above activated, run `python exercises/check_v1.py` from the repository root to verify the saved counts against the raw files. This command only reads data.
 
 Run each cleaning notebook from start to finish with a fresh kernel. The last cell creates a missing export or checks the existing file without overwriting it. To regenerate v1 separately, copy `data/raw/`, the [geographical crosswalk](data/istat_eurostat_crosswalk.csv) and the notebooks into a fresh folder with the same relative paths. Save revisions under a new version folder.
+
+## Descriptive analysis
+
+[03 · Descriptive analysis](notebooks/03_descriptive_analysis.ipynb) verifies the cleaned tables against the archived sources, summarises monthly volumes and compares summer shares. With the environment above activated, run `jupyter lab notebooks/03_descriptive_analysis.ipynb` from the repository root and select **Restart Kernel and Run All Cells**. The notebook reads the archived files, crosswalk and v1 tables without modifying them.
+
+Calabria recorded the highest summer shares for both measures in all six years. The [2024 calculation](docs/data-trail.md#calabria-in-2024) illustrates how to reproduce the figures. ISTAT’s [coverage change in 2025](exercises/04-cleaning-report.md#4-limits-of-my-data) limits comparisons across years.
 
 ## Source checks
 

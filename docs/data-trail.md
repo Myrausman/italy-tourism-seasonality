@@ -7,7 +7,7 @@ Use this page for the methodology section. The [source register](../data/README.
 | Source and original file | How it was obtained | Where to inspect it | Intended use |
 | --- | --- | --- | --- |
 | [Eurostat regional](../data/raw/eurostat/2026-12-16/tour_occ_nin2m.csv) | [OpenSDMX script](../scripts/download_eurostat.py) | Sections 1 and 3 | Q1–Q4, 21 NUTS 2 areas. Combine year in `TIME_PERIOD` with `month`. |
-| [Eurostat Italy](../data/raw/eurostat/2026-12-16/tour_occ_nim.csv) | [OpenSDMX script](../scripts/download_eurostat.py) | Sections 2 and 3 | Q3, published national series. `TIME_PERIOD` already contains year and month. |
+| [Eurostat Italy](../data/raw/eurostat/2026-12-16/tour_occ_nim.csv) | [OpenSDMX script](../scripts/download_eurostat.py) | Sections 2 and 3 | Q1 and Q3, published national series. `TIME_PERIOD` already contains year and month. |
 | [ISTAT guest arrivals](../data/raw/istat/2026-12-17/arrivals.csv) | [OpenSDMX script](../scripts/download_istat.py) | Section 4 · [Coverage checks](../exercises/03-opensdmx.md#istat-arrivals-for-q1) | Q1, all origins (`WORLD`) |
 
 The section numbers refer to the [exploration notebook](../notebooks/01_initial_exploration.ipynb). The [Eurostat checks](../scripts/validate_eurostat.py) also run directly on the archived extracts.
@@ -16,23 +16,28 @@ The section numbers refer to the [exploration notebook](../notebooks/01_initial_
 
 1. **Cleaning.** The [three notebooks](roadmap.md#cleaning-notebooks) produce [regional nights](../data/cleaned/v1/regional_nights.csv), [national nights](../data/cleaned/v1/national_nights.csv) and [regional arrivals](../data/cleaned/v1/regional_arrivals.csv). The [Exercise 4 report](../exercises/04-cleaning-report.md) documents the changes and [verification script](../exercises/check_v1.py). Earlier trial files outside v1 are excluded.
 2. **Integration, proposed for Exercise 6.** For Q1 filter both regional tables to `residence=TOTAL`, then compare keys on `geo` and `period`. Expect 1,512 matched pairs if both inputs remain unchanged. For all groups include `residence` in the key. Keep national nights separate.
-3. **Analysis.** The older indicator draft predates v1. Use the cleaned `nights` and `arrivals` columns and select the published total once. Check coverage and positive denominators before calculating.
+3. **Descriptive analysis.** [Notebook 03](../notebooks/03_descriptive_analysis.ipynb) verifies all 4,536 regional keys across the two sources. Regional nights agree with Italy in all 216 month and residence combinations. Selecting only `TOTAL` leaves 1,512 area-months per measure. The notebook calculates regional shares separately and displays results without exporting a merged dataset.
 4. **Visualisation.** Link each chart to its checked table and question when it exists.
 
-| Question | Draft file under `data/processed/` | Calculation |
+| Question | Analysis or planned output | Calculation |
 | --- | --- | --- |
-| Q1 | `summer.csv` | Current draft covers nights only. Plan the same calculation separately for both measures, 100 × June–August total / calendar-year total. |
+| Q1 | Notebook 03, section 5 | 100 × June–August total / calendar-year total, separately for arrivals and nights. |
 | Q2 | `monthly.csv` | 100 × monthly nights / calendar-year nights for Lombardia, Liguria and Puglia separately |
 | Q3 | `winter.csv` | December–February nights and 100 × those nights / July–June nights. Winter 2020/21 runs from December 2020 through February 2021 within July 2020–June 2021. |
 | Q4 | `consistency.csv` | Population standard deviation of the twelve monthly counts / their mean, by region and calendar year |
 
 See the [indicator decisions](indicator-options.md) for limitations and the shorter comparison period.
 
-## Trace one draft value
+## Calabria in 2024
 
-In the regional CSV, filter to `geo=ITC4` (Lombardia), `TIME_PERIOD=2022` and the series above. Check that the twelve months each appear once. Compare the sum of M06, M07 and M08 with the sum of all twelve months.
+Filter each regional v1 table to `geo=ITF6`, `residence=TOTAL` and the twelve months of 2024. Divide the sum for June, July and August by the annual sum.
 
-The preliminary row in `summer.csv` gives 14,848,287 / 38,971,545 × 100 = 38.10% rounded. This is a worked example for independent checking. Confirm it again after cleaning before using it in the report.
+| Measure | June–August | Full year | Summer share |
+| --- | ---: | ---: | ---: |
+| Arrivals | 1,040,003 | 1,750,079 | 59.43% |
+| Overnight stays | 5,890,673 | 8,143,970 | 72.33% |
+
+For Italy, the notebook sums regional arrivals and uses published national nights. The gap in percentage points equals the nights share minus the arrivals share, calculated before rounding. The 2020–2025 and 2022–2025 comparisons average annual national shares with equal weight per year.
 
 ## ISTAT arrivals for Q1
 
@@ -49,4 +54,4 @@ On 16 December 2026 Codex checked the [ISTAT accommodation survey](https://www.i
 
 Each measure had 1,512 unique area-months with numeric values, no duplicates and no missing months. All 1,512 ISTAT nights counts matched the archived Eurostat regional `TOTAL` counts. This checks alignment of the two extracts. The counts may share an underlying source.
 
-Proposed comparison for each region and year — divide June–August arrivals by all twelve months of arrivals and multiply by 100. Show this alongside the existing summer share of nights. [Arrivals count guests checking in](https://www.istat.it/wp-content/uploads/2022/09/22_ISTAT_MILeS2022_Diceglie_Cavedo.pdf#page=4). Guests can check in more than once. Both measures exclude day trips. The [source register](../data/README.md) records reuse terms. Independent review remains pending.
+[Arrivals count guests checking in](https://www.istat.it/wp-content/uploads/2022/09/22_ISTAT_MILeS2022_Diceglie_Cavedo.pdf#page=4). Guests can check in more than once. Both measures exclude day trips. The [source register](../data/README.md) records reuse terms. Independent review remains pending.
