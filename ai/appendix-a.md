@@ -5,7 +5,7 @@ Use the [detailed log](README.md) for dates, prompt excerpts and iterations. The
 - **[C1 · Codex project conversation][codex]** · GPT-6, link provided on 19 December 2026. [Partial setup record](conversations/2026-12-15-setup.md).
 - **C2** · ChatGPT, dataset discovery reported by Maira. Confirm the model, dates, wording and outcomes from the original chat.
 
-Keep both complete project conversations. For each final row, link directly to the applicable conversation and give the date and a searchable prompt excerpt. A conversation link can appear in several rows. Test reader access before submission.
+The 20 December entries require confirmation that the shared C1 link includes those exchanges. Keep the complete project conversations. For each final row, link directly to the applicable conversation and give the date and a searchable prompt excerpt. A conversation link can appear in several rows. Test reader access before submission.
 
 | Chat | Purpose and prompt cue | Decision or output | What to check personally |
 | --- | --- | --- | --- |
@@ -18,6 +18,15 @@ Keep both complete project conversations. For each final row, link directly to t
 | [C1][codex] | Cleaning trial · “now lets work on cleaning” | Restricted trial rejected. Maira chose to do cleaning herself with selective coding help | Record why AI was initially used, what was checked and why the trial was rejected |
 | [C1][codex] | Analysis · “compare possible indicators” | Student chose periods, cases and CV. Preliminary calculations await review | Recalculate one share and check the winter boundaries |
 | [C1][codex] | Report drafting · “linking it in 1 md file” | Source credits, context, Q1 and data trail drafted | Compare credits to publisher terms and follow one number to its source |
+| Link pending · 20 Dec 2026 | Notebook 03 · “Confirm the analytical data is ready” | Maira supplied the draft, flagged a pandas warning and requested all three previews. Codex revised the code, computed summer shares and drafted interpretations. | Record the reason for restricted use, reproduce a share and assess the conclusions against the data. |
+| Link pending · 20 Dec 2026 | Exercise 5 and documentation · “Compare their approaches” | Codex drafted the publisher comparison and updated project documentation. | Check both publishers’ methods and justify the preferred approach. |
+
+## Notebook 03 · Personal verification pending
+
+The [Learning Agreement](https://elearning.unimib.it/mod/page/view.php?id=1722584) permits analysis code assistance and classifies AI-computed results and interpretation as Restricted. The following checks are pending.
+
+- Recalculate Calabria’s 2024 summer shares from the twelve monthly `TOTAL` rows for `ITF6` in each regional file. Compare the results with the [worked example](../docs/data-trail.md#calabria-in-2024).
+- Check which region ranked first for each measure in each year. Explain how the 2025 coverage change limits interpretation.
 
 ## Recording a check
 
