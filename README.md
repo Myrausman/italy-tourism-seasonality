@@ -2,7 +2,7 @@
 
 Individual Data Visualization project · MSc in Data Science · University of Milano-Bicocca · 2026/27
 
-**Current stage** — [Exercises 1–4](exercises/README.md) are complete under the available instructions. The [cleaning report](exercises/04-cleaning-report.md) documents how the three [v1 tables](data/cleaned/v1/) preserve all 9,288 observations. The [descriptive analysis](#descriptive-analysis) covers Q1. Integration, the remaining indicators on v1 and visualisations are pending.
+**Current stage** — [Exercises 1–6](exercises/README.md) have deliverables in the repository. The [cleaning report](exercises/04-cleaning-report.md) accounts for all 9,288 source observations. The [quality comparison](exercises/05-quality-comparison.pdf) assesses both publishers. The [regional merge](#regional-merge) pairs arrivals and nights for all 4,536 keys. [Descriptive analysis](#descriptive-analysis) covers Q1. The remaining v1 indicators and visualisations are pending.
 
 ## Current research questions
 
@@ -61,6 +61,12 @@ The three [cleaning notebooks](docs/roadmap.md#cleaning-notebooks) read the arch
 With the environment above activated, run `python exercises/check_v1.py` from the repository root to verify the saved counts against the raw files. This command only reads data.
 
 Run each cleaning notebook from start to finish with a fresh kernel. The last cell creates a missing export or checks the existing file without overwriting it. To regenerate v1 separately, copy `data/raw/`, the [geographical crosswalk](data/istat_eurostat_crosswalk.csv) and the notebooks into a fresh folder with the same relative paths. Save revisions under a new version folder.
+
+## Regional merge
+
+For [Exercise 6](exercises/06-merge-log.md), I chose to compare arrivals and overnight stays for the same destination, month and visitor residence group. The [merged CSV](data/merged/regional_arrivals_nights.csv) preserves all three groups. For Q1, select `residence=TOTAL` to obtain 1,512 destination-months. The [Calabria example](docs/data-trail.md#calabria-in-2024) shows how the two summer shares are calculated.
+
+With the environment activated, run `python scripts/merge_regional.py` from the repository root. This regenerates the merged CSV and checks it against both cleaned inputs. The inputs stay unchanged.
 
 ## Descriptive analysis
 

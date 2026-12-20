@@ -24,7 +24,9 @@ The [ISTAT checks](../exercises/03-opensdmx.md#istat-arrivals-for-q1) found that
 
 ## Cleaning and merge
 
-The [Exercise 4 report](../exercises/04-cleaning-report.md) documents the three [cleaned tables](../data/cleaned/v1/). I combined Eurostat regional dates, standardised residence labels and aligned nine ISTAT destination codes with Eurostat. Each table keeps four fields. All 9,288 observations matched their original counts. No join has been performed.
+The [Exercise 4 report](../exercises/04-cleaning-report.md) documents the three [cleaned tables](../data/cleaned/v1/). I combined Eurostat regional dates, standardised residence labels and aligned nine ISTAT destination codes with Eurostat. Each table keeps four fields. All 9,288 observations matched their original counts. No missing counts required estimation.
+
+For [Exercise 6](../exercises/06-merge-log.md), I chose to pair ISTAT arrivals with Eurostat overnight stays to compare their summer concentration. Each [merged row](../data/merged/regional_arrivals_nights.csv) covers the same destination, month and residence group in both sources. A full outer join checked for missing counterparts on either side. All 4,536 keys matched once, with no duplicates or corrections. Selecting the published total leaves 1,512 destination-months for Q1. I calculate each measure’s summer share using its own annual total.
 
 ## Why these sources
 

@@ -113,7 +113,7 @@ Run `python exercises/check_v1.py` from the repository root with pandas installe
 | National nights 201 | IT, 2024-10, TOTAL | IT, 2024-10, TOTAL | 31,416,979 → 31,416,979 |
 | Regional arrivals 1334 | ITD3, 2023-03, IT | ITH3, 2023-03, DOM | 463,466 → 463,466 |
 
-All 9,288 counts matched. Domestic and foreign counts added up to the total for every destination-month. Regional nights summed to the national figure in all 216 month and residence combinations. The [exploration notebook](../notebooks/01_initial_exploration.ipynb) checks the raw files in section 3.3. The script repeats the comparison on v1. Both found zero differences in 72 domestic, 72 foreign and 72 total comparisons. The two regional files have identical sets of 4,536 keys. No datasets have been merged.
+All 9,288 counts matched. Domestic and foreign counts added up to the total for every destination-month. Regional nights summed to the national figure in all 216 month and residence combinations. The [exploration notebook](../notebooks/01_initial_exploration.ipynb) checks the raw files in section 3.3. The script repeats the comparison on v1. Both found zero differences in 72 domestic, 72 foreign and 72 total comparisons. The two regional files have identical sets of 4,536 keys. Exercise 4 ended with three separate cleaned tables. [Exercise 6](06-merge-log.md) subsequently joined the two regional tables.
 
 I ran the cleaning cells and reviewed their outputs. Codex helped with pandas, metadata, documentation and verification. Codex also reproduced the four notebooks in a separate folder and obtained byte-identical exports. The [AI log](../ai/README.md) distinguishes these automated checks from my own review.
 

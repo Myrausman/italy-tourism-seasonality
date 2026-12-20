@@ -15,7 +15,7 @@ The section numbers refer to the [exploration notebook](../notebooks/01_initial_
 ## From inspection to analysis
 
 1. **Cleaning.** The [three notebooks](roadmap.md#cleaning-notebooks) produce [regional nights](../data/cleaned/v1/regional_nights.csv), [national nights](../data/cleaned/v1/national_nights.csv) and [regional arrivals](../data/cleaned/v1/regional_arrivals.csv). The [Exercise 4 report](../exercises/04-cleaning-report.md) documents the changes and [verification script](../exercises/check_v1.py). Earlier trial files outside v1 are excluded.
-2. **Integration, proposed for Exercise 6.** For Q1 filter both regional tables to `residence=TOTAL`, then compare keys on `geo` and `period`. Expect 1,512 matched pairs if both inputs remain unchanged. For all groups include `residence` in the key. Keep national nights separate.
+2. **Integration.** [Exercise 6](../exercises/06-merge-log.md) joined both regional tables on `geo`, `period` and `residence`. Keeping all three residence groups until after the join allowed checks for domestic and foreign observations as well as totals. The [merged CSV](../data/merged/regional_arrivals_nights.csv) contains 4,536 unique matches. National nights remain separate because each count covers Italy as a whole.
 3. **Descriptive analysis.** [Notebook 03](../notebooks/03_descriptive_analysis.ipynb) verifies all 4,536 regional keys across the two sources. Regional nights agree with Italy in all 216 month and residence combinations. Selecting only `TOTAL` leaves 1,512 area-months per measure. The notebook calculates regional shares separately and displays results without exporting a merged dataset.
 4. **Visualisation.** Link each chart to its checked table and question when it exists.
 
@@ -30,7 +30,7 @@ See the [indicator decisions](indicator-options.md) for limitations and the shor
 
 ## Calabria in 2024
 
-Filter each regional v1 table to `geo=ITF6`, `residence=TOTAL` and the twelve months of 2024. Divide the sum for June, July and August by the annual sum.
+To reproduce Notebook 03’s separate calculations from a single file, filter the [merged CSV](../data/merged/regional_arrivals_nights.csv) to `geo=ITF6`, `residence=TOTAL` and the twelve months of 2024. Divide the sum for June, July and August by the annual sum.
 
 | Measure | June–August | Full year | Summer share |
 | --- | ---: | ---: | ---: |
