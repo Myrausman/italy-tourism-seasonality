@@ -65,3 +65,35 @@ Arrivals fell sharply in spring 2020 during COVID-19. They peaked in July or Aug
 **Limitations**
 
 The national total hides regional differences. [ISTAT expanded accommodation coverage in January 2025](04-cleaning-report.md#4-limits-of-my-data), so the chart alone cannot tell me how much of the increase in 2025 came from changes in tourism activity.
+
+## Experiment 3 – RAWGraphs
+
+### Relationship Between Summer Concentration of Tourist Arrivals and Overnight Stays Across Italian Regions (2020–2025)
+
+**Research question**
+
+Do regions with a high summer share of arrivals also record a high summer share of overnight stays?
+
+| Detail | Experiment |
+| --- | --- |
+| Date | 21 December 2026 |
+| Tool | RAWGraphs (web application) |
+| Chart type | Scatter plot |
+| Dataset | [regional_summer.csv](../data/processed/regional_summer.csv) |
+| Horizontal axis (`arrivals_summer_pct`) | Percentage of annual arrivals occurring in June, July and August |
+| Vertical axis (`nights_summer_pct`) | Percentage of annual overnight stays occurring in June, July and August |
+| Legend | Colour represents the year (2020–2025) |
+| Result | [Summer arrivals versus overnight stays (JPG)](../visualisations/rawgraphs/summer_arrivals_vs_nights_scatterplot.jpg) |
+| Decision | **Kept** |
+
+**Reason for keeping**
+
+I kept the scatterplot because it clearly shows a positive relationship. Regions with a higher summer share of arrivals generally also had a higher summer share of overnight stays.
+
+**Observations**
+
+Each point represents one region in one year. Comparing the two percentages in the underlying table, I found that **overnight stays were more concentrated in summer than arrivals in 123 of the 126 region-year observations**.
+
+**Limitations**
+
+Some points overlap, and the colours identify years rather than regions. This makes it difficult to follow an individual region over time.
