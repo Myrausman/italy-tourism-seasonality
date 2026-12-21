@@ -34,8 +34,8 @@ The [measurement decisions](docs/indicator-options.md) cover 21 NUTS 2 areas, wi
 | [Raw data](data/raw/) | Unchanged originals where redistribution is permitted |
 | [Data trail](docs/data-trail.md) | Follow each source through inspection, cleaning and analysis |
 | [Notebooks](notebooks/) | Ordered Python, pandas and Jupyter workflows for quality checks, cleaning and analysis |
-| [Processed data](data/processed/) | Planned location for checked indicator and chart tables |
-| [Visualizations](visualizations/) | Editable chart files or code references and exported graphics |
+| [Processed data](data/processed/) | Prepared inputs for the three Exercise 7 visualisations |
+| [Exercise 7 figures](exercises/07-tools-and-libraries/README.md) | Matplotlib and RAWGraphs figures, visualisation log and Datawrapper input |
 | [Report](report/README.md) | PDF outline, [About the data](report/about-the-data.md) and submission checks |
 | [AI log](ai/README.md) | Actual interactions, verification and conversation records for Appendix A |
 
@@ -79,6 +79,10 @@ Calabria recorded the highest summer shares for both measures in all six years. 
 [04 · Indicators and analysis](notebooks/04_indicators_and_analysis.ipynb) uses the merged regional data to compare monthly activity, summer concentration and year-round variation by region and guest residence. It runs independently of Notebook 03. Open it in JupyterLab and select **Restart Kernel and Run All Cells**.
 
 The [methods and results](docs/indicator-options.md#notebook-04) explain how the monthly index relates to the original share measure. Adding 2025 to the 2022–2024 comparison left the peak month unchanged in every region for both arrivals and nights. The [worked sensitivity check](docs/data-trail.md#including-2025) shows how the strength of the peak can still change.
+
+## Visualisation · Exercise 7
+
+[Notebook 05](notebooks/05_visualizations.ipynb) uses the [three prepared tables](data/processed/README.md) from Notebook 04. The [Exercise 7 log](exercises/exercise_7_visualisation_log.md) documents three RAWGraphs experiments and compares the first two with the [Matplotlib figures](visualisations/matplotlib/).
 
 ## Source checks
 

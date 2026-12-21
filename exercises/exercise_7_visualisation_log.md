@@ -97,3 +97,13 @@ Each point represents one region in one year. Comparing the two percentages in t
 **Limitations**
 
 Some points overlap, and the colours identify years rather than regions. This makes it difficult to follow an individual region over time.
+
+## Comparison with Matplotlib
+
+The [Matplotlib heatmap](../visualisations/matplotlib/regional_summer_concentration_2020_2025.png) makes it easy to follow a region across years. The RAWGraphs bars make it easier to compare regions within one year. I use the arrivals panel of the heatmap for this comparison.
+
+The RAWGraphs line chart focuses on arrivals. The [Matplotlib time series](../visualisations/matplotlib/italy_monthly_tourism_2020_2025.png) also shows overnight stays, so I can check whether the two measures peak in the same month.
+
+[Notebook 05](../notebooks/05_visualizations.ipynb) also includes [overnight stays by residence](../visualisations/matplotlib/overnight_stays_by_residence_2022_2025.png). The [residence CSV](07-tools-and-libraries/residence_nights.csv) is available for a manual Datawrapper comparison.
+
+[Sources and reuse terms](../report/sources-and-licences.md)
