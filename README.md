@@ -2,7 +2,7 @@
 
 Individual Data Visualization project · MSc in Data Science · University of Milano-Bicocca · 2026/27
 
-**Current stage** — [Exercises 1–6](exercises/README.md) have deliverables in the repository. The [cleaning report](exercises/04-cleaning-report.md) accounts for all 9,288 source observations. The [quality comparison](exercises/05-quality-comparison.pdf) assesses both publishers. The [regional merge](#regional-merge) pairs arrivals and nights for all 4,536 keys. [Descriptive analysis](#descriptive-analysis) covers Q1. [Indicators and analysis](#indicators-and-analysis) extends Q1 and examines Q2 and Q4. The winter comparison remains pending in v1.
+**Current stage** — [Exercises 1–7](exercises/README.md) have deliverables in the repository. The [cleaning report](exercises/04-cleaning-report.md) accounts for all 9,288 source observations. The [quality comparison](exercises/05-quality-comparison.pdf) assesses both publishers. The [regional merge](#regional-merge) pairs arrivals and nights for all 4,536 keys. [Descriptive analysis](#descriptive-analysis) covers Q1. [Indicators and analysis](#indicators-and-analysis) extends Q1 and examines Q2 and Q4. The winter comparison remains pending in v1.
 
 ## Current research questions
 
@@ -35,7 +35,7 @@ The [measurement decisions](docs/indicator-options.md) cover 21 NUTS 2 areas, wi
 | [Data trail](docs/data-trail.md) | Follow each source through inspection, cleaning and analysis |
 | [Notebooks](notebooks/) | Ordered Python, pandas and Jupyter workflows for quality checks, cleaning and analysis |
 | [Processed data](data/processed/) | Prepared inputs for the three Exercise 7 visualisations |
-| [Exercise 7 figures](exercises/07-tools-and-libraries/README.md) | Matplotlib and RAWGraphs figures, visualisation log and Datawrapper input |
+| [Exercise 7 figures](exercises/07-tools-and-libraries/README.md) | Matplotlib and RAWGraphs figures and the six-test visualisation log |
 | [Report](report/README.md) | PDF outline, [About the data](report/about-the-data.md) and submission checks |
 | [AI log](ai/README.md) | Actual interactions, verification and conversation records for Appendix A |
 
@@ -82,7 +82,7 @@ The [methods and results](docs/indicator-options.md#notebook-04) explain how the
 
 ## Visualisation · Exercise 7
 
-[Notebook 05](notebooks/05_visualizations.ipynb) uses the [three prepared tables](data/processed/README.md) from Notebook 04. The [Exercise 7 log](exercises/exercise_7_visualisation_log.md) documents three RAWGraphs experiments and compares the first two with the [Matplotlib figures](visualisations/matplotlib/).
+[Notebook 05](notebooks/05_visualizations.ipynb) uses the [three prepared tables](data/processed/README.md) from Notebook 04. The [Exercise 7 log](exercises/exercise_7_visualisation_log.md) records three RAWGraphs and three Matplotlib tests. Five charts were kept. The dropped arrivals-only chart remains available for comparison.
 
 ## Source checks
 

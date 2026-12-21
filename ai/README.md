@@ -6,7 +6,7 @@
 
 **[C5 · Notebook 04 and Exercise 7 setup][indicators-chat]** · Link provided by Maira on 20 December 2026.
 
-**[C6 · Exercise 7 visualisation experiments][visualisations-chat]** · Link provided by Maira on 21 December 2026.
+**[C6 · Exercise 7 visualisation experiments][visualisations-chat]** · I shared this link on 21 December 2026.
 
 See the [grouped Appendix A draft](appendix-a.md) for the project conversations and personal checks.
 
@@ -53,7 +53,7 @@ Use this working record to prepare Appendix A following the [Learning Agreement]
 | Present · 2026-12-20 | Codex, GPT-6 · Exercise 6 documentation | “finish documentation and do explain about all mergin stuff and ideas i have given to do” | Codex documented Maira’s choices, illustrated the three-field key with Calabria and updated the tracker, methodology and report. | [Data trail](../docs/data-trail.md) · [Report text](../report/about-the-data.md) · [C4][merge-chat] |
 | Analyze · 2026-12-20 | Codex, GPT-6 · Indicators and interpretation (Restricted) | “review and improve the **Calculating Indicators and Analysis** part” · Maira specified the indicators, asked to preserve Notebook 03 and proposed comparing 2022–2024 with 2022–2025. She clarified why the regional summer comparison belongs in Notebook 04 and distinguished stable peak timing from changes in concentration. | Codex restored Notebook 03, created and ran Notebook 04, drafted interpretations and checked peak months and Calabria’s results separately from the merged CSV. Maira’s independent verification and reason for using AI remain to be recorded. | [Notebook 04](../notebooks/04_indicators_and_analysis.ipynb) · [C5][indicators-chat] |
 | Present · 2026-12-20 | Codex, GPT-6 · Documentation | “document this part” | Codex documented the methods, findings, sensitivity check and division of work. | [Methods](../docs/indicator-options.md#notebook-04) · [Worked check](../docs/data-trail.md#including-2025) · [C5][indicators-chat] |
-| Analyze and Present · 2026-12-21 | Codex, GPT-6 · Exercise 7 visualisations | “Keep only the three main visualisations” · Maira selected the charts, requested separate prepared tables and simpler explanations, and supplied her paper sketch and three RAWGraphs exports. | Codex wrote and ran the Matplotlib code, checked the exported figures and documented Maira’s decisions. Codex calculated that nights had a higher summer share than arrivals in 123 of 126 region-years. Maira chose to keep the scatterplot and highlight this finding. Independent numerical verification remains pending. | [C6][visualisations-chat] · [Experiment log](../exercises/exercise_7_visualisation_log.md) |
+| Analyze and Present · 2026-12-21 | Codex, GPT-6 · Exercise 7 visualisations | “Keep only the three main visualisations” · I asked for separate chart inputs and shorter explanations. I shared my paper sketch and the three charts I made in RAWGraphs. | I decided which charts to keep and explained why. I kept five and dropped the RAWGraphs arrivals-only line chart. Codex wrote and ran the Matplotlib code, checked the exports and helped document my decisions. I chose to highlight the finding that summer shares were higher for nights than for arrivals in 123 of 126 region-years. I still need to verify that count independently. | [C6][visualisations-chat] · [Experiment log](../exercises/exercise_7_visualisation_log.md) |
 
 **[C4 · Exercise 6][merge-chat]** — Maira’s reason for using AI for the direct merge and counts is pending.
 

@@ -8,9 +8,9 @@
 | Where is summer concentration highest? | [Regional summer shares](../../visualisations/matplotlib/regional_summer_concentration_2020_2025.png) |
 | When do domestic and foreign nights peak? | [Seasonality by residence](../../visualisations/matplotlib/overnight_stays_by_residence_2022_2025.png) |
 
-The [RAWGraphs charts](../../visualisations/rawgraphs/) show regional summer shares and national monthly arrivals. The [visualisation log](../exercise_7_visualisation_log.md) records the data and chart choices for each tool.
+The [Exercise 7 log](../exercise_7_visualisation_log.md) records all six tests. I kept the three Matplotlib charts, the RAWGraphs regional bars and the scatterplot. The [RAWGraphs folder](../../visualisations/rawgraphs/) also contains the arrivals-only line chart that I dropped.
 
-For a manual comparison in Datawrapper, import [residence_nights.csv](residence_nights.csv) as a line chart. Use January through December in order, plot Domestic and Foreign, and mark 1 as the average month. The CSV contains the same indices as the third figure.
+The [residence CSV](residence_nights.csv) contains the same indices as the third figure. It is an optional input for Datawrapper. The two tools tested for this exercise were Matplotlib and RAWGraphs.
 
 ## Sources
 
