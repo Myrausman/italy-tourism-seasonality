@@ -7,6 +7,7 @@ Use the [detailed log](README.md) for dates, prompt excerpts and iterations. The
 - **[C3 · Notebook 03 and Exercise 5][analysis-chat]** · Codex, GPT-6, link provided on 20 December 2026.
 - **[C4 · Exercise 6][merge-chat]** · Codex, GPT-6, 20 December 2026.
 - **[C5 · Notebook 04 and Exercise 7 setup][indicators-chat]** · Codex, GPT-6, 20 December 2026.
+- **[C6 · Exercise 7 visualisation experiments][visualisations-chat]** · Codex, GPT-6, 21 December 2026.
 
 Keep the complete project conversations. For each final row, link directly to the applicable conversation and give the date and a searchable prompt excerpt. A conversation link can appear in several rows. Test reader access before submission.
 
@@ -25,6 +26,7 @@ Keep the complete project conversations. For each final row, link directly to th
 | [C3][analysis-chat] · 20 Dec 2026 | Exercise 5 and documentation · “Compare their approaches” | Maira supplied the introduction, ISTAT and Eurostat sections, sources, comparison and limitations for the revised [report](../exercises/05-quality-comparison.pdf). Codex verified figures and edited the text. Maira chose complementary assessments for arrivals and nights, replacing Codex’s initial preference for ISTAT. | Check the final text against both publishers’ methods. |
 | [C4][merge-chat] · 20 Dec 2026 | Exercise 6 · “lets use three shared columns” (Restricted) | Maira selected the regional sources, three keys, expected size and checks. Codex wrote and ran the join, verified counts and documented the method. | The [merge log](../exercises/06-merge-log.md) records independent verification of all 4,536 pairs and five manual checks. Reason for using AI pending. |
 | [C5][indicators-chat] · 20 Dec 2026 | [Notebook 04](../notebooks/04_indicators_and_analysis.ipynb) · “make one thing clearer” (Restricted) | Maira selected the indicators, requested a separate notebook and proposed the 2025 sensitivity comparison. Codex implemented the calculations, charts and draft interpretations. | Record the reason for AI assistance and independent checks of the [two periods](../docs/data-trail.md#including-2025). |
+| [C6][visualisations-chat] · 21 Dec 2026 | [Exercise 7](../exercises/exercise_7_visualisation_log.md) · “Keep only the three main visualisations” | Maira designed the sketch, created the RAWGraphs charts and decided which experiments to keep. Codex prepared the Matplotlib figures and documented the comparisons. | Independently check the 123 of 126 finding against the [regional shares](../data/processed/regional_summer.csv). |
 
 ## Notebook 03 · Numerical checks to document
 
@@ -45,3 +47,4 @@ A preference or correction documents judgment. A comparison with evidence docume
 [analysis-chat]: https://chatgpt.com/s/cx_6b2809b33f34819189096c2d6241530c
 [merge-chat]: https://chatgpt.com/s/cx_6b284edd92448191afc240e9dabf1b16
 [indicators-chat]: https://chatgpt.com/s/cx_6b285b1e68d48191b5c8bb6e0f3ab62c
+[visualisations-chat]: https://chatgpt.com/s/cx_6b295ce638208191ac66e85ffad8b81f
