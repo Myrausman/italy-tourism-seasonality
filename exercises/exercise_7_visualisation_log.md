@@ -5,3 +5,33 @@
 **Decision — Kept as the initial design.**
 
 In my [2024 regional comparison sketch](../visualisations/paper%20sketch.jpeg), I drew two horizontal bars per region on the same percentage scale. Placing the June–August shares of arrivals and overnight stays side by side makes it easy to see how far apart they are within a region. The sketch illustrates the layout. I use the [regional data](../data/processed/regional_summer.csv) for the exact values.
+
+## Experiment 1 – RAWGraphs
+
+### Summer concentration of tourist arrivals across Italian regions (2020–2025)
+
+**Research question**
+
+How has the summer concentration of tourist arrivals changed across Italian regions between 2020 and 2025?
+
+| Detail | Experiment |
+| --- | --- |
+| Date | 21 December 2026 |
+| Tool | RAWGraphs (web application) |
+| Chart type | Small multiples of horizontal bar charts |
+| Dataset | [regional_summer.csv](../data/processed/regional_summer.csv) |
+| Variables | `region`, `year`, `arrivals_summer_pct` |
+| Result | [Regional summer concentration (JPG)](../visualisations/rawgraphs/regional_summer_concentration.jpg) |
+| Decision | **Kept** |
+
+**Reason for keeping**
+
+I used one panel per year to compare the share of annual arrivals recorded in June, July and August. The six panels use a common scale, and the horizontal bars leave room for all 21 regional labels.
+
+**Observations**
+
+Calabria had the highest summer share in every year, although its share fell from 66.0% in 2020 to 58.3% in 2025. Other regions changed rank. For example, Puglia had a higher summer share than Abruzzo in 2020, but Abruzzo was ahead in 2021.
+
+**Limitations**
+
+The six panels need enough space for the labels to remain readable. The regions stay in the same order across panels, so I can follow one region over time, but I need to compare bar lengths to see how its rank changed.
