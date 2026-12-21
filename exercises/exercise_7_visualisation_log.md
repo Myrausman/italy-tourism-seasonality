@@ -35,3 +35,33 @@ Calabria had the highest summer share in every year, although its share fell fro
 **Limitations**
 
 The six panels need enough space for the labels to remain readable. The regions stay in the same order across panels, so I can follow one region over time, but I need to compare bar lengths to see how its rank changed.
+
+## Experiment 2 – RAWGraphs
+
+### Monthly Tourist Arrivals in Italy (2020–2025)
+
+**Research question**
+
+How did monthly tourist arrivals in Italy change from January 2020 to December 2025?
+
+| Detail | Experiment |
+| --- | --- |
+| Date | 21 December 2026 |
+| Tool | RAWGraphs (web application) |
+| Chart type | Time series line chart |
+| Dataset | [national_monthly.csv](../data/processed/national_monthly.csv) |
+| Variables | `period` on the horizontal axis and `arrivals` on the vertical axis |
+| Result | [Monthly Tourist Arrivals in Italy (JPG)](../visualisations/rawgraphs/Monthly%20Tourist%20Arrivals%20in%20Italy%20%282020%E2%80%932025%29.jpg) |
+| Decision | **Kept** |
+
+**Reason for keeping**
+
+I kept the line chart because it shows both the recurring summer peaks and the recovery in arrivals after 2020 in a single view.
+
+**Observations**
+
+Arrivals fell sharply in spring 2020 during COVID-19. They peaked in July or August every year, and the summer peaks generally grew over the period.
+
+**Limitations**
+
+The national total hides regional differences. [ISTAT expanded accommodation coverage in January 2025](04-cleaning-report.md#4-limits-of-my-data), so the chart alone cannot tell me how much of the increase in 2025 came from changes in tourism activity.
