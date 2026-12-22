@@ -2,7 +2,7 @@
 
 Individual Data Visualization project · MSc in Data Science · University of Milano-Bicocca · 2026/27
 
-**Current stage** — [Exercises 1–7](exercises/README.md) have deliverables in the repository. The [cleaning report](exercises/04-cleaning-report.md) accounts for all 9,288 source observations. The [quality comparison](exercises/05-quality-comparison.pdf) assesses both publishers. The [regional merge](#regional-merge) pairs arrivals and nights for all 4,536 keys. [Descriptive analysis](#descriptive-analysis) covers Q1. [Indicators and analysis](#indicators-and-analysis) extends Q1 and examines Q2 and Q4. The winter comparison remains pending in v1.
+**Current stage** — [Exercises 1–7](exercises/README.md) have deliverables in the repository. The [cleaning report](exercises/04-cleaning-report.md) accounts for all 9,288 source observations. The [quality comparison](exercises/05-quality-comparison.pdf) assesses both publishers. The [regional merge](#regional-merge) pairs arrivals and nights for all 4,536 keys. [Descriptive analysis](#descriptive-analysis) covers Q1. [Notebook 04](notebooks/04_indicators_and_analysis.ipynb) now covers all four research questions. I am moving from visual experiments to selecting the final figures, checking accessibility and preparing the PDF. See the [progress report](report/progress.md).
 
 ## Current research questions
 
@@ -56,7 +56,7 @@ For later sessions, activate the environment and run the last command. Select **
 
 ## Cleaning and verification
 
-The three [cleaning notebooks](docs/roadmap.md#cleaning-notebooks) read the archived CSVs independently. See the [Exercise 4 report](exercises/04-cleaning-report.md) for the plan, log, samples and limits. The [v1 folder](data/cleaned/v1/) contains the analysis inputs. Ignore earlier trial files directly under `data/cleaned/`.
+The three [cleaning notebooks](docs/roadmap.md#cleaning-notebooks) read the archived CSVs independently. See the [Exercise 4 report](exercises/04-cleaning-report.md) for the plan, log, samples and limits. The [v1 folder](data/cleaned/v1/) contains the analysis inputs.
 
 With the environment above activated, run `python exercises/check_v1.py` from the repository root to verify the saved counts against the raw files. This command only reads data.
 
@@ -76,7 +76,7 @@ Calabria recorded the highest summer shares for both measures in all six years. 
 
 ## Indicators and analysis
 
-[04 · Indicators and analysis](notebooks/04_indicators_and_analysis.ipynb) uses the merged regional data to compare monthly activity, summer concentration and year-round variation by region and guest residence. It runs independently of Notebook 03. Open it in JupyterLab and select **Restart Kernel and Run All Cells**.
+[04 · Indicators and analysis](notebooks/04_indicators_and_analysis.ipynb) uses the merged regional data to compare monthly activity, summer concentration and year-round variation by region and guest residence. Section 4.4 compares five complete winters using the July–June reporting year. The notebook runs independently of Notebook 03. Open it in JupyterLab and select **Restart Kernel and Run All Cells**.
 
 The [methods and results](docs/indicator-options.md#notebook-04) explain how the monthly index relates to the original share measure. Adding 2025 to the 2022–2024 comparison left the peak month unchanged in every region for both arrivals and nights. The [worked sensitivity check](docs/data-trail.md#including-2025) shows how the strength of the peak can still change.
 
