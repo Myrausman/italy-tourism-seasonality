@@ -8,6 +8,8 @@
 
 **[C6 · Exercise 7 visualisation experiments][visualisations-chat]** · I shared this link on 21 December 2026.
 
+**[C7 · Critical feedback on Exercise 8][feedback-chat]** · ChatGPT response shared on 22 December 2026.
+
 See the [grouped Appendix A draft](appendix-a.md) for the project conversations and personal checks.
 
 Use this working record to prepare Appendix A following the [Learning Agreement](https://elearning.unimib.it/mod/page/view.php?id=1722584) and [model appendix](https://elearning.unimib.it/mod/page/view.php?id=1722586). Record each consequential interaction, including rejected suggestions. Group similar uses with the same tool and purpose in the PDF, aiming for about one page and roughly eight rows. Include the reason for choosing AI for any Restricted task.
@@ -55,7 +57,7 @@ Use this working record to prepare Appendix A following the [Learning Agreement]
 | Present · 2026-12-20 | Codex, GPT-6 · Documentation | “document this part” | Codex documented the methods, findings, sensitivity check and division of work. | [Methods](../docs/indicator-options.md#notebook-04) · [Worked check](../docs/data-trail.md#including-2025) · [C5][indicators-chat] |
 | Analyze and Present · 2026-12-21 | Codex, GPT-6 · Exercise 7 visualisations | “Keep only the three main visualisations” · I asked for separate chart inputs and shorter explanations. I shared my paper sketch and the three charts I made in RAWGraphs. | I decided which charts to keep and explained why. I kept five and dropped the RAWGraphs arrivals-only line chart. Codex wrote and ran the Matplotlib code, checked the exports and helped document my decisions. I chose to highlight the finding that summer shares were higher for nights than for arrivals in 123 of 126 region-years. I still need to verify that count independently. | [C6][visualisations-chat] · [Experiment log](../exercises/exercise_7_visualisation_log.md) |
 | Analyze and Present · 2026-12-21 | Codex, GPT-6 · Progress review and winter calculations (Restricted) | “if previous stages are not complete then do it” · I had already selected December–February and the July–June denominator. | Codex added Q3 to Notebook 04, tested the five winters against a separate calculation and updated the report notes. I still need to verify the figures personally and record my reason for using AI. | [Winter example](../docs/data-trail.md#winter-nights-in-202425) · Follow-up conversation link pending |
-| Present · Date pending | Exercise 8 draft feedback (Allowed) | Critical feedback on my [Exercise 8 draft](../exercises/08-research-questions.md). | Numerical results and linked charts were not independently verified during this review. | Conversation link pending |
+| Present · Date pending | ChatGPT · Exercise 8 draft feedback (Allowed) | Critical feedback on my [Exercise 8 draft](../exercises/08-research-questions.md). | Numerical results and linked charts were not independently verified during this review. | [C7 · Shared response][feedback-chat] |
 | Analyze and Present · 2026-12-22 | Codex, GPT-6 · Repository synchronisation and automated checks | I supplied the chart questions and later the complete Exercise 8 text with my primary question and four guiding questions. | Codex replaced its draft with [my Exercise 8 text](../exercises/08-research-questions.md), aligned the documentation and checked ranks, gaps and residence peaks. Personal verification of the calculations is pending. | Conversation link pending |
 
 **[C4 · Exercise 6][merge-chat]** — Maira’s reason for using AI for the direct merge and counts is pending.
@@ -67,3 +69,4 @@ Before submission, check that readers can open the shared conversations and find
 [merge-chat]: https://chatgpt.com/s/cx_6b284edd92448191afc240e9dabf1b16
 [indicators-chat]: https://chatgpt.com/s/cx_6b285b1e68d48191b5c8bb6e0f3ab62c
 [visualisations-chat]: https://chatgpt.com/s/cx_6b295ce638208191ac66e85ffad8b81f
+[feedback-chat]: https://chatgpt.com/s/t_6b2ad3aa708881918d5a64a263cbb646

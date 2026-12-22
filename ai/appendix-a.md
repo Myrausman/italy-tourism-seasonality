@@ -8,6 +8,7 @@ Use the [detailed log](README.md) for dates, prompt excerpts and iterations. The
 - **[C4 · Exercise 6][merge-chat]** · Codex, GPT-6, 20 December 2026.
 - **[C5 · Notebook 04 and Exercise 7 setup][indicators-chat]** · Codex, GPT-6, 20 December 2026.
 - **[C6 · Exercise 7 visualisation experiments][visualisations-chat]** · Codex, GPT-6, 21 December 2026.
+- **[C7 · Critical feedback on Exercise 8][feedback-chat]** · ChatGPT response shared on 22 December 2026.
 
 Keep the complete project conversations. For each final row, link directly to the applicable conversation and give the date and a searchable prompt excerpt. A conversation link can appear in several rows. Test reader access before submission.
 
@@ -25,7 +26,7 @@ Dates refer to December 2026. The [full log](README.md) preserves the individual
 | Analyse, 16–21 Dec | Codex GPT-6 · [C1][codex], [C3][analysis-chat], [C5][indicators-chat], follow-up link pending | “compare possible indicators”, “make one thing clearer” and “if previous stages are not complete then do it” | I selected the periods, regions and indicators, interpreted Notebook 03 and requested a separate analysis and sensitivity check. Codex calculated indicators including winter shares and drafted interpretations. I still need to record my reasons and independent checks for these restricted uses. |
 | Visualise, 21 Dec | Codex GPT-6 · [C6][visualisations-chat] | “Keep only the three main visualisations” | I drew the sketch, made the RAWGraphs charts and decided which five charts to keep and which one to drop. Codex produced the Matplotlib code and documented the [experiments](../exercises/exercise_7_visualisation_log.md). I still need to verify the 123/126 result personally. |
 | Present, 15–21 Dec | Codex GPT-6 · [C1][codex], [C3][analysis-chat], [C4][merge-chat], [C5][indicators-chat], [C6][visualisations-chat], follow-up link pending | “Compare their approaches” and “document this part” | I supplied the revised quality comparison and chose complementary assessments for arrivals and nights. Codex helped edit the report and organise the evidence. I will check the final wording against the publisher documents and course template. |
-| Present, date pending (Allowed) | Exercise 8 feedback · Conversation link pending | Critical feedback on my [Exercise 8 draft](../exercises/08-research-questions.md). | Numerical results and linked charts were not independently verified during this review. |
+| Present, date pending (Allowed) | ChatGPT · [C7][feedback-chat] | Critical feedback on my [Exercise 8 draft](../exercises/08-research-questions.md). | Numerical results and linked charts were not independently verified during this review. |
 
 ## Checks to record before submission
 
@@ -39,3 +40,4 @@ Dates refer to December 2026. The [full log](README.md) preserves the individual
 [merge-chat]: https://chatgpt.com/s/cx_6b284edd92448191afc240e9dabf1b16
 [indicators-chat]: https://chatgpt.com/s/cx_6b285b1e68d48191b5c8bb6e0f3ab62c
 [visualisations-chat]: https://chatgpt.com/s/cx_6b295ce638208191ac66e85ffad8b81f
+[feedback-chat]: https://chatgpt.com/s/t_6b2ad3aa708881918d5a64a263cbb646

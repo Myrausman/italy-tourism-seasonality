@@ -42,4 +42,4 @@ The first question establishes the national context. The second and third addres
 
 [Chart experiments and decisions](exercise_7_visualisation_log.md)
 
-**AI usage** — Present phase, Allowed. Critical feedback on the student's Exercise 8 draft. Numerical results and linked charts were not independently verified.
+**AI usage** — Present phase, Allowed. [Critical feedback](https://chatgpt.com/s/t_6b2ad3aa708881918d5a64a263cbb646) on the student's Exercise 8 draft. Numerical results and linked charts were not independently verified.
