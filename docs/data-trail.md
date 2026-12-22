@@ -24,7 +24,7 @@ The section numbers refer to the [exploration notebook](../notebooks/01_initial_
 | --- | --- | --- |
 | Q1 | Notebook 03 §5 and Notebook 04 §3 | 100 × June–August total / calendar-year total, separately for arrivals and nights. |
 | Q2 | Notebook 04 §4.1 | Monthly nights divided by the region’s monthly mean for the same year, then averaged by calendar month for Lombardia, Liguria and Puglia |
-| Q3 | Planned v1 winter analysis | December–February nights and 100 × those nights / July–June nights. Winter 2020/21 runs from December 2020 through February 2021 within July 2020–June 2021. |
+| Q3 | Notebook 04 §4.4 | December–February nights and 100 × those nights / July–June nights. Winter 2020/21 runs from December 2020 through February 2021 within July 2020–June 2021. |
 | Q4 | Notebook 04 §§4.2–4.3 | Population standard deviation of the twelve monthly counts / their mean, by region and calendar year |
 
 See the [indicator decisions](indicator-options.md) for limitations and the shorter comparison period.
@@ -39,6 +39,12 @@ To reproduce Notebook 03’s separate calculations from a single file, filter th
 | Overnight stays | 5,890,673 | 8,143,970 | 72.33% |
 
 For Italy, the notebook sums regional arrivals and uses published national nights. The gap in percentage points equals the nights share minus the arrivals share, calculated before rounding. The 2020–2025 and 2022–2025 comparisons average annual national shares with equal weight per year.
+
+## Winter nights in 2024/25
+
+For Q3, I select `geo=IT` and `residence=TOTAL` from the [national nights series](../data/cleaned/v1/national_nights.csv). December 2024 through February 2025 accounted for 64,856,842 of the 493,132,697 nights from July 2024 through June 2025, or 13.15%. I repeat the calculation separately for each region. Regional counts sum to the national counts for both periods in each of the five winters.
+
+The first complete reporting year starts in July 2020 and the last ends in June 2025. I exclude January–June 2020 and July–December 2025 only for this calculation. The [winter definition](indicator-options.md#rq3--how-did-winter-tourism-change-nationally-and-regionally) keeps December and the following January and February together.
 
 ## Including 2025
 

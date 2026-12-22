@@ -16,6 +16,6 @@
 
 ## Scope of the export
 
-Annual totals serve as denominators in Notebook 04. The regional monthly indices, CVs and coverage sensitivity results support the analysis in Section 4. The residence shares in Section 5 answer a different question about the composition of demand. None of these requires a separate export for the three planned figures. The winter comparison (Q3) remains a separate analysis.
+Annual totals serve as denominators in Notebook 04. The regional monthly indices, CVs and coverage sensitivity results support the analysis in Section 4. The residence shares in Section 5 answer a different question about the composition of demand. Section 4.4 also reports winter nights and shares for Q3. The three figures in Notebook 05 do not need these additional indicators, so I keep them in Notebook 04.
 
 The two recent-period comparisons in [the data trail](../../docs/data-trail.md#including-2025) explain the 2025 coverage limitation. The residence profiles include 2025 and exclude the first two pandemic years. See the [source credits](../README.md#chart-credits-for-the-report) when adapting these tables.
