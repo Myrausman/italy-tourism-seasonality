@@ -41,3 +41,5 @@ The scatterplot made me look beyond the regional rankings. When I checked the [u
 The first question establishes the national context. The second and third address my primary research question by identifying regional differences and comparing arrivals with overnight stays. The fourth provides a secondary perspective by examining differences between domestic and foreign overnight stays. The [2022–2025 national monthly profiles](../data/processed/residence_indices_2022_2025.csv) show that domestic overnight stays peaked in August, while foreign overnight stays peaked in July and remained relatively high in September.
 
 [Chart experiments and decisions](exercise_7_visualisation_log.md)
+
+**AI usage** — Present phase, Allowed. Critical feedback on the student's Exercise 8 draft. Numerical results and linked charts were not independently verified.
