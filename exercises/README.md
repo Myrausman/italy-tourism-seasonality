@@ -1,6 +1,6 @@
 # Exercise tracker
 
-Priority follows the initial project brief. All eleven exercises are planned. Exercises 2 and 3 are complete against the available task descriptions. No detailed briefs were supplied for these optional exercises. Revisit the evidence if additional instructions appear. Independent verification of AI-assisted work is tracked in the [AI log](../ai/README.md).
+I have repository evidence for Exercises 1–7. I still need to link each completed exercise in Section 8 of the project PDF. Exercises 2 and 3 are complete against the available task descriptions. No detailed briefs were supplied for these optional exercises. Revisit the evidence if additional instructions appear. Independent verification of AI-assisted work is tracked in the [AI log](../ai/README.md).
 
 | # | Exercise | Priority | Status | Evidence |
 | --- | --- | --- | --- | --- |
@@ -10,7 +10,7 @@ Priority follows the initial project brief. All eleven exercises are planned. Ex
 | 4 | Quality assessment and cleaning | Mandatory | Complete | [Report and log](04-cleaning-report.md) · [v1 checks](check_v1.py) |
 | 5 | How data publishers judge data quality | Optional | Complete | [Comparison PDF](05-quality-comparison.pdf) · [Markdown](05-quality-comparison.md) |
 | 6 | Merge different datasets | Optional | Complete | [Merge log](06-merge-log.md) · [Merged CSV](../data/merged/regional_arrivals_nights.csv) · [Script](../scripts/merge_regional.py) |
-| 7 | Tests with several tools and libraries | Mandatory | Repository evidence complete, PDF link pending | [Chart inputs](../data/processed/README.md) · [Notebook 05](../notebooks/05_visualizations.ipynb) · [Figures](07-tools-and-libraries/README.md) · [Log](exercise_7_visualisation_log.md) |
+| 7 | Tests with several tools and libraries | Mandatory | Complete | [Chart inputs](../data/processed/README.md) · [Notebook 05](../notebooks/05_visualizations.ipynb) · [Figures](07-tools-and-libraries/README.md) · [Log](exercise_7_visualisation_log.md) |
 | 8 | How research questions changed | Optional | Not started | — |
 | 9 | An alternative output | Optional | Not started | — |
 | 10 | A communication plan | Optional | Not started | — |
