@@ -2,27 +2,24 @@
 
 Individual Data Visualization project · MSc in Data Science · University of Milano-Bicocca · 2026/27
 
-**Current stage** — [Exercises 1–7](exercises/README.md) have deliverables in the repository. The [cleaning report](exercises/04-cleaning-report.md) accounts for all 9,288 source observations. The [quality comparison](exercises/05-quality-comparison.pdf) assesses both publishers. The [regional merge](#regional-merge) pairs arrivals and nights for all 4,536 keys. [Descriptive analysis](#descriptive-analysis) covers Q1. [Notebook 04](notebooks/04_indicators_and_analysis.ipynb) now covers all four research questions. I am moving from visual experiments to selecting the final figures, checking accessibility and preparing the PDF. See the [progress report](report/progress.md).
+**Current stage** — [Exercises 1–8](exercises/README.md) are documented. [Exercise 8](exercises/08-research-questions.md) explains how the charts shaped the questions below. The next steps are figure selection, accessibility checks and the draft PDF. See the [progress report](report/progress.md).
 
 ## Current research questions
 
-**Q1 · Primary question**
+- **Q1** Do the same regions show high summer concentration for both arrivals and overnight stays?
+- **Q2** Are the regional rankings consistent from year to year?
+- **Q3** How often is the summer share of overnight stays higher than the share of arrivals?
+- **Q4** How does seasonality differ according to guest residence?
 
-Which Italian regions have the highest summer concentration of tourism, and how do the results differ between guest arrivals and overnight stays?
-
-For each year from 2020 to 2025, the analysis compares the June–August share of each region’s annual [ISTAT arrivals](docs/data-trail.md#istat-arrivals-for-q1) with its share of annual Eurostat nights.
+For Q1–Q3, I divide June–August [ISTAT arrivals](docs/data-trail.md#istat-arrivals-for-q1) and Eurostat overnight stays by their respective calendar-year totals for each of 21 Italian NUTS 2 areas, with Trento and Bolzano/Bozen separate. I rank the shares separately each year from 2020 to 2025 and compare them before rounding. For Q4, I compare domestic and foreign overnight stays using monthly indices and regional summer shares averaged over 2022–2025.
 
 **Why it matters**
 
-Regional tourism planners need to know when demand peaks to plan staffing and services. A small destination can have a very concentrated summer season even if it hosts fewer guests than a larger destination. Overnight stays capture both how many guests arrive and how long they stay. Day trips are outside this measure.
+Regional planners need to know when guests check in and when they occupy accommodation. Calabria led both measures in all six years, but the rankings differed elsewhere. Summer accounted for a larger share of nights than arrivals in **123 of 126 region-year comparisons**. The [findings](report/README.md#findings-by-research-question) include the exceptions and the different peak months by residence.
 
-**Secondary questions**
+**Supplementary analysis**
 
-- **Q2** How does Lombardia’s monthly tourism pattern compare with those of Liguria and Puglia?
-- **Q3** How did winter tourism change across Italy and its regions from winter 2020/21 to 2024/25, in nights and as a share of the July–June total?
-- **Q4** Which regions have the most evenly distributed overnight stays across the twelve months of each year?
-
-The [measurement decisions](docs/indicator-options.md) cover 21 NUTS 2 areas, with Trento and Bolzano/Bozen reported separately. Compare the full period with 2022–2025 to see how including the pandemic years affects the picture. For Q1, the national averages give each year equal weight.
+[Notebook 04, Section 4](notebooks/04_indicators_and_analysis.ipynb) retains the Lombardia, Liguria and Puglia comparison, year-round evenness, the 2025 sensitivity check and five complete winters. The [indicator notes](docs/indicator-options.md) explain the original choices.
 
 ## Repository guide
 
@@ -64,7 +61,7 @@ Run each cleaning notebook from start to finish with a fresh kernel. The last ce
 
 ## Regional merge
 
-For [Exercise 6](exercises/06-merge-log.md), I chose to compare arrivals and overnight stays for the same destination, month and visitor residence group. The [merged CSV](data/merged/regional_arrivals_nights.csv) preserves all three groups. For Q1, select `residence=TOTAL` to obtain 1,512 destination-months. The [Calabria example](docs/data-trail.md#calabria-in-2024) shows how the two summer shares are calculated.
+For [Exercise 6](exercises/06-merge-log.md), I chose to compare arrivals and overnight stays for the same destination, month and visitor residence group. The [merged CSV](data/merged/regional_arrivals_nights.csv) preserves all three groups. For Q1–Q3, select `residence=TOTAL` to obtain 1,512 destination-months. The [Calabria example](docs/data-trail.md#calabria-in-2024) shows how the two summer shares are calculated.
 
 With the environment activated, run `python scripts/merge_regional.py` from the repository root. This regenerates the merged CSV and checks it against both cleaned inputs. The inputs stay unchanged.
 

@@ -1,10 +1,15 @@
 # Beyond Summer · My project progress
 
-21 December 2026
+22 December 2026
 
 ## Where I am now
 
-I’m at the end of Module 7, *Visualize*, and I’m moving into Module 8, *Present*. I’ve prepared the evidence for [Exercises 1–7](../exercises/README.md) and analysed all four [research questions](../README.md#current-research-questions). My focus now is deciding which findings to present and how to explain them clearly.
+I’m in Module 8, *Present*. I’ve prepared evidence for [Exercises 1–8](../exercises/README.md). [Exercise 8](../exercises/08-research-questions.md) connects my chart experiments to the [revised questions](../README.md#current-research-questions).
+
+- **Q1** Do the same regions show high summer concentration for both arrivals and overnight stays?
+- **Q2** Are the regional rankings consistent from year to year?
+- **Q3** How often is the summer share of overnight stays higher than the share of arrivals?
+- **Q4** How does seasonality differ according to guest residence?
 
 ## What I’ve completed
 
@@ -16,14 +21,17 @@ One [finding](README.md#findings-by-research-question) I want to discuss is that
 
 For [Exercise 7](../exercises/exercise_7_visualisation_log.md), I tested three charts in Matplotlib and three in RAWGraphs. I kept five and dropped the RAWGraphs arrivals-only chart because the Matplotlib version also showed overnight stays. I’ll make a separate selection for the final report.
 
+For Exercise 8, I compared the rankings for both measures and checked the gap in each region and year. I also compared the July peak for foreign nights with the August peak for domestic nights in the 2022–2025 average profiles. The three-region comparison, winter results, year-round balance and sensitivity checks remain available as supplementary analysis.
+
 ## What I still need to verify
 
 An automated rerun reproduced the cleaned data, merged table, chart inputs and Matplotlib figures exactly. A separate calculation also checked all 110 winter results. I still need to verify the AI-assisted findings myself, including the 123 out of 126 comparison, and record how I checked them in [Appendix A](../ai/appendix-a.md).
 
 ## What I’ll do next
 
-1. **Review my research questions.** For Exercise 8, I’ll look back at my charts and document any changes they prompted in my questions. Exercises 8–10 are optional. The other two cover an alternative output and a communication plan.
-2. **Choose my final charts.** I’ll include work from both Matplotlib and RAWGraphs and explain which question each chart answers. I can use the tables in Notebook 04 where a few numbers make the comparison clearer.
-3. **Complete Exercise 11.** I’ll check contrast and colour-blind accessibility, write alternative text and document any changes. If I use the scatterplot, I’ll make sure readers can distinguish the years without relying on colour alone.
-4. **Prepare my draft PDF.** I’ll follow the 2026/27 template, answer each question, show one worked calculation and link my exercise evidence in Section 8. I’ll also choose a compatible Creative Commons licence and credit the sources and tools for each chart.
-5. **Finish my AI appendix and submit the draft.** I’ll add the missing conversation records, explain why I used AI for restricted tasks and test the links. I’ll allow up to seven days for feedback before revising and submitting my final PDF.
+Exercises 9 and 10 remain optional and cover an alternative output and a communication plan.
+
+1. **Choose my final charts.** I’ll include work from both Matplotlib and RAWGraphs and explain which question each chart answers. I can use the tables in Notebook 04 where a few numbers make the comparison clearer.
+2. **Complete Exercise 11.** I’ll check contrast and colour-blind accessibility, write alternative text and document any changes. If I use the scatterplot, I’ll make sure readers can distinguish the years without relying on colour alone.
+3. **Prepare my draft PDF.** I’ll follow the 2026/27 template, answer each question, show one worked calculation and link my exercise evidence in Section 8. I’ll also choose a compatible Creative Commons licence and credit the sources and tools for each chart.
+4. **Finish my AI appendix and submit the draft.** I’ll add the missing conversation records, explain why I used AI for restricted tasks and test the links. I’ll allow up to seven days for feedback before revising and submitting my final PDF.

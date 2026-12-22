@@ -7,8 +7,8 @@ Use this page for the methodology section. The [source register](../data/README.
 | Source and original file | How it was obtained | Where to inspect it | Intended use |
 | --- | --- | --- | --- |
 | [Eurostat regional](../data/raw/eurostat/2026-12-16/tour_occ_nin2m.csv) | [OpenSDMX script](../scripts/download_eurostat.py) | Sections 1 and 3 | Q1–Q4, 21 NUTS 2 areas. Combine year in `TIME_PERIOD` with `month`. |
-| [Eurostat Italy](../data/raw/eurostat/2026-12-16/tour_occ_nim.csv) | [OpenSDMX script](../scripts/download_eurostat.py) | Sections 2 and 3 | Q1 and Q3, published national series. `TIME_PERIOD` already contains year and month. |
-| [ISTAT guest arrivals](../data/raw/istat/2026-12-17/arrivals.csv) | [OpenSDMX script](../scripts/download_istat.py) | Section 4 · [Coverage checks](../exercises/03-opensdmx.md#istat-arrivals-for-q1) | Q1, all origins (`WORLD`) |
+| [Eurostat Italy](../data/raw/eurostat/2026-12-16/tour_occ_nim.csv) | [OpenSDMX script](../scripts/download_eurostat.py) | Sections 2 and 3 | National checks and supplementary winter analysis. `TIME_PERIOD` already contains year and month. |
+| [ISTAT guest arrivals](../data/raw/istat/2026-12-17/arrivals.csv) | [OpenSDMX script](../scripts/download_istat.py) | Section 4 · [Coverage checks](../exercises/03-opensdmx.md#istat-arrivals-for-q1) | Q1–Q3, all origins (`WORLD`) |
 
 The section numbers refer to the [exploration notebook](../notebooks/01_initial_exploration.ipynb). The [Eurostat checks](../scripts/validate_eurostat.py) also run directly on the archived extracts.
 
@@ -20,12 +20,15 @@ The section numbers refer to the [exploration notebook](../notebooks/01_initial_
 4. **Indicators.** [Notebook 04](../notebooks/04_indicators_and_analysis.ipynb) checks the merged counts against both cleaned regional files and validates the monthly grid and residence totals. Section 6 saves [three chart inputs](../data/processed/README.md) at the level required by each question.
 5. **Visualisation.** [Notebook 05](../notebooks/05_visualizations.ipynb) reads the three prepared tables and saves the Matplotlib figures in [visualisations/matplotlib](../visualisations/matplotlib/). The [visualisation log](../exercises/exercise_7_visualisation_log.md) compares the RAWGraphs regional bars and national line chart with their Matplotlib counterparts. The [Datawrapper CSV](../exercises/07-tools-and-libraries/residence_nights.csv) uses the same two overnight indices as the third figure.
 
-| Question | Analysis or planned output | Calculation |
+| Question or supplementary topic | Analysis | Calculation |
 | --- | --- | --- |
 | Q1 | Notebook 03 §5 and Notebook 04 §3 | 100 × June–August total / calendar-year total, separately for arrivals and nights. |
-| Q2 | Notebook 04 §4.1 | Monthly nights divided by the region’s monthly mean for the same year, then averaged by calendar month for Lombardia, Liguria and Puglia |
-| Q3 | Notebook 04 §4.4 | December–February nights and 100 × those nights / July–June nights. Winter 2020/21 runs from December 2020 through February 2021 within July 2020–June 2021. |
-| Q4 | Notebook 04 §§4.2–4.3 | Population standard deviation of the twelve monthly counts / their mean, by region and calendar year |
+| Q2 | Notebook 04 §3 | Rank the [regional shares](../data/processed/regional_summer.csv) from highest to lowest within each year and measure, then compare years. |
+| Q3 | Notebook 04 §3 | Count the region-years with a strictly positive nights share minus arrivals share, using all 126 unrounded pairs. |
+| Q4 | Notebook 04 §§5.1–5.2 | Compare domestic and foreign nights. Average each calendar month’s ratio to its own group’s annual monthly mean over 2022–2025. Compare the groups’ mean annual summer shares by region over the same period. |
+| Regional profiles | Notebook 04 §4.1 | Monthly nights divided by the region’s monthly mean for the same year, then averaged by calendar month for Lombardia, Liguria and Puglia |
+| Winter | Notebook 04 §4.4 | December–February nights and 100 × those nights / July–June nights. Winter 2020/21 runs from December 2020 through February 2021 within July 2020–June 2021. |
+| Evenness | Notebook 04 §§4.2–4.3 | Population standard deviation of the twelve monthly counts / their mean, by region and calendar year |
 
 See the [indicator decisions](indicator-options.md) for limitations and the shorter comparison period.
 
@@ -42,7 +45,7 @@ For Italy, the notebook sums regional arrivals and uses published national night
 
 ## Winter nights in 2024/25
 
-For Q3, I select `geo=IT` and `residence=TOTAL` from the [national nights series](../data/cleaned/v1/national_nights.csv). December 2024 through February 2025 accounted for 64,856,842 of the 493,132,697 nights from July 2024 through June 2025, or 13.15%. I repeat the calculation separately for each region. Regional counts sum to the national counts for both periods in each of the five winters.
+For the supplementary winter comparison, I select `geo=IT` and `residence=TOTAL` from the [national nights series](../data/cleaned/v1/national_nights.csv). December 2024 through February 2025 accounted for 64,856,842 of the 493,132,697 nights from July 2024 through June 2025, or 13.15%. I repeat the calculation separately for each region. Regional counts sum to the national counts for both periods in each of the five winters.
 
 The first complete reporting year starts in July 2020 and the last ends in June 2025. I exclude January–June 2020 and July–December 2025 only for this calculation. The [winter definition](indicator-options.md#rq3--how-did-winter-tourism-change-nationally-and-regionally) keeps December and the following January and February together.
 

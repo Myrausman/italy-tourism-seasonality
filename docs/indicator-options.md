@@ -1,8 +1,10 @@
 # Measuring tourism seasonality · Decisions and alternatives
 
+The [revised questions](../README.md#current-research-questions) use regional summer shares for Q1–Q3 and guest residence for Q4. The original numbering below records the earlier design. Regional profiles, winter and evenness remain supplementary. See [Exercise 8](../exercises/08-research-questions.md).
+
 ## Decisions recorded on 16 December 2026
 
-| Decision | Choice for the [four research questions](../README.md#current-research-questions) |
+| Decision | Choice for the original four research questions |
 | --- | --- |
 | Study period | 2020–2025, with a separate 2022–2025 comparison using the same definitions |
 | Summer share | Separate June–August shares of annual guest arrivals and annual nights for Q1 |
@@ -101,7 +103,7 @@ For Q1, the two heatmaps use the same scale and regional ordering. From 2022 thr
 
 ### Comparing the shape of the year
 
-For Q2, the monthly index equals the monthly count divided by the twelve-month mean for the same region, year, measure and residence group. It is equivalent to multiplying the original monthly percentage by 12 and dividing by 100. An index of 1 represents an average month. A value of 1.5 means activity was 50% above that region’s own monthly mean.
+For the supplementary regional comparison, the monthly index equals the monthly count divided by the twelve-month mean for the same region, year, measure and residence group. It is equivalent to multiplying the original monthly percentage by 12 and dividing by 100. An index of 1 represents an average month. A value of 1.5 means activity was 50% above that region’s own monthly mean.
 
 Lombardia, Liguria and Puglia illustrate progressively stronger summer concentration. Each year contributes equally to the mean index for each calendar month.
 
@@ -113,7 +115,7 @@ Lombardia, Liguria and Puglia illustrate progressively stronger summer concentra
 
 Puglia’s August peak was stronger relative to its own baseline. Comparing the absolute number of nights in Puglia and Lombardia requires the original counts.
 
-For Q4, the population standard deviation of the twelve monthly indices equals the annual CV of the counts. A lower CV means a more even distribution across months. It does not imply greater volume, better performance or a longer tourist season. Month length is unadjusted. Piemonte had the lowest nights CV in 2020 and Lazio in 2021–2025. The [coverage sensitivity check](data-trail.md#including-2025) compares means of annual CVs, preserving variation within each year.
+For the supplementary evenness comparison, the population standard deviation of the twelve monthly indices equals the annual CV of the counts. A lower CV means a more even distribution across months. It does not imply greater volume, better performance or a longer tourist season. Month length is unadjusted. Piemonte had the lowest nights CV in 2020 and Lazio in 2021–2025. The [coverage sensitivity check](data-trail.md#including-2025) compares means of annual CVs, preserving variation within each year.
 
 ### Residence and seasonal demand
 
