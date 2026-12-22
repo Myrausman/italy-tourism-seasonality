@@ -22,10 +22,11 @@ The section numbers refer to the [exploration notebook](../notebooks/01_initial_
 
 | Question or supplementary topic | Analysis | Calculation |
 | --- | --- | --- |
-| Q1 | Notebook 03 §5 and Notebook 04 §3 | 100 × June–August total / calendar-year total, separately for arrivals and nights. |
-| Q2 | Notebook 04 §3 | Rank the [regional shares](../data/processed/regional_summer.csv) from highest to lowest within each year and measure, then compare years. |
+| Q1 | Notebook 04 §2 | Sum regional totals for each month from January 2020 to December 2025. Compare peak months and changes in the [national series](../data/processed/national_monthly.csv). |
+| Q2 | Notebook 03 §5 and Notebook 04 §3 | Divide June–August counts by calendar-year totals for each measure and multiply by 100. Rank the [regional shares](../data/processed/regional_summer.csv) from highest to lowest within each year and measure, then compare years. |
 | Q3 | Notebook 04 §3 | Count the region-years with a strictly positive nights share minus arrivals share, using all 126 unrounded pairs. |
-| Q4 | Notebook 04 §§5.1–5.2 | Compare domestic and foreign nights. Average each calendar month’s ratio to its own group’s annual monthly mean over 2022–2025. Compare the groups’ mean annual summer shares by region over the same period. |
+| Q4 | Notebook 04 §5.1 | Sum nights across Italy separately for domestic and foreign guests. Average each calendar month’s ratio to its own group’s annual monthly mean over 2022–2025. |
+| Regional residence comparison | Notebook 04 §5.2 | Compare the groups’ mean annual summer shares by region over 2022–2025. |
 | Regional profiles | Notebook 04 §4.1 | Monthly nights divided by the region’s monthly mean for the same year, then averaged by calendar month for Lombardia, Liguria and Puglia |
 | Winter | Notebook 04 §4.4 | December–February nights and 100 × those nights / July–June nights. Winter 2020/21 runs from December 2020 through February 2021 within July 2020–June 2021. |
 | Evenness | Notebook 04 §§4.2–4.3 | Population standard deviation of the twelve monthly counts / their mean, by region and calendar year |

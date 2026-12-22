@@ -18,27 +18,35 @@ Use the course template. Check slide numbers, English text, a consistent accessi
 
 ## Findings by research question
 
-### Q1 · Do the same regions show high summer concentration for both arrivals and overnight stays?
+**Which Italian regions have the highest summer concentration of tourism, and how do the results differ between guest arrivals and overnight stays?**
+
+### Q1 · When is tourism in Italy busiest, and how has it changed between 2020 and 2025?
+
+Overnight stays peaked in August every year. Arrivals peaked in July in 2022 and 2023 and in August in the other four years. Both measures recovered after the sharp downturn in 2020. The [national chart](../visualisations/matplotlib/italy_monthly_tourism_2020_2025.png) shows this recovery, although the 2025 coverage change complicates comparisons.
+
+### Q2 · Which Italian regions have the highest summer concentration of tourism?
 
 Calabria had the highest summer shares of both arrivals and nights in every year. In [2024](../docs/data-trail.md#calabria-in-2024), the shares were 59.43% and 72.33% respectively.
 
 Using the top three places as an example of high concentration, two regions appeared in both lists each year from 2020 through 2024. In 2025, the lists contained the same three regions in different orders. In 2020, Sardegna ranked third on both measures, while Marche ranked second for arrivals and seventh for nights.
 
-### Q2 · Are the regional rankings consistent from year to year?
-
 Only 3 of 21 regions kept the same rank for arrivals across all six years. For nights, 4 did. Calabria stayed first on both measures. Puglia ranked fourth for arrivals in 2020 and fifth in 2021. Abruzzo moved from fifth to third. For nights, Sardegna moved from third to fourth over the same years. These ranks use the [unrounded summer shares](../data/processed/regional_summer.csv) in descending order within each year.
 
-### Q3 · How often is the summer share of overnight stays higher than the share of arrivals?
+### Q3 · How do summer concentration patterns differ between guest arrivals and overnight stays?
 
 In **123 of 126 region-year observations**, June–August accounted for a larger share of annual overnight stays than of annual arrivals. The exceptions were Valle d’Aosta in 2020 and 2024 and Lazio in 2025.
 
 The [scatterplot](../visualisations/rawgraphs/summer_arrivals_vs_nights_scatterplot.jpg) shows that the two summer shares generally rise together. Comparing the unrounded percentages in the [regional table](../data/processed/regional_summer.csv) adds a practical point. Looking at check-ins alone would usually understate how concentrated overnight accommodation use was in summer. The data do not link individual arrivals to nights, so this finding cannot establish how long each guest stayed.
 
-### Q4 · How does seasonality differ according to guest residence?
+### Q4 · Do domestic and foreign tourists follow different seasonal patterns in Italy?
 
-In the [2022–2025 monthly profiles](../data/processed/residence_indices_2022_2025.csv), foreign nights peaked in July and domestic nights in August. In September, foreign nights were still 54% above their own monthly mean, compared with 10% for domestic nights. The regional comparison in Notebook 04 §5.2 also shows variation. In Puglia, summer accounted for about 70% of domestic nights and 47% of foreign nights. In Piemonte the shares were 32% and 43%.
+In the [2022–2025 monthly profiles](../data/processed/residence_indices_2022_2025.csv), foreign nights peaked in July and domestic nights in August. In September, foreign nights were still 54% above their own monthly mean, compared with 10% for domestic nights. Each index compares a month with the same group’s mean month in that year, then averages across the four years.
 
 ## Supplementary analysis
+
+### Regional comparisons by residence
+
+[Notebook 04 §5.2](../notebooks/04_indicators_and_analysis.ipynb) compares regional summer shares. In Puglia, summer accounted for about 70% of domestic nights and 47% of foreign nights. In Piemonte the shares were 32% and 43%.
 
 ### Monthly profiles
 

@@ -6,10 +6,16 @@
 
 I’m in Module 8, *Present*. I’ve prepared evidence for [Exercises 1–8](../exercises/README.md). [Exercise 8](../exercises/08-research-questions.md) connects my chart experiments to the [revised questions](../README.md#current-research-questions).
 
-- **Q1** Do the same regions show high summer concentration for both arrivals and overnight stays?
-- **Q2** Are the regional rankings consistent from year to year?
-- **Q3** How often is the summer share of overnight stays higher than the share of arrivals?
-- **Q4** How does seasonality differ according to guest residence?
+**Primary research question**
+
+**Which Italian regions have the highest summer concentration of tourism, and how do the results differ between guest arrivals and overnight stays?**
+
+**Four questions guiding the analysis**
+
+- **Q1** When is tourism in Italy busiest, and how has it changed between 2020 and 2025?
+- **Q2** Which Italian regions have the highest summer concentration of tourism?
+- **Q3** How do summer concentration patterns differ between guest arrivals and overnight stays?
+- **Q4** Do domestic and foreign tourists follow different seasonal patterns in Italy?
 
 ## What I’ve completed
 
@@ -21,7 +27,7 @@ One [finding](README.md#findings-by-research-question) I want to discuss is that
 
 For [Exercise 7](../exercises/exercise_7_visualisation_log.md), I tested three charts in Matplotlib and three in RAWGraphs. I kept five and dropped the RAWGraphs arrivals-only chart because the Matplotlib version also showed overnight stays. I’ll make a separate selection for the final report.
 
-For Exercise 8, I compared the rankings for both measures and checked the gap in each region and year. I also compared the July peak for foreign nights with the August peak for domestic nights in the 2022–2025 average profiles. The three-region comparison, winter results, year-round balance and sensitivity checks remain available as supplementary analysis.
+For Exercise 8, I used the national trends to establish context for Q1. I compared regional rankings and the gap between measures for Q2 and Q3. I also compared the July peak for foreign nights with the August peak for domestic nights in the 2022–2025 national profiles for Q4. Regional differences by residence, the three-region comparison, winter results, year-round balance and sensitivity checks remain available as supplementary analysis.
 
 ## What I still need to verify
 

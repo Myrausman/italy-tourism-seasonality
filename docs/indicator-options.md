@@ -1,6 +1,6 @@
 # Measuring tourism seasonality · Decisions and alternatives
 
-The [revised questions](../README.md#current-research-questions) use regional summer shares for Q1–Q3 and guest residence for Q4. The original numbering below records the earlier design. Regional profiles, winter and evenness remain supplementary. See [Exercise 8](../exercises/08-research-questions.md).
+The [revised questions](../README.md#current-research-questions) use national monthly trends for Q1, regional summer shares for Q2–Q3 and national monthly overnight indices by residence for Q4. The original numbering below records the earlier design. Regional profiles, winter and evenness remain supplementary. See [Exercise 8](../exercises/08-research-questions.md).
 
 ## Decisions recorded on 16 December 2026
 
@@ -99,7 +99,7 @@ Apply the same definitions to both windows. Report whether rankings or interpret
 
 The national series sums the 21 regions separately for each residence group. August recorded the most nights in all six years. In 2022 and 2023 arrivals peaked in July, so the timing of check-ins alone would place the peak in overnight demand a month early. A stay can cross a month boundary, and the sources cannot link a guest’s arrival with their individual nights.
 
-For Q1, the two heatmaps use the same scale and regional ordering. From 2022 through 2025, Calabria and Sardegna recorded over 60% of annual nights in June–August every year. Lazio remained below 34% throughout those years.
+For Q2 and Q3, the two heatmaps use the same scale and regional ordering. From 2022 through 2025, Calabria and Sardegna recorded over 60% of annual nights in June–August every year. Lazio remained below 34% throughout those years.
 
 ### Comparing the shape of the year
 
@@ -121,4 +121,4 @@ For the supplementary evenness comparison, the population standard deviation of 
 
 Residence share divides a group’s count by the corresponding total for the same period. Summer share divides its June–August count by that group’s annual count. The analysis uses `TOTAL` alone for overall demand and keeps `DOM` and `FOR` separate for comparisons.
 
-In the 2022–2025 national profiles, domestic nights peaked in August and foreign nights peaked in July. The regional ordering varied. In Puglia, the mean summer share was 69.9% of domestic nights and 46.5% of foreign nights. In Piemonte the corresponding shares were approximately 32% and 43%.
+In the 2022–2025 national profiles, domestic nights peaked in August and foreign nights peaked in July. The supplementary regional comparison shows a different pattern across destinations. In Puglia, the mean summer share was 69.9% of domestic nights and 46.5% of foreign nights. In Piemonte the corresponding shares were approximately 32% and 43%.

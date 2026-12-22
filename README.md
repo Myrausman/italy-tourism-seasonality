@@ -6,12 +6,18 @@ Individual Data Visualization project · MSc in Data Science · University of Mi
 
 ## Current research questions
 
-- **Q1** Do the same regions show high summer concentration for both arrivals and overnight stays?
-- **Q2** Are the regional rankings consistent from year to year?
-- **Q3** How often is the summer share of overnight stays higher than the share of arrivals?
-- **Q4** How does seasonality differ according to guest residence?
+**Primary research question**
 
-For Q1–Q3, I divide June–August [ISTAT arrivals](docs/data-trail.md#istat-arrivals-for-q1) and Eurostat overnight stays by their respective calendar-year totals for each of 21 Italian NUTS 2 areas, with Trento and Bolzano/Bozen separate. I rank the shares separately each year from 2020 to 2025 and compare them before rounding. For Q4, I compare domestic and foreign overnight stays using monthly indices and regional summer shares averaged over 2022–2025.
+**Which Italian regions have the highest summer concentration of tourism, and how do the results differ between guest arrivals and overnight stays?**
+
+**Four questions guiding the analysis**
+
+- **Q1** When is tourism in Italy busiest, and how has it changed between 2020 and 2025?
+- **Q2** Which Italian regions have the highest summer concentration of tourism?
+- **Q3** How do summer concentration patterns differ between guest arrivals and overnight stays?
+- **Q4** Do domestic and foreign tourists follow different seasonal patterns in Italy?
+
+Q1 follows [monthly arrivals and overnight stays in Italy](data/processed/national_monthly.csv) from January 2020 through December 2025. Q2 and Q3 answer the primary question. I divide June–August [ISTAT arrivals](docs/data-trail.md#istat-arrivals-for-q1) and Eurostat overnight stays by their respective calendar-year totals for each of 21 Italian NUTS 2 areas, with Trento and Bolzano/Bozen separate. I rank the shares separately each year from 2020 to 2025 and compare them before rounding. For Q4, I compare domestic and foreign overnight stays using [national monthly indices](data/processed/residence_indices_2022_2025.csv) averaged over 2022–2025.
 
 **Why it matters**
 
@@ -19,7 +25,7 @@ Regional planners need to know when guests check in and when they occupy accommo
 
 **Supplementary analysis**
 
-[Notebook 04, Section 4](notebooks/04_indicators_and_analysis.ipynb) retains the Lombardia, Liguria and Puglia comparison, year-round evenness, the 2025 sensitivity check and five complete winters. The [indicator notes](docs/indicator-options.md) explain the original choices.
+[Notebook 04, Sections 4 and 5.2](notebooks/04_indicators_and_analysis.ipynb) retains the Lombardia, Liguria and Puglia comparison, year-round evenness, the 2025 sensitivity check, five complete winters and regional comparisons by residence. The [indicator notes](docs/indicator-options.md) explain the original choices.
 
 ## Repository guide
 

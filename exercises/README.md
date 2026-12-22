@@ -11,7 +11,7 @@ I have repository evidence for Exercises 1–8. I still need to link each comple
 | 5 | How data publishers judge data quality | Optional | Complete | [Comparison PDF](05-quality-comparison.pdf) · [Markdown](05-quality-comparison.md) |
 | 6 | Merge different datasets | Optional | Complete | [Merge log](06-merge-log.md) · [Merged CSV](../data/merged/regional_arrivals_nights.csv) · [Script](../scripts/merge_regional.py) |
 | 7 | Tests with several tools and libraries | Mandatory | Complete | [Chart inputs](../data/processed/README.md) · [Notebook 05](../notebooks/05_visualizations.ipynb) · [Figures](07-tools-and-libraries/README.md) · [Log](exercise_7_visualisation_log.md) |
-| 8 | How research questions changed | Optional | Complete | [Chart comparisons and reflection](08-research-questions.md) |
+| 8 | How my research questions changed | Optional | Complete | [Chart comparisons, reflection and final questions](08-research-questions.md) |
 | 9 | An alternative output | Optional | Not started | — |
 | 10 | A communication plan | Optional | Not started | — |
 | 11 | Accessibility check | Mandatory | Not started | — |
