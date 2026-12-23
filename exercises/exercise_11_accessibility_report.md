@@ -3,7 +3,7 @@
 **Beyond Summer · Tourism Across Italian Regions, 2020–2025**
 Data Visualization · 2026/27 · 23 December 2026
 
-**Working draft.** Eight chart exports have been checked. The [tagged chart PDF](../report/checked-charts.pdf) is a review copy. Page 4 still needs darker horizontal tick labels. The final project PDF and personal verification are outstanding.
+**Working draft.** Eight chart exports have been checked. The [tagged chart PDF](../report/checked-charts.pdf) is a review copy. All 24 tick labels on the revised Tableau export meet the 4.5:1 reference. The final project PDF and personal verification are outstanding.
 
 Chart numbers follow the eight-page review PDF.
 
@@ -69,16 +69,17 @@ Colorspacious 1.1.2 simulated protanopia, deuteranopia and tritanopia using seve
 
 **Main PDF** · [Q3 · Comparing summer shares](../visualisations/tableau/summer_concentration_arrivals_vs_nights.png) · [Earlier unequal scales](../visualisations/tableau/history/unequal-axis-ranges.png) · [Original](../visualisations/tableau/history/original.png)
 
-**Contrast.** All six years exceed 3:1 on white and the #F2F2F2 grid. On white, 2020 #1170AA reaches 5.35:1, 2021 #7851A9 5.92:1, 2022 #00756A 5.60:1, 2023 #57606C 6.37:1, 2024 #942A63 7.58:1 and 2025 #C85200 4.50:1. The darkest horizontal tick sample #777777 reaches 4.4781:1, below 4.5:1. Vertical ticks reach 4.81:1, titles 12.63:1 and legend labels 9.89:1.
+**Contrast.** All six years exceed 3:1 on white and the #F2F2F2 grid. On white, 2020 #1170AA reaches 5.35:1, 2021 #7851A9 5.92:1, 2022 #00756A 5.60:1, 2023 #57606C 6.37:1, 2024 #942A63 7.58:1 and 2025 #C85200 4.50:1. I checked all 12 numbers on each axis separately. Horizontal labels range from 12.45:1 to 16.86:1 and vertical labels from 12.63:1 to 18.42:1. The table gives the lowest result for each axis.
 
 The Python checker sampled the centres of the six legend swatches and confirmed the same colours in the plot. For text, the darkest pixels in each labelled area are best-case samples from the 821 × 711 export. Antialiasing can affect these values. The workbook font settings remain unverified.
 
 | Text | Sample on white (#FFFFFF) | Ratio | 4.5:1 |
 | --- | --- | ---: | --- |
-| Title and axis titles | #333333 | 12.63:1 | Pass |
-| Horizontal tick labels | #777777 | 4.48:1 | Below |
-| Vertical tick labels | #727272 | 4.81:1 | Pass |
-| Both year keys | #434343 | 9.89:1 | Pass |
+| Chart title | #333333 | 12.63:1 | Pass |
+| Axis titles | #000000 | 21:1 | Pass |
+| Horizontal tick labels | #343434 | 12.45:1 | Pass |
+| Vertical tick labels | #333333 | 12.63:1 | Pass |
+| Both year keys | #141414 | 18.42:1 | Pass |
 
 | Year and shape | Colour | White #FFFFFF | Grid #F2F2F2 | 3:1 on both |
 | --- | --- | ---: | ---: | --- |
@@ -95,7 +96,7 @@ The Python checker sampled the centres of the six legend swatches and confirmed 
 
 **Long description.** Each point represents one region and year. Both axes run from 25% to 80%. Summer’s share of nights exceeded its share of arrivals in 123 of 126 cases. The exceptions were Valle d’Aosta in 2020 and 2024 and Lazio in 2025. The count comes from the unrounded data.
 
-**Decision.** I chose the equal-scale export for Q3. The earlier plot spread points farther apart but used different axis ranges. The new 2024 asterisk improves from 2.78:1 to 7.58:1 on white. Both axes now have the same scale and all 126 observations fit. Darken the horizontal tick numbers to #333333 and recheck the export.
+**Decision.** I chose the equal-scale export for Q3. The earlier plot spread points farther apart but used different axis ranges. The new 2024 asterisk improves from 2.78:1 to 7.58:1 on white. Both axes now have the same scale and all 126 observations fit. The earlier horizontal labels measured 4.48:1. I retained the darker labels and exported the chart with both axes on white.
 
 ## Chart 5 — Winter’s share rose from 5.42% to 13.15%
 
@@ -162,10 +163,10 @@ Run these checks from the repository root with Pillow, NumPy, Colorspacious and 
 ```sh
 python scripts/check_seasons.py
 python scripts/check_accessibility.py
-python scripts/check_chart_pdf.py report/checked-charts.pdf --review
+python scripts/check_chart_pdf.py report/checked-charts.pdf
 ```
 
-- [ ] Darken the horizontal tick numbers in Tableau. Keep both year keys and check overlaps. Repeat measurements on the new PNG and update the recorded results and file list only after verification.
+- [x] Retain both year keys, check each axis label, repeat the colour simulations and update the PNG, measurements, export list and review PDF.
 - [ ] Personally cross-check the colour pairs with [WebAIM](https://webaim.org/resources/contrastchecker/) and review the descriptions.
 - [ ] Include the checked files, figure descriptions, sources and Exercise 11 link in the final submission. Run `python scripts/check_chart_pdf.py path/to/project.pdf --charts 1 2 4 3 6 8` for the six selected figures. Omit `--review` so unresolved flags block approval. Recompression or a changed alt tag requires inspection. Check reading size, reading order and links manually.
 

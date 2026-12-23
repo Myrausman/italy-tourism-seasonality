@@ -4,7 +4,7 @@ I tested 11 charts using RAWGraphs, Matplotlib and Tableau Cloud. The [figure in
 
 ## Final chart selection
 
-**Six figures for the project PDF.** The national time series (4), regional heatmaps (5), Tableau scatterplot (11) and guest residence profiles (6) answer the [four revised questions](08-research-questions.md). I kept both summer comparisons because the heatmaps identify regions and the scatterplot shows the relationship across all 126 observations. The regional winter ranking (8) and three tourism calendars (10) close the discussion by showing how seasons differ across regions. The Tableau export still needs the tick label adjustment identified in [Exercise 11](exercise_11_accessibility_report.md).
+**Six figures for the project PDF.** The national time series (4), regional heatmaps (5), Tableau scatterplot (11) and guest residence profiles (6) answer the [four revised questions](08-research-questions.md). I kept both summer comparisons because the heatmaps identify regions and the scatterplot shows the relationship across all 126 observations. The regional winter ranking (8) and three tourism calendars (10) close the discussion by showing how seasons differ across regions. The revised Tableau labels pass the checks in [Exercise 11](exercise_11_accessibility_report.md).
 
 **For the [Exercise 9 video](09-alternative-output/README.md)**, I reused the national series and regional heatmaps, then added four charts (7–10) to examine winter and monthly variation.
 
@@ -34,7 +34,7 @@ On 21 December I kept five of the first six tests. The decisions below show how 
 | 8 | 23 Dec 2026 | Matplotlib 3.11.2 | Ranked 2024/25 shares for all 21 regions · [winter data](../data/processed/winter_nights.csv) | [Regional winter shares](../visualisations/matplotlib/regional_winter_share_2024_25.png) | **Kept for the PDF and Exercise 9.** The national reference line puts Valle d’Aosta’s 33.39% and Sardegna’s 2.47% in context. |
 | 9 | 22 Dec 2026 | Matplotlib 3.11.2 | Monthly variation in overnight stays by region and year · [annual CVs](../data/processed/annual_nights_cv.csv) | [Regional CV heatmap](../visualisations/matplotlib/regional_overnight_cv.png) | **Supplementary and used in Exercise 9.** The outlined minima identify the most even spread each year, independently of total volume. |
 | 10 | 22 Dec 2026 | Matplotlib 3.11.2 | Indexed monthly nights in three regions in 2024 · [regional nights](../data/cleaned/v1/regional_nights.csv) | [Three calendars](../visualisations/matplotlib/three_tourism_calendars_2024.png) | **Kept for the PDF and Exercise 9.** Indexing each region to its own monthly mean reveals Calabria’s summer peak, Valle d’Aosta’s two busy seasons and Lazio’s more even profile. |
-| 11 | 23 Dec 2026 | Tableau Cloud | Summer shares of arrivals and nights for 126 region-years · [regional data](../data/processed/regional_summer.csv) | [Tableau scatterplot](../visualisations/tableau/summer_concentration_arrivals_vs_nights.png) | **Selected for Q3 in the PDF.** Shape and colour both identify year. [Exercise 11](exercise_11_accessibility_report.md) flags the horizontal tick numbers for revision. |
+| 11 | 23 Dec 2026 | Tableau Cloud | Summer shares of arrivals and nights for 126 region-years · [regional data](../data/processed/regional_summer.csv) | [Tableau scatterplot](../visualisations/tableau/summer_concentration_arrivals_vs_nights.png) | **Selected for Q3 in the PDF.** Shape and colour both identify year. [Exercise 11](exercise_11_accessibility_report.md) records the improved contrast of the axis labels. |
 
 ## Experiment 1 – RAWGraphs
 
@@ -154,7 +154,7 @@ I revisited experiment 3 with the same 126 observations. Each point represents a
 
 I checked the unrounded percentages to count the exceptions. The share of nights exceeded the share of arrivals in 123 cases. The exceptions were Valle d’Aosta in 2020 and 2024 and Lazio in 2025.
 
-I selected Tableau for Q3 because the shapes give readers another way to identify years. Some points still overlap. The [accessible table](11-checks/regional-shares.md) lets readers look up each pair without hovering. The [previous version](../visualisations/tableau/history/unequal-axis-ranges.png) used 25–70% for arrivals and 25–85% for nights. I chose 25–80% on both axes because the same distance now represents the same percentage-point change. All 126 points fit. The darker 2024 asterisk passes the contrast check. Horizontal tick labels still need stronger contrast. The [original export](../visualisations/tableau/history/original.png) preserves the earlier colours.
+I selected Tableau for Q3 because the shapes give readers another way to identify years. Some points still overlap. The [accessible table](11-checks/regional-shares.md) lets readers look up each pair without hovering. The [previous version](../visualisations/tableau/history/unequal-axis-ranges.png) used 25–70% for arrivals and 25–85% for nights. I chose 25–80% on both axes because the same distance now represents the same percentage-point change. All 126 points fit. The darker 2024 asterisk passes the contrast check. All 24 tick labels now pass the contrast check. The [original export](../visualisations/tableau/history/original.png) preserves the earlier colours.
 
 ## Tools and sources
 

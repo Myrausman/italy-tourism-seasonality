@@ -4,7 +4,7 @@
 
 Individual Data Visualization project · MSc in Data Science · University of Milano-Bicocca · 2026/27
 
-**Current stage** — [Exercise 11](exercises/exercise_11_accessibility_report.md) covers the six figures selected for the PDF and two supplementary figures. The [chart review PDF](report/checked-charts.pdf) includes the current Tableau draft. [Exercises 1–8](exercises/README.md) are documented. The Exercise 9 video has been viewed locally and the [Exercise 10 plan](exercises/10-communication-plan.md) is in draft. [Exercise 8](exercises/08-research-questions.md) explains how the charts shaped the questions below. The next steps are correcting contrast in Tableau, verifying the checks and preparing the draft PDF. See the [progress report](report/progress.md).
+**Current stage** — [Exercise 11](exercises/exercise_11_accessibility_report.md) covers the six figures selected for the PDF and two supplementary figures. The [chart review PDF](report/checked-charts.pdf) includes the revised Tableau scatterplot. [Exercises 1–8](exercises/README.md) are documented. The Exercise 9 video has been viewed locally and the [Exercise 10 plan](exercises/10-communication-plan.md) is in draft. [Exercise 8](exercises/08-research-questions.md) explains how the charts shaped the questions below. The next steps are personally verifying the measurements and preparing the draft PDF. See the [progress report](report/progress.md).
 
 ## Is summer the whole story?
 

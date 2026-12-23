@@ -23,9 +23,9 @@
   {
     "number": 4,
     "path": "visualisations/tableau/summer_concentration_arrivals_vs_nights.png",
-    "sha256": "38e85ca2da3e6d791b1ff7dba83680b9d5130006edaeda715de0eba9e3906cea",
+    "sha256": "9fd3e2f30c9400fff660b761ae1714388f9ac248f2da09bc56c2b0ccec6d9c38",
     "alt": "Scatterplot comparing arrivals and overnight stays in June–August as shares of annual totals for 21 Italian regions, 2020–2025.",
-    "pending": "Tableau horizontal tick labels still measure 4.48:1 against white"
+    "pending": ""
   },
   {
     "number": 5,

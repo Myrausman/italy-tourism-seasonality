@@ -1,11 +1,35 @@
 mode,chart,element,foreground,background,ratio,reference,result
 original,Tableau,Title,#333333,#FFFFFF,12.6347,4.5,Pass
-original,Tableau,Y title,#333333,#FFFFFF,12.6347,4.5,Pass
-original,Tableau,X title,#333333,#FFFFFF,12.6347,4.5,Pass
-original,Tableau,Y ticks,#727272,#FFFFFF,4.8106,4.5,Pass
-original,Tableau,X ticks,#777777,#FFFFFF,4.4781,4.5,Below
-original,Tableau,Shape key labels,#434343,#FFFFFF,9.8937,4.5,Pass
-original,Tableau,Colour key labels,#434343,#FFFFFF,9.8937,4.5,Pass
+original,Tableau,Y title,#000000,#FFFFFF,21.0000,4.5,Pass
+original,Tableau,X title,#000000,#FFFFFF,21.0000,4.5,Pass
+original,Tableau,Y ticks,#141414,#FFFFFF,18.4225,4.5,Pass
+original,Tableau,X ticks,#1D1D1D,#FFFFFF,16.8576,4.5,Pass
+original,Tableau,Shape key labels,#141414,#FFFFFF,18.4225,4.5,Pass
+original,Tableau,Colour key labels,#141414,#FFFFFF,18.4225,4.5,Pass
+original,Tableau,X tick 25,#2A2A2A,#FFFFFF,14.3534,4.5,Pass
+original,Tableau,Y tick 80,#222222,#FFFFFF,15.9100,4.5,Pass
+original,Tableau,X tick 30,#242424,#FFFFFF,15.5229,4.5,Pass
+original,Tableau,Y tick 75,#313131,#FFFFFF,13.0090,4.5,Pass
+original,Tableau,X tick 35,#242424,#FFFFFF,15.5229,4.5,Pass
+original,Tableau,Y tick 70,#333333,#FFFFFF,12.6347,4.5,Pass
+original,Tableau,X tick 40,#242424,#FFFFFF,15.5229,4.5,Pass
+original,Tableau,Y tick 65,#313131,#FFFFFF,13.0090,4.5,Pass
+original,Tableau,X tick 45,#242424,#FFFFFF,15.5229,4.5,Pass
+original,Tableau,Y tick 60,#333333,#FFFFFF,12.6347,4.5,Pass
+original,Tableau,X tick 50,#313131,#FFFFFF,13.0090,4.5,Pass
+original,Tableau,Y tick 55,#313131,#FFFFFF,13.0090,4.5,Pass
+original,Tableau,X tick 55,#313131,#FFFFFF,13.0090,4.5,Pass
+original,Tableau,Y tick 50,#333333,#FFFFFF,12.6347,4.5,Pass
+original,Tableau,X tick 60,#343434,#FFFFFF,12.4496,4.5,Pass
+original,Tableau,Y tick 45,#141414,#FFFFFF,18.4225,4.5,Pass
+original,Tableau,X tick 65,#343434,#FFFFFF,12.4496,4.5,Pass
+original,Tableau,Y tick 40,#141414,#FFFFFF,18.4225,4.5,Pass
+original,Tableau,X tick 70,#2F2F2F,#FFFFFF,13.3884,4.5,Pass
+original,Tableau,Y tick 35,#232323,#FFFFFF,15.7168,4.5,Pass
+original,Tableau,X tick 75,#2F2F2F,#FFFFFF,13.3884,4.5,Pass
+original,Tableau,Y tick 30,#232323,#FFFFFF,15.7168,4.5,Pass
+original,Tableau,X tick 80,#1D1D1D,#FFFFFF,16.8576,4.5,Pass
+original,Tableau,Y tick 25,#313131,#FFFFFF,13.0090,4.5,Pass
 original,Tableau,Shape key symbols,#000000,#FFFFFF,21.0000,3,Pass
 original,Tableau,2020,#1170AA,#FFFFFF,5.3545,3,Pass
 original,Tableau,2020,#1170AA,#F2F2F2,4.7829,3,Pass
@@ -1057,12 +1081,36 @@ original,Tableau unequal-axis-ranges,2024,#5FA2CE,#FFFFFF,2.7829,3,Below
 original,Tableau unequal-axis-ranges,2025,#C85200,#FFFFFF,4.5037,3,Pass
 original,Tableau unequal-axis-ranges,X ticks,#7C7C7C,#FFFFFF,4.1740,4.5,Below
 protanomaly,Tableau,Title,#333333,#FFFFFF,12.6347,4.5,Pass
-protanomaly,Tableau,Y title,#333333,#FFFFFF,12.6347,4.5,Pass
-protanomaly,Tableau,X title,#333333,#FFFFFF,12.6347,4.5,Pass
-protanomaly,Tableau,Y ticks,#727272,#FFFFFF,4.8106,4.5,Pass
-protanomaly,Tableau,X ticks,#777777,#FFFFFF,4.4781,4.5,Below
-protanomaly,Tableau,Shape key labels,#434343,#FFFFFF,9.8937,4.5,Pass
-protanomaly,Tableau,Colour key labels,#434343,#FFFFFF,9.8937,4.5,Pass
+protanomaly,Tableau,Y title,#000000,#FFFFFF,21.0000,4.5,Pass
+protanomaly,Tableau,X title,#000000,#FFFFFF,21.0000,4.5,Pass
+protanomaly,Tableau,Y ticks,#141414,#FFFFFF,18.4225,4.5,Pass
+protanomaly,Tableau,X ticks,#1D1D1D,#FFFFFF,16.8576,4.5,Pass
+protanomaly,Tableau,Shape key labels,#141414,#FFFFFF,18.4225,4.5,Pass
+protanomaly,Tableau,Colour key labels,#141414,#FFFFFF,18.4225,4.5,Pass
+protanomaly,Tableau,X tick 25,#2A2A2A,#FFFFFF,14.3534,4.5,Pass
+protanomaly,Tableau,Y tick 80,#222222,#FFFFFF,15.9100,4.5,Pass
+protanomaly,Tableau,X tick 30,#242424,#FFFFFF,15.5229,4.5,Pass
+protanomaly,Tableau,Y tick 75,#313131,#FFFFFF,13.0090,4.5,Pass
+protanomaly,Tableau,X tick 35,#242424,#FFFFFF,15.5229,4.5,Pass
+protanomaly,Tableau,Y tick 70,#333333,#FFFFFF,12.6347,4.5,Pass
+protanomaly,Tableau,X tick 40,#242424,#FFFFFF,15.5229,4.5,Pass
+protanomaly,Tableau,Y tick 65,#313131,#FFFFFF,13.0090,4.5,Pass
+protanomaly,Tableau,X tick 45,#242424,#FFFFFF,15.5229,4.5,Pass
+protanomaly,Tableau,Y tick 60,#333333,#FFFFFF,12.6347,4.5,Pass
+protanomaly,Tableau,X tick 50,#313131,#FFFFFF,13.0090,4.5,Pass
+protanomaly,Tableau,Y tick 55,#313131,#FFFFFF,13.0090,4.5,Pass
+protanomaly,Tableau,X tick 55,#313131,#FFFFFF,13.0090,4.5,Pass
+protanomaly,Tableau,Y tick 50,#333333,#FFFFFF,12.6347,4.5,Pass
+protanomaly,Tableau,X tick 60,#343434,#FFFFFF,12.4496,4.5,Pass
+protanomaly,Tableau,Y tick 45,#141414,#FFFFFF,18.4225,4.5,Pass
+protanomaly,Tableau,X tick 65,#343434,#FFFFFF,12.4496,4.5,Pass
+protanomaly,Tableau,Y tick 40,#141414,#FFFFFF,18.4225,4.5,Pass
+protanomaly,Tableau,X tick 70,#2F2F2F,#FFFFFF,13.3884,4.5,Pass
+protanomaly,Tableau,Y tick 35,#232323,#FFFFFF,15.7168,4.5,Pass
+protanomaly,Tableau,X tick 75,#2F2F2F,#FFFFFF,13.3884,4.5,Pass
+protanomaly,Tableau,Y tick 30,#232323,#FFFFFF,15.7168,4.5,Pass
+protanomaly,Tableau,X tick 80,#1D1D1D,#FFFFFF,16.8576,4.5,Pass
+protanomaly,Tableau,Y tick 25,#313131,#FFFFFF,13.0090,4.5,Pass
 protanomaly,Tableau,Shape key symbols,#000000,#FFFFFF,21.0000,3,Pass
 protanomaly,Tableau,2020,#5472AC,#FFFFFF,4.7950,3,Pass
 protanomaly,Tableau,2020,#5472AC,#F2F2F2,4.2831,3,Pass
@@ -2114,12 +2162,36 @@ protanomaly,Tableau unequal-axis-ranges,2024,#8EA1D0,#FFFFFF,2.5739,3,Below
 protanomaly,Tableau unequal-axis-ranges,2025,#756600,#FFFFFF,5.7425,3,Pass
 protanomaly,Tableau unequal-axis-ranges,X ticks,#7C7C7C,#FFFFFF,4.1740,4.5,Below
 deuteranomaly,Tableau,Title,#333333,#FFFFFF,12.6347,4.5,Pass
-deuteranomaly,Tableau,Y title,#333333,#FFFFFF,12.6347,4.5,Pass
-deuteranomaly,Tableau,X title,#333333,#FFFFFF,12.6347,4.5,Pass
-deuteranomaly,Tableau,Y ticks,#727272,#FFFFFF,4.8106,4.5,Pass
-deuteranomaly,Tableau,X ticks,#777777,#FFFFFF,4.4781,4.5,Below
-deuteranomaly,Tableau,Shape key labels,#434343,#FFFFFF,9.8937,4.5,Pass
-deuteranomaly,Tableau,Colour key labels,#434343,#FFFFFF,9.8937,4.5,Pass
+deuteranomaly,Tableau,Y title,#000000,#FFFFFF,21.0000,4.5,Pass
+deuteranomaly,Tableau,X title,#000000,#FFFFFF,21.0000,4.5,Pass
+deuteranomaly,Tableau,Y ticks,#141414,#FFFFFF,18.4225,4.5,Pass
+deuteranomaly,Tableau,X ticks,#1D1D1D,#FFFFFF,16.8576,4.5,Pass
+deuteranomaly,Tableau,Shape key labels,#141414,#FFFFFF,18.4225,4.5,Pass
+deuteranomaly,Tableau,Colour key labels,#141414,#FFFFFF,18.4225,4.5,Pass
+deuteranomaly,Tableau,X tick 25,#2A2A2A,#FFFFFF,14.3534,4.5,Pass
+deuteranomaly,Tableau,Y tick 80,#222222,#FFFFFF,15.9100,4.5,Pass
+deuteranomaly,Tableau,X tick 30,#242424,#FFFFFF,15.5229,4.5,Pass
+deuteranomaly,Tableau,Y tick 75,#313131,#FFFFFF,13.0090,4.5,Pass
+deuteranomaly,Tableau,X tick 35,#242424,#FFFFFF,15.5229,4.5,Pass
+deuteranomaly,Tableau,Y tick 70,#333333,#FFFFFF,12.6347,4.5,Pass
+deuteranomaly,Tableau,X tick 40,#242424,#FFFFFF,15.5229,4.5,Pass
+deuteranomaly,Tableau,Y tick 65,#313131,#FFFFFF,13.0090,4.5,Pass
+deuteranomaly,Tableau,X tick 45,#242424,#FFFFFF,15.5229,4.5,Pass
+deuteranomaly,Tableau,Y tick 60,#333333,#FFFFFF,12.6347,4.5,Pass
+deuteranomaly,Tableau,X tick 50,#313131,#FFFFFF,13.0090,4.5,Pass
+deuteranomaly,Tableau,Y tick 55,#313131,#FFFFFF,13.0090,4.5,Pass
+deuteranomaly,Tableau,X tick 55,#313131,#FFFFFF,13.0090,4.5,Pass
+deuteranomaly,Tableau,Y tick 50,#333333,#FFFFFF,12.6347,4.5,Pass
+deuteranomaly,Tableau,X tick 60,#343434,#FFFFFF,12.4496,4.5,Pass
+deuteranomaly,Tableau,Y tick 45,#141414,#FFFFFF,18.4225,4.5,Pass
+deuteranomaly,Tableau,X tick 65,#343434,#FFFFFF,12.4496,4.5,Pass
+deuteranomaly,Tableau,Y tick 40,#141414,#FFFFFF,18.4225,4.5,Pass
+deuteranomaly,Tableau,X tick 70,#2F2F2F,#FFFFFF,13.3884,4.5,Pass
+deuteranomaly,Tableau,Y tick 35,#232323,#FFFFFF,15.7168,4.5,Pass
+deuteranomaly,Tableau,X tick 75,#2F2F2F,#FFFFFF,13.3884,4.5,Pass
+deuteranomaly,Tableau,Y tick 30,#232323,#FFFFFF,15.7168,4.5,Pass
+deuteranomaly,Tableau,X tick 80,#1D1D1D,#FFFFFF,16.8576,4.5,Pass
+deuteranomaly,Tableau,Y tick 25,#313131,#FFFFFF,13.0090,4.5,Pass
 deuteranomaly,Tableau,Shape key symbols,#000000,#FFFFFF,21.0000,3,Pass
 deuteranomaly,Tableau,2020,#3F65A9,#FFFFFF,5.7601,3,Pass
 deuteranomaly,Tableau,2020,#3F65A9,#F2F2F2,5.1453,3,Pass
@@ -3171,12 +3243,36 @@ deuteranomaly,Tableau unequal-axis-ranges,2024,#7F96CD,#FFFFFF,2.9385,3,Below
 deuteranomaly,Tableau unequal-axis-ranges,2025,#918100,#FFFFFF,3.9296,3,Pass
 deuteranomaly,Tableau unequal-axis-ranges,X ticks,#7C7C7C,#FFFFFF,4.1740,4.5,Below
 tritanomaly,Tableau,Title,#333333,#FFFFFF,12.6347,4.5,Pass
-tritanomaly,Tableau,Y title,#333333,#FFFFFF,12.6347,4.5,Pass
-tritanomaly,Tableau,X title,#333333,#FFFFFF,12.6347,4.5,Pass
-tritanomaly,Tableau,Y ticks,#727272,#FFFFFF,4.8106,4.5,Pass
-tritanomaly,Tableau,X ticks,#777777,#FFFFFF,4.4781,4.5,Below
-tritanomaly,Tableau,Shape key labels,#434343,#FFFFFF,9.8937,4.5,Pass
-tritanomaly,Tableau,Colour key labels,#434343,#FFFFFF,9.8937,4.5,Pass
+tritanomaly,Tableau,Y title,#000000,#FFFFFF,21.0000,4.5,Pass
+tritanomaly,Tableau,X title,#000000,#FFFFFF,21.0000,4.5,Pass
+tritanomaly,Tableau,Y ticks,#141414,#FFFFFF,18.4225,4.5,Pass
+tritanomaly,Tableau,X ticks,#1D1D1D,#FFFFFF,16.8576,4.5,Pass
+tritanomaly,Tableau,Shape key labels,#141414,#FFFFFF,18.4225,4.5,Pass
+tritanomaly,Tableau,Colour key labels,#141414,#FFFFFF,18.4225,4.5,Pass
+tritanomaly,Tableau,X tick 25,#2A2A2A,#FFFFFF,14.3534,4.5,Pass
+tritanomaly,Tableau,Y tick 80,#222222,#FFFFFF,15.9100,4.5,Pass
+tritanomaly,Tableau,X tick 30,#242424,#FFFFFF,15.5229,4.5,Pass
+tritanomaly,Tableau,Y tick 75,#313131,#FFFFFF,13.0090,4.5,Pass
+tritanomaly,Tableau,X tick 35,#242424,#FFFFFF,15.5229,4.5,Pass
+tritanomaly,Tableau,Y tick 70,#333333,#FFFFFF,12.6347,4.5,Pass
+tritanomaly,Tableau,X tick 40,#242424,#FFFFFF,15.5229,4.5,Pass
+tritanomaly,Tableau,Y tick 65,#313131,#FFFFFF,13.0090,4.5,Pass
+tritanomaly,Tableau,X tick 45,#242424,#FFFFFF,15.5229,4.5,Pass
+tritanomaly,Tableau,Y tick 60,#333333,#FFFFFF,12.6347,4.5,Pass
+tritanomaly,Tableau,X tick 50,#313131,#FFFFFF,13.0090,4.5,Pass
+tritanomaly,Tableau,Y tick 55,#313131,#FFFFFF,13.0090,4.5,Pass
+tritanomaly,Tableau,X tick 55,#313131,#FFFFFF,13.0090,4.5,Pass
+tritanomaly,Tableau,Y tick 50,#333333,#FFFFFF,12.6347,4.5,Pass
+tritanomaly,Tableau,X tick 60,#343434,#FFFFFF,12.4496,4.5,Pass
+tritanomaly,Tableau,Y tick 45,#141414,#FFFFFF,18.4225,4.5,Pass
+tritanomaly,Tableau,X tick 65,#343434,#FFFFFF,12.4496,4.5,Pass
+tritanomaly,Tableau,Y tick 40,#141414,#FFFFFF,18.4225,4.5,Pass
+tritanomaly,Tableau,X tick 70,#2F2F2F,#FFFFFF,13.3884,4.5,Pass
+tritanomaly,Tableau,Y tick 35,#232323,#FFFFFF,15.7168,4.5,Pass
+tritanomaly,Tableau,X tick 75,#2F2F2F,#FFFFFF,13.3884,4.5,Pass
+tritanomaly,Tableau,Y tick 30,#232323,#FFFFFF,15.7168,4.5,Pass
+tritanomaly,Tableau,X tick 80,#1D1D1D,#FFFFFF,16.8576,4.5,Pass
+tritanomaly,Tableau,Y tick 25,#313131,#FFFFFF,13.0090,4.5,Pass
 tritanomaly,Tableau,Shape key symbols,#000000,#FFFFFF,21.0000,3,Pass
 tritanomaly,Tableau,2020,#007E85,#FFFFFF,4.8577,3,Pass
 tritanomaly,Tableau,2020,#007E85,#F2F2F2,4.3392,3,Pass
@@ -4228,12 +4324,36 @@ tritanomaly,Tableau unequal-axis-ranges,2024,#11ADB1,#FFFFFF,2.7501,3,Below
 tritanomaly,Tableau unequal-axis-ranges,2025,#DC3346,#FFFFFF,4.5602,3,Pass
 tritanomaly,Tableau unequal-axis-ranges,X ticks,#7C7C7C,#FFFFFF,4.1740,4.5,Below
 greyscale,Tableau,Title,#333333,#FFFFFF,12.6347,4.5,Pass
-greyscale,Tableau,Y title,#333333,#FFFFFF,12.6347,4.5,Pass
-greyscale,Tableau,X title,#333333,#FFFFFF,12.6347,4.5,Pass
-greyscale,Tableau,Y ticks,#727272,#FFFFFF,4.8106,4.5,Pass
-greyscale,Tableau,X ticks,#777777,#FFFFFF,4.4781,4.5,Below
-greyscale,Tableau,Shape key labels,#434343,#FFFFFF,9.8937,4.5,Pass
-greyscale,Tableau,Colour key labels,#434343,#FFFFFF,9.8937,4.5,Pass
+greyscale,Tableau,Y title,#000000,#FFFFFF,21.0000,4.5,Pass
+greyscale,Tableau,X title,#000000,#FFFFFF,21.0000,4.5,Pass
+greyscale,Tableau,Y ticks,#141414,#FFFFFF,18.4225,4.5,Pass
+greyscale,Tableau,X ticks,#1D1D1D,#FFFFFF,16.8576,4.5,Pass
+greyscale,Tableau,Shape key labels,#141414,#FFFFFF,18.4225,4.5,Pass
+greyscale,Tableau,Colour key labels,#141414,#FFFFFF,18.4225,4.5,Pass
+greyscale,Tableau,X tick 25,#2A2A2A,#FFFFFF,14.3534,4.5,Pass
+greyscale,Tableau,Y tick 80,#222222,#FFFFFF,15.9100,4.5,Pass
+greyscale,Tableau,X tick 30,#242424,#FFFFFF,15.5229,4.5,Pass
+greyscale,Tableau,Y tick 75,#313131,#FFFFFF,13.0090,4.5,Pass
+greyscale,Tableau,X tick 35,#242424,#FFFFFF,15.5229,4.5,Pass
+greyscale,Tableau,Y tick 70,#333333,#FFFFFF,12.6347,4.5,Pass
+greyscale,Tableau,X tick 40,#242424,#FFFFFF,15.5229,4.5,Pass
+greyscale,Tableau,Y tick 65,#313131,#FFFFFF,13.0090,4.5,Pass
+greyscale,Tableau,X tick 45,#242424,#FFFFFF,15.5229,4.5,Pass
+greyscale,Tableau,Y tick 60,#333333,#FFFFFF,12.6347,4.5,Pass
+greyscale,Tableau,X tick 50,#313131,#FFFFFF,13.0090,4.5,Pass
+greyscale,Tableau,Y tick 55,#313131,#FFFFFF,13.0090,4.5,Pass
+greyscale,Tableau,X tick 55,#313131,#FFFFFF,13.0090,4.5,Pass
+greyscale,Tableau,Y tick 50,#333333,#FFFFFF,12.6347,4.5,Pass
+greyscale,Tableau,X tick 60,#343434,#FFFFFF,12.4496,4.5,Pass
+greyscale,Tableau,Y tick 45,#141414,#FFFFFF,18.4225,4.5,Pass
+greyscale,Tableau,X tick 65,#343434,#FFFFFF,12.4496,4.5,Pass
+greyscale,Tableau,Y tick 40,#141414,#FFFFFF,18.4225,4.5,Pass
+greyscale,Tableau,X tick 70,#2F2F2F,#FFFFFF,13.3884,4.5,Pass
+greyscale,Tableau,Y tick 35,#232323,#FFFFFF,15.7168,4.5,Pass
+greyscale,Tableau,X tick 75,#2F2F2F,#FFFFFF,13.3884,4.5,Pass
+greyscale,Tableau,Y tick 30,#232323,#FFFFFF,15.7168,4.5,Pass
+greyscale,Tableau,X tick 80,#1D1D1D,#FFFFFF,16.8576,4.5,Pass
+greyscale,Tableau,Y tick 25,#313131,#FFFFFF,13.0090,4.5,Pass
 greyscale,Tableau,Shape key symbols,#000000,#FFFFFF,21.0000,3,Pass
 greyscale,Tableau,2020,#6B6B6B,#FFFFFF,5.3292,3,Pass
 greyscale,Tableau,2020,#6B6B6B,#F2F2F2,4.7604,3,Pass

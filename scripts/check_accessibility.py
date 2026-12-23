@@ -54,6 +54,16 @@ for name, area in [('Title', sc[:38, :660]), ('Y title', sc[43:640, :28]),
                    ('X ticks', sc[660:680, 61:670]), ('Shape key labels', sc[62:185, 702:754]),
                    ('Colour key labels', sc[213:330, 702:754])]:
     check('Tableau', name, darkest(area), threshold=4.5)
+# Verify each label separately for the 25–80% export. Exclude axis lines.
+for i in range(12):
+    x = round(60 + i * 611 / 11)
+    y = round(43 + i * 611 / 11)
+    for axis, value, area in [
+        ('X', 25 + i * 5, sc[662:680, max(61, x-14):min(671, x+16)]),
+        ('Y', 80 - i * 5, sc[max(44, y-17):min(654, y+16), 32:54]),
+    ]:
+        assert (area == 255).all(axis=2).mean() > 0.5, 'Check axis background'
+        check('Tableau', f'{axis} tick {value}', darkest(area), threshold=4.5)
 check('Tableau', 'Shape key symbols', darkest(sc[62:185, 680:701]))
 markers = [hexcode(sc[y, 690]) for y in range(221, 322, 20)]
 for year, colour in enumerate(markers, 2020):

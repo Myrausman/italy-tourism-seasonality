@@ -18,7 +18,7 @@ Use the course template. Check slide numbers, English text, a consistent accessi
 
 ## Chart versions for the PDF
 
-Use the [eight-page chart review](checked-charts.pdf) and [export list with alternative text](../exercises/11-checks/exports.json) for the six selected figures in presentation order (pages 1, 2, 4, 3, 6 and 8). Pages 5 and 7 remain supplementary for Exercise 9. Page 4 uses the equal-scale Tableau plot. Its horizontal tick labels still need stronger contrast. Run the [PDF checks](../exercises/exercise_11_accessibility_report.md#pdf-and-submission-checks) on the final export.
+Use the [eight-page chart review](checked-charts.pdf) and [export list with alternative text](../exercises/11-checks/exports.json) for the six selected figures in presentation order (pages 1, 2, 4, 3, 6 and 8). Pages 5 and 7 remain supplementary for Exercise 9. Page 4 uses the equal-scale Tableau plot. All 24 axis labels passed the contrast check. Run the [PDF checks](../exercises/exercise_11_accessibility_report.md#pdf-and-submission-checks) on the final export.
 
 ## Findings by research question
 

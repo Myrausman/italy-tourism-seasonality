@@ -14,4 +14,4 @@ The statuses below refer to repository evidence. Evidence is ready for Exercises
 | 8 | How my research questions changed | Optional | Complete | [Chart comparisons, reflection and final questions](08-research-questions.md) |
 | 9 | An alternative output | Optional | Viewed · Video link pending | [Beyond Summer story, captions and production note](09-alternative-output/README.md) |
 | 10 | A communication plan | Optional | Draft · Audience and message to confirm | [Six-part communication plan](10-communication-plan.md) |
-| 11 | Accessibility check | Mandatory | In progress | [Report and alternative text](exercise_11_accessibility_report.md) · [Chart PDF](../report/checked-charts.pdf) · [Measurements](11-checks/contrast.csv) |
+| 11 | Accessibility check | Mandatory | Exports checked · Personal and final PDF review pending | [Report and alternative text](exercise_11_accessibility_report.md) · [Chart PDF](../report/checked-charts.pdf) · [Measurements](11-checks/contrast.csv) |

@@ -1,11 +1,35 @@
 chart,element,colour,adjacent,ratio,reference,result
 Tableau,Title,#333333,#FFFFFF,12.6347,4.5,Pass
-Tableau,Y title,#333333,#FFFFFF,12.6347,4.5,Pass
-Tableau,X title,#333333,#FFFFFF,12.6347,4.5,Pass
-Tableau,Y ticks,#727272,#FFFFFF,4.8106,4.5,Pass
-Tableau,X ticks,#777777,#FFFFFF,4.4781,4.5,Below
-Tableau,Shape key labels,#434343,#FFFFFF,9.8937,4.5,Pass
-Tableau,Colour key labels,#434343,#FFFFFF,9.8937,4.5,Pass
+Tableau,Y title,#000000,#FFFFFF,21.0000,4.5,Pass
+Tableau,X title,#000000,#FFFFFF,21.0000,4.5,Pass
+Tableau,Y ticks,#141414,#FFFFFF,18.4225,4.5,Pass
+Tableau,X ticks,#1D1D1D,#FFFFFF,16.8576,4.5,Pass
+Tableau,Shape key labels,#141414,#FFFFFF,18.4225,4.5,Pass
+Tableau,Colour key labels,#141414,#FFFFFF,18.4225,4.5,Pass
+Tableau,X tick 25,#2A2A2A,#FFFFFF,14.3534,4.5,Pass
+Tableau,Y tick 80,#222222,#FFFFFF,15.9100,4.5,Pass
+Tableau,X tick 30,#242424,#FFFFFF,15.5229,4.5,Pass
+Tableau,Y tick 75,#313131,#FFFFFF,13.0090,4.5,Pass
+Tableau,X tick 35,#242424,#FFFFFF,15.5229,4.5,Pass
+Tableau,Y tick 70,#333333,#FFFFFF,12.6347,4.5,Pass
+Tableau,X tick 40,#242424,#FFFFFF,15.5229,4.5,Pass
+Tableau,Y tick 65,#313131,#FFFFFF,13.0090,4.5,Pass
+Tableau,X tick 45,#242424,#FFFFFF,15.5229,4.5,Pass
+Tableau,Y tick 60,#333333,#FFFFFF,12.6347,4.5,Pass
+Tableau,X tick 50,#313131,#FFFFFF,13.0090,4.5,Pass
+Tableau,Y tick 55,#313131,#FFFFFF,13.0090,4.5,Pass
+Tableau,X tick 55,#313131,#FFFFFF,13.0090,4.5,Pass
+Tableau,Y tick 50,#333333,#FFFFFF,12.6347,4.5,Pass
+Tableau,X tick 60,#343434,#FFFFFF,12.4496,4.5,Pass
+Tableau,Y tick 45,#141414,#FFFFFF,18.4225,4.5,Pass
+Tableau,X tick 65,#343434,#FFFFFF,12.4496,4.5,Pass
+Tableau,Y tick 40,#141414,#FFFFFF,18.4225,4.5,Pass
+Tableau,X tick 70,#2F2F2F,#FFFFFF,13.3884,4.5,Pass
+Tableau,Y tick 35,#232323,#FFFFFF,15.7168,4.5,Pass
+Tableau,X tick 75,#2F2F2F,#FFFFFF,13.3884,4.5,Pass
+Tableau,Y tick 30,#232323,#FFFFFF,15.7168,4.5,Pass
+Tableau,X tick 80,#1D1D1D,#FFFFFF,16.8576,4.5,Pass
+Tableau,Y tick 25,#313131,#FFFFFF,13.0090,4.5,Pass
 Tableau,Shape key symbols,#000000,#FFFFFF,21.0000,3,Pass
 Tableau,2020,#1170AA,#FFFFFF,5.3545,3,Pass
 Tableau,2020,#1170AA,#F2F2F2,4.7829,3,Pass
