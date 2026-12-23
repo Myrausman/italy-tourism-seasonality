@@ -8,17 +8,17 @@ Use this page for the methodology section. The [source register](../data/README.
 | --- | --- | --- | --- |
 | [Eurostat regional](../data/raw/eurostat/2026-12-16/tour_occ_nin2m.csv) | [OpenSDMX script](../scripts/download_eurostat.py) | Sections 1 and 3 | Q1–Q4, 21 NUTS 2 areas. Combine year in `TIME_PERIOD` with `month`. |
 | [Eurostat Italy](../data/raw/eurostat/2026-12-16/tour_occ_nim.csv) | [OpenSDMX script](../scripts/download_eurostat.py) | Sections 2 and 3 | National checks and supplementary winter analysis. `TIME_PERIOD` already contains year and month. |
-| [ISTAT guest arrivals](../data/raw/istat/2026-12-17/arrivals.csv) | [OpenSDMX script](../scripts/download_istat.py) | Section 4 · [Coverage checks](../exercises/03-opensdmx.md#istat-arrivals) | Q1–Q3, all origins (`WORLD`) |
+| [ISTAT guest arrivals](../data/raw/istat/2026-12-17/arrivals.csv) | [OpenSDMX script](../scripts/download_istat.py) | Section 4 · [Coverage checks](../exercises/03-opensdmx.pdf) | Q1–Q3, all origins (`WORLD`) |
 
 The section numbers refer to the [exploration notebook](../notebooks/01_initial_exploration.ipynb). The [Eurostat checks](../scripts/validate_eurostat.py) also run directly on the archived extracts.
 
 ## From inspection to analysis
 
-1. **Cleaning.** The [three notebooks](roadmap.md#cleaning-notebooks) produce [regional nights](../data/cleaned/v1/regional_nights.csv), [national nights](../data/cleaned/v1/national_nights.csv) and [regional arrivals](../data/cleaned/v1/regional_arrivals.csv). The [Exercise 4 report](../exercises/04-cleaning-report.md) documents the changes and [verification script](../exercises/check_v1.py). Earlier trial files outside v1 are excluded.
-2. **Integration.** [Exercise 6](../exercises/06-merge-log.md) joined both regional tables on `geo`, `period` and `residence`. Keeping all three residence groups until after the join allowed checks for domestic and foreign observations as well as totals. The [merged CSV](../data/merged/regional_arrivals_nights.csv) contains 4,536 unique matches. National nights remain separate because each count covers Italy as a whole.
+1. **Cleaning.** The [three notebooks](roadmap.md#cleaning-notebooks) produce [regional nights](../data/cleaned/v1/regional_nights.csv), [national nights](../data/cleaned/v1/national_nights.csv) and [regional arrivals](../data/cleaned/v1/regional_arrivals.csv). The [Exercise 4 report](../exercises/04-cleaning-report.pdf) documents the changes and [verification script](../exercises/check_v1.py). Earlier trial files outside v1 are excluded.
+2. **Integration.** [Exercise 6](../exercises/06-merge-log.pdf) joined both regional tables on `geo`, `period` and `residence`. Keeping all three residence groups until after the join allowed checks for domestic and foreign observations as well as totals. The [merged CSV](../data/merged/regional_arrivals_nights.csv) contains 4,536 unique matches. National nights remain separate because each count covers Italy as a whole.
 3. **Descriptive analysis.** [Notebook 03](../notebooks/03_descriptive_analysis.ipynb) verifies all 4,536 regional keys across the two sources. Regional nights agree with Italy in all 216 month and residence combinations. Selecting only `TOTAL` leaves 1,512 area-months per measure. The notebook calculates regional shares separately and displays results without exporting a merged dataset.
 4. **Indicators.** [Notebook 04](../notebooks/04_indicators_and_analysis.ipynb) checks the merged counts against both cleaned regional files and validates the monthly grid and residence totals. Section 6 saves [three Exercise 7 tables and two Exercise 9 tables](../data/processed/README.md). The [independent check](../scripts/check_seasons.py) recalculates winters and annual CVs from the archived Eurostat totals.
-5. **Visualisation.** [Notebook 05](../notebooks/05_visualizations.ipynb) reads the five prepared tables and cleaned regional nights and saves the Matplotlib figures in [visualisations/matplotlib](../visualisations/matplotlib/). The [visualisation log](../exercises/exercise_7_visualisation_log.md) compares the RAWGraphs regional bars and national line chart with their Matplotlib counterparts. The [Datawrapper CSV](../exercises/07-tools-and-libraries/residence_nights.csv) uses the same two overnight indices as the third figure.
+5. **Visualisation.** [Notebook 05](../notebooks/05_visualizations.ipynb) reads the five prepared tables and cleaned regional nights and saves the Matplotlib figures in [visualisations/matplotlib](../visualisations/matplotlib/). The [visualisation log](../exercises/07-visualisation-experiments.pdf) compares the RAWGraphs regional bars and national line chart with their Matplotlib counterparts. The [Datawrapper CSV](../exercises/07-tools-and-libraries/residence_nights.csv) uses the same two overnight indices as the third figure.
 
 | Question or supplementary topic | Analysis | Calculation |
 | --- | --- | --- |
@@ -52,7 +52,7 @@ The first complete reporting year starts in July 2020 and the last ends in June 
 
 ## Including 2025
 
-[Notebook 04, Section 4.3](../notebooks/04_indicators_and_analysis.ipynb) compares 2022–2024 with 2022–2025. Both periods exclude the first two years of COVID-19 disruption. The shorter period ends before [ISTAT expanded accommodation coverage](../exercises/04-cleaning-report.md#4-limits-of-my-data) in January 2025.
+[Notebook 04, Section 4.3](../notebooks/04_indicators_and_analysis.ipynb) compares 2022–2024 with 2022–2025. Both periods exclude the first two years of COVID-19 disruption. The shorter period ends before [ISTAT expanded accommodation coverage](../exercises/04-cleaning-report.pdf) in January 2025.
 
 To reproduce the comparison for Calabria, use the same region and residence filter as above and retain January 2022 through December 2025.
 

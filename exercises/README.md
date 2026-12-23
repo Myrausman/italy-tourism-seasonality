@@ -1,21 +1,31 @@
-# Exercise tracker
+# Beyond Summer · Exercise PDFs
 
-The statuses below refer to repository evidence. Evidence is ready for Exercises 1–8, including four of the five mandatory exercises. The course also requires links in the project PDF. I will put one link per completed exercise in Section 8. Exercises 2 and 3 are complete against the available task descriptions. No detailed briefs were supplied for these optional exercises. Revisit the evidence if additional instructions appear. Independent verification of AI-assisted work is tracked in the [AI log](../ai/README.md).
+Maira Usman · Data Visualization 2026/27 · University of Milano-Bicocca
 
-## Which files to link in Section 8
+Each exercise has one PDF. Exercise 9 includes a video and English captions. The [project progress report](../report/progress.md) records the remaining checks.
 
-Use the report or log in the first evidence link for each completed exercise. Exercise 5 requires the comparison PDF. For Exercise 7, link the full test log because it records the dates, tools, results and decisions for all 11 experiments. Exercise 9 needs a viewing link alongside the production note. For Exercise 11, link the accessibility report, which includes the measurements and points to the chart proof. The project PDF also needs the six selected figures and their alternative text.
+| No. | Exercise | Course status |
+| --- | --- | --- |
+| 01 | [Personal learning agreement](01-learning-agreement.pdf) | Mandatory |
+| 02 | [Finding open data with CKAN](02-ckan.pdf) | Optional |
+| 03 | [Tourism statistics with OpenSDMX](03-opensdmx.pdf) | Optional |
+| 04 | [Data quality and cleaning](04-cleaning-report.pdf) | Mandatory |
+| 05 | [Publisher quality comparison](05-quality-comparison.pdf) | Optional |
+| 06 | [Merging regional arrivals and overnight stays](06-merge-log.pdf) | Optional |
+| 07 | [Visualisation experiments and selection](07-visualisation-experiments.pdf) | Mandatory |
+| 08 | [How my research questions changed](08-research-questions.pdf) | Optional |
+| 09 | [Beyond Summer · Video story and narration script](09-video-story-and-script.pdf) | Optional |
+| 10 | [Communication plan (draft)](10-communication-plan.pdf) | Optional |
+| 11 | [Accessibility report for eight charts](11-accessibility-report.pdf) | Mandatory |
 
-| # | Exercise | Priority | Status | Evidence |
-| --- | --- | --- | --- | --- |
-| 1 | Personal Learning Agreement | Mandatory | Complete | [Personal statement](01-learning-agreement.md) |
-| 2 | Find open data with ckan-mcp-server | Optional | Complete | [Search and coverage checks](02-ckan.md) |
-| 3 | Find statistical data with opensdmx | Optional | Complete | [Eurostat extraction and validation](03-opensdmx.md) |
-| 4 | Quality assessment and cleaning | Mandatory | Complete | [Report and log](04-cleaning-report.md) · [v1 checks](check_v1.py) |
-| 5 | How data publishers judge data quality | Optional | Complete | [Comparison PDF](05-quality-comparison.pdf) · [Markdown](05-quality-comparison.md) |
-| 6 | Merge different datasets | Optional | Complete | [Merge log](06-merge-log.md) · [Merged CSV](../data/merged/regional_arrivals_nights.csv) · [Script](../scripts/merge_regional.py) |
-| 7 | Tests with several tools and libraries | Mandatory | Complete | [11 tests across three tools](exercise_7_visualisation_log.md) · [Six main and two supplementary figures](07-tools-and-libraries/README.md) · [Chart inputs](../data/processed/README.md) · [Notebook 05](../notebooks/05_visualizations.ipynb) |
-| 8 | How my research questions changed | Optional | Complete | [Chart comparisons, reflection and final questions](08-research-questions.md) |
-| 9 | An alternative output | Optional | Viewed · Video link pending | [Beyond Summer story, captions and production note](09-alternative-output/README.md) |
-| 10 | A communication plan | Optional | Draft · Audience and message to confirm | [Six-part communication plan](10-communication-plan.md) |
-| 11 | Accessibility check | Mandatory | Exports checked · Personal and final PDF review pending | [Report and alternative text](exercise_11_accessibility_report.md) · [Chart PDF](../report/checked-charts.pdf) · [Measurements](11-checks/contrast.csv) |
+## Exercise 9
+
+[Watch Beyond Summer (90 seconds)](https://raw.githubusercontent.com/Myrausman/italy-tourism-seasonality/main/exercises/09-alternative-output/beyond-summer-seasons.mp4) · [Video file](09-alternative-output/beyond-summer-seasons.mp4) · [English captions](09-alternative-output/seasons.srt) · [Selected frames](09-alternative-output/stills/)
+
+## Supporting evidence
+
+[Source data](../data/README.md) · [Analysis notebooks](../notebooks/) · [Chart review PDF](../report/checked-charts.pdf) · [Accessibility measurements](11-checks/) · [AI usage](../ai/README.md)
+
+### Reproduce the checks
+
+[CKAN coverage](check_ckan.py) · [Raw data inspection](check_ex04.py) · [ISTAT coverage](../scripts/validate_istat.py) · [Cleaned counts](check_v1.py) · [Merge](../scripts/merge_regional.py) · [Accessibility measurements](../scripts/check_accessibility.py) · [PDF verification](../scripts/check_chart_pdf.py)

@@ -38,7 +38,7 @@ OpenSDMX 0.35.0 retrieved the two Eurostat tables on 16 December 2026 and the IS
 
 ## How the datasets were found
 
-In [Exercise 2](../exercises/02-ckan.md), searches of the Italian CKAN catalogue identified the two regional datasets. In [Exercise 3](../exercises/03-opensdmx.md), a search for `nights spent` in [OpenSDMX](https://github.com/ondata/opensdmx) identified the regional Eurostat table. Both Eurostat tables were inspected and retrieved through OpenSDMX with explicit geography, time, residence, unit and accommodation filters. A search for “Movimento dei clienti” with the ISTAT provider identified the monthly arrivals flow. The [OpenSDMX 0.35.0 package](https://pypi.org/project/opensdmx/0.35.0/) declares MIT for its software. This licence applies to the software only.
+In [Exercise 2](../exercises/02-ckan.pdf), searches of the Italian CKAN catalogue identified the two regional datasets. In [Exercise 3](../exercises/03-opensdmx.pdf), a search for `nights spent` in [OpenSDMX](https://github.com/ondata/opensdmx) identified the regional Eurostat table. Both Eurostat tables were inspected and retrieved through OpenSDMX with explicit geography, time, residence, unit and accommodation filters. A search for “Movimento dei clienti” with the ISTAT provider identified the monthly arrivals flow. The [OpenSDMX 0.35.0 package](https://pypi.org/project/opensdmx/0.35.0/) declares MIT for its software. This licence applies to the software only.
 
 ## Chart credits for the report
 
@@ -56,7 +56,7 @@ For comparisons of arrivals and nights in Q1–Q3, include both the ISTAT arriva
 - [Eurostat, 10.2908/TOUR_OCC_NIN2M](https://doi.org/10.2908/TOUR_OCC_NIN2M) · Nights spent at tourist accommodation establishments by month and NUTS 2 region (from 2020 onwards). [Regional extract](raw/eurostat/2026-12-16/tour_occ_nin2m.csv).
 - [Eurostat, 10.2908/TOUR_OCC_NIM](https://doi.org/10.2908/TOUR_OCC_NIM) · Nights spent at tourist accommodation establishments - monthly data. [Italy extract](raw/eurostat/2026-12-16/tour_occ_nim.csv).
 
-[Original metadata and files](raw/eurostat/2026-12-16/) include both SDMX structures and dataflows, their version identifiers and the [reference methodology](raw/eurostat/2026-12-16/tour_occ_esms.htm). See the [request manifest](raw/eurostat/2026-12-16/manifest.json) for exact URLs, retrieval timestamps and geographic labels, and [Exercise 3](../exercises/03-opensdmx.md) for variable definitions, filters, checks and reproduction.
+[Original metadata and files](raw/eurostat/2026-12-16/) include both SDMX structures and dataflows, their version identifiers and the [reference methodology](raw/eurostat/2026-12-16/tour_occ_esms.htm). See the [request manifest](raw/eurostat/2026-12-16/manifest.json) for exact URLs, retrieval timestamps and geographic labels, and [Exercise 3](../exercises/03-opensdmx.pdf) for variable definitions, filters, checks and reproduction.
 
 **Reuse terms** — [Eurostat’s copyright and free reuse notice](https://ec.europa.eu/eurostat/web/main/help/copyright-notice) permits reuse of published statistical data and metadata with source acknowledgement, subject to the listed exceptions. Credit Eurostat with the relevant dataset DOI and access date. Identify any changes and state that Eurostat is not responsible for the resulting analysis. The notice specifies CC BY 4.0 for website editorial content. No separate Creative Commons licence is assumed for these statistics.
 
@@ -89,7 +89,7 @@ The repository preserves unchanged publisher CSV responses under local filenames
 - **Regione Lombardia · Polis Lombardia – ISTAT** — [Flussi turistici per mese nelle province lombarde](https://www.dati.gov.it/view-dataset/dataset?id=511cf2de-57ea-4547-bdee-4555e1ec3677), publisher ID `xzck-giqt`. [Original snapshot](raw/ckan/lombardia.csv), comma-separated. The catalogue CSV link returned HTTP 410. Use the same dataset's [CSV API](https://www.dati.lombardia.it/resource/xzck-giqt.csv?$limit=500000) instead. The request limit of 500,000 exceeds the publisher metadata count of 75,172 at retrieval. Check this if refreshing.
 - **Regione Piemonte** — [Arrivi, presenze, pernottamenti mensili in Piemonte](https://www.dati.gov.it/view-dataset/dataset?id=917aabd7-1b3d-4dac-adfe-dc09c30ee917), resource 30734. [Original snapshot](raw/ckan/piemonte.csv), semicolon-separated. [Full download](https://api.smartdatanet.it/api/Flussi_turistici_api4_endpoint5_30734/download/30734/all).
 
-Both report monthly arrivals and visitor nights at province level. See [search notes](../exercises/02-ckan.md) for time coverage and category differences. No geographic or date filters were applied at download.
+Both report monthly arrivals and visitor nights at province level. See [search notes](../exercises/02-ckan.pdf) for time coverage and category differences. No geographic or date filters were applied at download.
 
 ## CKAN reproduction
 
@@ -109,6 +109,6 @@ curl -fLsS 'https://api.smartdatanet.it/api/Flussi_turistici_api4_endpoint5_3073
 
 ## ISTAT · accessed 17 December 2026
 
-[Archived arrivals CSV](raw/istat/2026-12-17/arrivals.csv) · [Metadata and code lists](raw/istat/2026-12-17/metadata.xml) · [Request URLs, timestamps and checksums](raw/istat/2026-12-17/manifest.json) · [Reproduction and filters](../exercises/03-opensdmx.md#istat-arrivals).
+[Archived arrivals CSV](raw/istat/2026-12-17/arrivals.csv) · [Metadata and code lists](raw/istat/2026-12-17/metadata.xml) · [Request URLs, timestamps and checksums](raw/istat/2026-12-17/manifest.json) · [Reproduction and filters](../exercises/03-opensdmx.pdf).
 
 The [initial coverage check](../docs/data-trail.md#istat-arrivals) on 16 December used temporary total-only extracts. The archived arrivals file includes all three residence categories.

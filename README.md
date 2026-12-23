@@ -1,16 +1,16 @@
 # Beyond Summer: Visualizing Tourism Seasonality Across Italian Regions (2020–2025)
 
-**[Beyond Summer · Exercise 9](exercises/09-alternative-output/README.md)** · [Read the story](exercises/09-alternative-output/beyond-summer.md) · [View selected frames](exercises/09-alternative-output/README.md#selected-frames) · [Captions](exercises/09-alternative-output/seasons.srt)
+**[Watch Beyond Summer (90 seconds)](https://raw.githubusercontent.com/Myrausman/italy-tourism-seasonality/main/exercises/09-alternative-output/beyond-summer-seasons.mp4)** · [Video story and script](exercises/09-video-story-and-script.pdf) · [English captions](exercises/09-alternative-output/seasons.srt) · [All 11 exercise PDFs](exercises/README.md)
 
 Individual Data Visualization project · MSc in Data Science · University of Milano-Bicocca · 2026/27
 
-**Current stage** — [Exercise 11](exercises/exercise_11_accessibility_report.md) covers the six figures selected for the PDF and two supplementary figures. The [chart review PDF](report/checked-charts.pdf) includes the revised Tableau scatterplot. [Exercises 1–8](exercises/README.md) are documented. The Exercise 9 video has been viewed locally and the [Exercise 10 plan](exercises/10-communication-plan.md) is in draft. [Exercise 8](exercises/08-research-questions.md) explains how the charts shaped the questions below. The next steps are personally verifying the measurements and preparing the draft PDF. See the [progress report](report/progress.md).
+**Current stage** — [Exercise 11](exercises/11-accessibility-report.pdf) covers the six figures selected for the PDF and two supplementary figures. The [chart review PDF](report/checked-charts.pdf) includes the revised Tableau scatterplot. [Exercises 1–8](exercises/README.md) are documented. The Exercise 9 video is available in the repository and the [Exercise 10 plan](exercises/10-communication-plan.pdf) is in draft. [Exercise 8](exercises/08-research-questions.pdf) explains how the charts shaped the questions below. The next steps are personally verifying the measurements and preparing the draft PDF. See the [progress report](report/progress.md).
 
 ## Is summer the whole story?
 
 Overnight stays in Italy peaked in August every year from 2020 through 2025. The [regional calendars](visualisations/matplotlib/three_tourism_calendars_2024.png) reveal three different patterns. Calabria had a sharp summer peak, Valle d’Aosta also had a busy winter and Lazio had the most even spread of nights in 2024.
 
-The [Exercise 9 story](exercises/09-alternative-output/beyond-summer.md) follows these differences from the [summer heatmaps](visualisations/matplotlib/regional_summer_concentration_2020_2025.png) through [five winters](visualisations/matplotlib/italy_winter_nights_and_shares.png) and [regional winter shares](visualisations/matplotlib/regional_winter_share_2024_25.png) to [year-round variation](visualisations/matplotlib/regional_overnight_cv.png).
+The [Exercise 9 story](exercises/09-video-story-and-script.pdf) follows these differences from the [summer heatmaps](visualisations/matplotlib/regional_summer_concentration_2020_2025.png) through [five winters](visualisations/matplotlib/italy_winter_nights_and_shares.png) and [regional winter shares](visualisations/matplotlib/regional_winter_share_2024_25.png) to [year-round variation](visualisations/matplotlib/regional_overnight_cv.png).
 
 ## Current research questions
 
@@ -40,13 +40,13 @@ Regional planners need to know when guests check in and when they occupy accommo
 | Location | Purpose |
 | --- | --- |
 | [Roadmap](docs/roadmap.md) | Stages, methodological choices and checks |
-| [Exercise tracker](exercises/README.md) | Status and links to evidence |
+| [Exercise PDFs](exercises/README.md) | One PDF per exercise, video and captions |
 | [Source register](data/README.md) | Provenance, terms of use and acquisition instructions |
 | [Raw data](data/raw/) | Unchanged originals where redistribution is permitted |
 | [Data trail](docs/data-trail.md) | Follow each source through inspection, cleaning and analysis |
 | [Notebooks](notebooks/) | Ordered Python, pandas and Jupyter workflows for quality checks, cleaning and analysis |
 | [Processed data](data/processed/) | Chart inputs for Exercises 7 and 9 |
-| [Exercise 7 figures](exercises/07-tools-and-libraries/README.md) | 11 tests across Matplotlib, RAWGraphs and Tableau Cloud |
+| [Exercise 7 figures](exercises/07-visualisation-experiments.pdf) | 11 tests across Matplotlib, RAWGraphs and Tableau Cloud |
 | [Report](report/README.md) | PDF outline, [About the data](report/about-the-data.md) and submission checks |
 | [AI log](ai/README.md) | Actual interactions, verification and conversation records for Appendix A |
 
@@ -69,7 +69,7 @@ For later sessions, activate the environment and run the last command. Select **
 
 ## Cleaning and verification
 
-The three [cleaning notebooks](docs/roadmap.md#cleaning-notebooks) read the archived CSVs independently. See the [Exercise 4 report](exercises/04-cleaning-report.md) for the plan, log, samples and limits. The [v1 folder](data/cleaned/v1/) contains the analysis inputs.
+The three [cleaning notebooks](docs/roadmap.md#cleaning-notebooks) read the archived CSVs independently. See the [Exercise 4 report](exercises/04-cleaning-report.pdf) for the plan, log, samples and limits. The [v1 folder](data/cleaned/v1/) contains the analysis inputs.
 
 With the environment above activated, run `python exercises/check_v1.py` from the repository root to verify the saved counts against the raw files. This command only reads data.
 
@@ -77,7 +77,7 @@ Run each cleaning notebook from start to finish with a fresh kernel. The last ce
 
 ## Regional merge
 
-For [Exercise 6](exercises/06-merge-log.md), I chose to compare arrivals and overnight stays for the same destination, month and visitor residence group. The [merged CSV](data/merged/regional_arrivals_nights.csv) preserves all three groups. For Q1–Q3, select `residence=TOTAL` to obtain 1,512 destination-months. The [Calabria example](docs/data-trail.md#calabria-in-2024) shows how the two summer shares are calculated.
+For [Exercise 6](exercises/06-merge-log.pdf), I chose to compare arrivals and overnight stays for the same destination, month and visitor residence group. The [merged CSV](data/merged/regional_arrivals_nights.csv) preserves all three groups. For Q1–Q3, select `residence=TOTAL` to obtain 1,512 destination-months. The [Calabria example](docs/data-trail.md#calabria-in-2024) shows how the two summer shares are calculated.
 
 With the environment activated, run `python scripts/merge_regional.py` from the repository root. This regenerates the merged CSV and checks it against both cleaned inputs. The inputs stay unchanged.
 
@@ -85,7 +85,7 @@ With the environment activated, run `python scripts/merge_regional.py` from the 
 
 [03 · Descriptive analysis](notebooks/03_descriptive_analysis.ipynb) verifies the cleaned tables against the archived sources, summarises monthly volumes and compares summer shares. With the environment above activated, run `jupyter lab notebooks/03_descriptive_analysis.ipynb` from the repository root and select **Restart Kernel and Run All Cells**. The notebook reads the archived files, crosswalk and v1 tables without modifying them.
 
-Calabria recorded the highest summer shares for both measures in all six years. The [2024 calculation](docs/data-trail.md#calabria-in-2024) illustrates how to reproduce the figures. ISTAT’s [coverage change in 2025](exercises/04-cleaning-report.md#4-limits-of-my-data) limits comparisons across years.
+Calabria recorded the highest summer shares for both measures in all six years. The [2024 calculation](docs/data-trail.md#calabria-in-2024) illustrates how to reproduce the figures. ISTAT’s [coverage change in 2025](exercises/04-cleaning-report.pdf) limits comparisons across years.
 
 ## Indicators and analysis
 
@@ -95,15 +95,15 @@ The [methods and results](docs/indicator-options.md#notebook-04) explain how the
 
 ## Visualisation · Exercise 7
 
-[Notebook 05](notebooks/05_visualizations.ipynb) uses the [five prepared tables](data/processed/README.md) from Notebook 04. The [Exercise 7 log](exercises/exercise_7_visualisation_log.md) records seven Matplotlib charts, three RAWGraphs experiments and one Tableau Cloud scatterplot. The PDF selection pairs the [Tableau scatterplot](visualisations/tableau/summer_concentration_arrivals_vs_nights.png) with five Matplotlib figures. The regional winter ranking and three tourism calendars appear in both the PDF plan and Exercise 9. The national winter trend and monthly variation heatmap remain supplementary.
+[Notebook 05](notebooks/05_visualizations.ipynb) uses the [five prepared tables](data/processed/README.md) from Notebook 04. The [Exercise 7 log](exercises/07-visualisation-experiments.pdf) records seven Matplotlib charts, three RAWGraphs experiments and one Tableau Cloud scatterplot. The PDF selection pairs the [Tableau scatterplot](visualisations/tableau/summer_concentration_arrivals_vs_nights.png) with five Matplotlib figures. The regional winter ranking and three tourism calendars appear in both the PDF plan and Exercise 9. The national winter trend and monthly variation heatmap remain supplementary.
 
 ## Source checks
 
-Run `python3 scripts/validate_istat.py` to check the [ISTAT snapshot](data/raw/istat/2026-12-17/). See [Exercise 3](exercises/03-opensdmx.md#istat-arrivals) for download instructions.
+Run `python3 scripts/validate_istat.py` to check the [ISTAT snapshot](data/raw/istat/2026-12-17/). See [Exercise 3](exercises/03-opensdmx.pdf) for download instructions.
 
-Run `python3 scripts/validate_eurostat.py` to check the archived Eurostat snapshot offline. The [OpenSDMX guide](exercises/03-opensdmx.md) explains how to download a fresh copy and reproduce the checks.
+Run `python3 scripts/validate_eurostat.py` to check the archived Eurostat snapshot offline. The [OpenSDMX guide](exercises/03-opensdmx.pdf) explains how to download a fresh copy and reproduce the checks.
 
-The provincial downloads for Lombardia and Piemonte are archived for [optional Exercise 2](exercises/02-ckan.md) only. Both regions remain in the Eurostat and ISTAT comparisons.
+The provincial downloads for Lombardia and Piemonte are archived for [optional Exercise 2](exercises/02-ckan.pdf) only. Both regions remain in the Eurostat and ISTAT comparisons.
 
 ## Sources and licences
 

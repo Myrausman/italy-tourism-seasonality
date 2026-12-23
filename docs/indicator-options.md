@@ -1,6 +1,6 @@
 # Measuring tourism seasonality · Decisions and alternatives
 
-The [revised questions](../README.md#current-research-questions) use national monthly trends for Q1, regional summer shares for Q2–Q3 and national monthly overnight indices by residence for Q4. The original numbering below records the earlier design. Regional profiles, winter and evenness remain supplementary. See [Exercise 8](../exercises/08-research-questions.md).
+The [revised questions](../README.md#current-research-questions) use national monthly trends for Q1, regional summer shares for Q2–Q3 and national monthly overnight indices by residence for Q4. The original numbering below records the earlier design. Regional profiles, winter and evenness remain supplementary. See [Exercise 8](../exercises/08-research-questions.pdf).
 
 ## Decisions recorded on 16 December 2026
 

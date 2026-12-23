@@ -5,7 +5,8 @@
 *.mp3
 *.ogg
 *.aac
-/beyond-summer-*.mp4
+*.mp4
+!/beyond-summer-seasons.mp4
 
 # Local animation projects, including source files, takes and render caches
 /pieces/
