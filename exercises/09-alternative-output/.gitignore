@@ -1,0 +1,18 @@
+# Private recordings, audio and local video exports
+*.webm
+*.m4a
+*.wav
+*.mp3
+*.ogg
+*.aac
+/beyond-summer-*.mp4
+
+# Local animation projects, including source files, takes and render caches
+/pieces/
+/record.html
+
+# Superseded scripts, subtitles and stills
+/narration.md
+/captions.srt
+/narrated.srt
+/stills/scene-*.jpg

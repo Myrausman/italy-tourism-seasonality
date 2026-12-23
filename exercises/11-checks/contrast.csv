@@ -1,0 +1,503 @@
+chart,element,colour,adjacent,ratio,reference,result
+Tableau,Title,#333333,#FFFFFF,12.6347,4.5,Pass
+Tableau,Y title,#333333,#FFFFFF,12.6347,4.5,Pass
+Tableau,X title,#333333,#FFFFFF,12.6347,4.5,Pass
+Tableau,Y ticks,#727272,#FFFFFF,4.8106,4.5,Pass
+Tableau,X ticks,#7C7C7C,#FFFFFF,4.1740,4.5,Below
+Tableau,Shape key labels,#434343,#FFFFFF,9.8937,4.5,Pass
+Tableau,Colour key labels,#434343,#FFFFFF,9.8937,4.5,Pass
+Tableau,Shape key symbols,#000000,#FFFFFF,21.0000,3,Pass
+Tableau,2020,#1170AA,#FFFFFF,5.3545,3,Pass
+Tableau,2020,#1170AA,#F2F2F2,4.7829,3,Pass
+Tableau,2021,#FC7D0B,#FFFFFF,2.5999,3,Below
+Tableau,2021,#FC7D0B,#F2F2F2,2.3223,3,Below
+Tableau,2022,#A3ACB9,#FFFFFF,2.2929,3,Below
+Tableau,2022,#A3ACB9,#F2F2F2,2.0481,3,Below
+Tableau,2023,#57606C,#FFFFFF,6.3734,3,Pass
+Tableau,2023,#57606C,#F2F2F2,5.6931,3,Pass
+Tableau,2024,#5FA2CE,#FFFFFF,2.7829,3,Below
+Tableau,2024,#5FA2CE,#F2F2F2,2.4859,3,Below
+Tableau,2025,#C85200,#FFFFFF,4.5037,3,Pass
+Tableau,2025,#C85200,#F2F2F2,4.0230,3,Pass
+Tableau,Potential overlap,#1170AA,#FC7D0B,2.0595,3,Below
+Tableau,Potential overlap,#1170AA,#A3ACB9,2.3353,3,Below
+Tableau,Potential overlap,#1170AA,#57606C,1.1903,3,Below
+Tableau,Potential overlap,#1170AA,#5FA2CE,1.9240,3,Below
+Tableau,Potential overlap,#1170AA,#C85200,1.1889,3,Below
+Tableau,Potential overlap,#FC7D0B,#A3ACB9,1.1339,3,Below
+Tableau,Potential overlap,#FC7D0B,#57606C,2.4514,3,Below
+Tableau,Potential overlap,#FC7D0B,#5FA2CE,1.0704,3,Below
+Tableau,Potential overlap,#FC7D0B,#C85200,1.7323,3,Below
+Tableau,Potential overlap,#A3ACB9,#57606C,2.7797,3,Below
+Tableau,Potential overlap,#A3ACB9,#5FA2CE,1.2137,3,Below
+Tableau,Potential overlap,#A3ACB9,#C85200,1.9642,3,Below
+Tableau,Potential overlap,#57606C,#5FA2CE,2.2902,3,Below
+Tableau,Potential overlap,#57606C,#C85200,1.4151,3,Below
+Tableau,Potential overlap,#5FA2CE,#C85200,1.6183,3,Below
+National,Labels,#000000,#FFFFFF,21.0000,4.5,Pass
+National,Note,#4D4D4D,#FFFFFF,8.4532,4.5,Pass
+National,Series,#176075,#FFFFFF,7.0792,3,Pass
+National,Series,#AE4822,#FFFFFF,5.6003,3,Pass
+Residence,Labels,#000000,#FFFFFF,21.0000,4.5,Pass
+Residence,Note,#4D4D4D,#FFFFFF,8.4532,4.5,Pass
+Residence,Series,#176075,#FFFFFF,7.0792,3,Pass
+Residence,Series,#AE4822,#FFFFFF,5.6003,3,Pass
+Heatmaps,Labels,#000000,#FFFFFF,21.0000,4.5,Pass
+Heatmaps,Note,#4D4D4D,#FFFFFF,8.4532,4.5,Pass
+National,Guide,#EBEBEB,#FFFFFF,1.1921,3,Below
+Residence,Baseline,#808080,#FFFFFF,3.9494,3,Pass
+Residence,Crossing,#176075,#AE4822,1.2641,3,Below
+National,Series on guide,#176075,#EBEBEB,5.9382,3,Pass
+Residence,Series on baseline,#176075,#808080,1.7924,3,Below
+National,Series on guide,#AE4822,#EBEBEB,4.6977,3,Pass
+Residence,Series on baseline,#AE4822,#808080,1.4180,3,Below
+Arrivals,Calabria 2020 / Calabria 2021,#2272B5,#1E6EB2,1.0544,3,Below
+Arrivals,Calabria 2021 / Calabria 2022,#1E6EB2,#2878B8,1.1376,3,Below
+Arrivals,Calabria 2022 / Calabria 2023,#2878B8,#2B7BBA,1.0394,3,Below
+Arrivals,Calabria 2023 / Calabria 2024,#2B7BBA,#4191C5,1.3092,3,Below
+Arrivals,Calabria 2024 / Calabria 2025,#4191C5,#4795C8,1.0526,3,Below
+Arrivals,Calabria 2020 / Sardegna 2020,#2272B5,#2C7CBB,1.1365,3,Below
+Arrivals,Calabria 2021 / Sardegna 2021,#1E6EB2,#3383BE,1.3061,3,Below
+Arrivals,Sardegna 2020 / Sardegna 2021,#2C7CBB,#3383BE,1.0899,3,Below
+Arrivals,Calabria 2022 / Sardegna 2022,#2878B8,#519CCC,1.5613,3,Below
+Arrivals,Sardegna 2021 / Sardegna 2022,#3383BE,#519CCC,1.3599,3,Below
+Arrivals,Calabria 2023 / Sardegna 2023,#2B7BBA,#65AAD3,1.7748,3,Below
+Arrivals,Sardegna 2022 / Sardegna 2023,#519CCC,#65AAD3,1.1815,3,Below
+Arrivals,Calabria 2024 / Sardegna 2024,#4191C5,#67ABD4,1.3735,3,Below
+Arrivals,Sardegna 2023 / Sardegna 2024,#65AAD3,#67ABD4,1.0132,3,Below
+Arrivals,Calabria 2025 / Sardegna 2025,#4795C8,#63A9D3,1.2727,3,Below
+Arrivals,Sardegna 2024 / Sardegna 2025,#67ABD4,#63A9D3,1.0253,3,Below
+Arrivals,Sardegna 2020 / Marche 2020,#2C7CBB,#2C7CBB,1.0000,3,Below
+Arrivals,Sardegna 2021 / Marche 2021,#3383BE,#3989C1,1.0763,3,Below
+Arrivals,Marche 2020 / Marche 2021,#2C7CBB,#3989C1,1.1730,3,Below
+Arrivals,Sardegna 2022 / Marche 2022,#519CCC,#5DA4D0,1.1017,3,Below
+Arrivals,Marche 2021 / Marche 2022,#3989C1,#5DA4D0,1.3919,3,Below
+Arrivals,Sardegna 2023 / Marche 2023,#65AAD3,#7AB6D9,1.1549,3,Below
+Arrivals,Marche 2022 / Marche 2023,#5DA4D0,#7AB6D9,1.2386,3,Below
+Arrivals,Sardegna 2024 / Marche 2024,#67ABD4,#7FB8DA,1.1698,3,Below
+Arrivals,Marche 2023 / Marche 2024,#7AB6D9,#7FB8DA,1.0263,3,Below
+Arrivals,Sardegna 2025 / Marche 2025,#63A9D3,#7AB6D9,1.1687,3,Below
+Arrivals,Marche 2024 / Marche 2025,#7FB8DA,#7AB6D9,1.0263,3,Below
+Arrivals,Marche 2020 / Puglia 2020,#2C7CBB,#3383BE,1.0899,3,Below
+Arrivals,Marche 2021 / Puglia 2021,#3989C1,#3E8EC4,1.0632,3,Below
+Arrivals,Puglia 2020 / Puglia 2021,#3383BE,#3E8EC4,1.1443,3,Below
+Arrivals,Marche 2022 / Puglia 2022,#5DA4D0,#6AADD5,1.1125,3,Below
+Arrivals,Puglia 2021 / Puglia 2022,#3E8EC4,#6AADD5,1.4565,3,Below
+Arrivals,Marche 2023 / Puglia 2023,#7AB6D9,#82BADB,1.0499,3,Below
+Arrivals,Puglia 2022 / Puglia 2023,#6AADD5,#82BADB,1.1689,3,Below
+Arrivals,Marche 2024 / Puglia 2024,#7FB8DA,#8BC0DD,1.0932,3,Below
+Arrivals,Puglia 2023 / Puglia 2024,#82BADB,#8BC0DD,1.0686,3,Below
+Arrivals,Marche 2025 / Puglia 2025,#7AB6D9,#8FC1DD,1.1386,3,Below
+Arrivals,Puglia 2024 / Puglia 2025,#8BC0DD,#8FC1DD,1.0148,3,Below
+Arrivals,Puglia 2020 / Abruzzo 2020,#3383BE,#3A8AC1,1.0886,3,Below
+Arrivals,Puglia 2021 / Abruzzo 2021,#3E8EC4,#3787C0,1.0894,3,Below
+Arrivals,Abruzzo 2020 / Abruzzo 2021,#3A8AC1,#3787C0,1.0364,3,Below
+Arrivals,Puglia 2022 / Abruzzo 2022,#6AADD5,#6FB0D6,1.0358,3,Below
+Arrivals,Abruzzo 2021 / Abruzzo 2022,#3787C0,#6FB0D6,1.6435,3,Below
+Arrivals,Puglia 2023 / Abruzzo 2023,#82BADB,#7AB6D9,1.0499,3,Below
+Arrivals,Abruzzo 2022 / Abruzzo 2023,#6FB0D6,#7AB6D9,1.0749,3,Below
+Arrivals,Puglia 2024 / Abruzzo 2024,#8BC0DD,#82BADB,1.0686,3,Below
+Arrivals,Abruzzo 2023 / Abruzzo 2024,#7AB6D9,#82BADB,1.0499,3,Below
+Arrivals,Puglia 2025 / Abruzzo 2025,#8FC1DD,#8BC0DD,1.0148,3,Below
+Arrivals,Abruzzo 2024 / Abruzzo 2025,#82BADB,#8BC0DD,1.0686,3,Below
+Arrivals,Abruzzo 2020 / Molise 2020,#3A8AC1,#3F8FC4,1.0630,3,Below
+Arrivals,Abruzzo 2021 / Molise 2021,#3787C0,#5DA4D0,1.4263,3,Below
+Arrivals,Molise 2020 / Molise 2021,#3F8FC4,#5DA4D0,1.2946,3,Below
+Arrivals,Abruzzo 2022 / Molise 2022,#6FB0D6,#AFD1E6,1.4774,3,Below
+Arrivals,Molise 2021 / Molise 2022,#5DA4D0,#AFD1E6,1.7024,3,Below
+Arrivals,Abruzzo 2023 / Molise 2023,#7AB6D9,#A6CDE3,1.3091,3,Below
+Arrivals,Molise 2022 / Molise 2023,#AFD1E6,#A6CDE3,1.0499,3,Below
+Arrivals,Abruzzo 2024 / Molise 2024,#82BADB,#A5CDE3,1.2447,3,Below
+Arrivals,Molise 2023 / Molise 2024,#A6CDE3,#A5CDE3,1.0017,3,Below
+Arrivals,Abruzzo 2025 / Molise 2025,#8BC0DD,#8BC0DD,1.0000,3,Below
+Arrivals,Molise 2024 / Molise 2025,#A5CDE3,#8BC0DD,1.1648,3,Below
+Arrivals,Molise 2020 / Basilicata 2020,#3F8FC4,#4795C8,1.0781,3,Below
+Arrivals,Molise 2021 / Basilicata 2021,#5DA4D0,#539DCC,1.0883,3,Below
+Arrivals,Basilicata 2020 / Basilicata 2021,#4795C8,#539DCC,1.1034,3,Below
+Arrivals,Molise 2022 / Basilicata 2022,#AFD1E6,#8DC0DD,1.2211,3,Below
+Arrivals,Basilicata 2021 / Basilicata 2022,#539DCC,#8DC0DD,1.5174,3,Below
+Arrivals,Molise 2023 / Basilicata 2023,#A6CDE3,#A8CEE4,1.0121,3,Below
+Arrivals,Basilicata 2022 / Basilicata 2023,#8DC0DD,#A8CEE4,1.1770,3,Below
+Arrivals,Molise 2024 / Basilicata 2024,#A5CDE3,#B0D1E7,1.0545,3,Below
+Arrivals,Basilicata 2023 / Basilicata 2024,#A8CEE4,#B0D1E7,1.0401,3,Below
+Arrivals,Molise 2025 / Basilicata 2025,#8BC0DD,#B4D3E8,1.2567,3,Below
+Arrivals,Basilicata 2024 / Basilicata 2025,#B0D1E7,#B4D3E8,1.0231,3,Below
+Arrivals,Basilicata 2020 / Emilia-Romagna 2020,#4795C8,#4A97C9,1.0250,3,Below
+Arrivals,Basilicata 2021 / Emilia-Romagna 2021,#539DCC,#559FCD,1.0233,3,Below
+Arrivals,Emilia-Romagna 2020 / Emilia-Romagna 2021,#4A97C9,#559FCD,1.1015,3,Below
+Arrivals,Basilicata 2022 / Emilia-Romagna 2022,#8DC0DD,#8BC0DD,1.0033,3,Below
+Arrivals,Emilia-Romagna 2021 / Emilia-Romagna 2022,#559FCD,#8BC0DD,1.4780,3,Below
+Arrivals,Basilicata 2023 / Emilia-Romagna 2023,#A8CEE4,#A3CCE3,1.0252,3,Below
+Arrivals,Emilia-Romagna 2022 / Emilia-Romagna 2023,#8BC0DD,#A3CCE3,1.1518,3,Below
+Arrivals,Basilicata 2024 / Emilia-Romagna 2024,#B0D1E7,#ABCFE5,1.0260,3,Below
+Arrivals,Emilia-Romagna 2023 / Emilia-Romagna 2024,#A3CCE3,#ABCFE5,1.0394,3,Below
+Arrivals,Basilicata 2025 / Emilia-Romagna 2025,#B4D3E8,#B4D3E8,1.0000,3,Below
+Arrivals,Emilia-Romagna 2024 / Emilia-Romagna 2025,#ABCFE5,#B4D3E8,1.0497,3,Below
+Arrivals,Emilia-Romagna 2020 / Friuli-Venezia Giulia 2020,#4A97C9,#5CA3D0,1.1590,3,Below
+Arrivals,Emilia-Romagna 2021 / Friuli-Venezia Giulia 2021,#559FCD,#509BCB,1.0486,3,Below
+Arrivals,Friuli-Venezia Giulia 2020 / Friuli-Venezia Giulia 2021,#5CA3D0,#509BCB,1.1034,3,Below
+Arrivals,Emilia-Romagna 2022 / Friuli-Venezia Giulia 2022,#8BC0DD,#7DB8D9,1.0978,3,Below
+Arrivals,Friuli-Venezia Giulia 2021 / Friuli-Venezia Giulia 2022,#509BCB,#7DB8D9,1.4118,3,Below
+Arrivals,Emilia-Romagna 2023 / Friuli-Venezia Giulia 2023,#A3CCE3,#9AC7E0,1.0589,3,Below
+Arrivals,Friuli-Venezia Giulia 2022 / Friuli-Venezia Giulia 2023,#7DB8D9,#9AC7E0,1.1942,3,Below
+Arrivals,Emilia-Romagna 2024 / Friuli-Venezia Giulia 2024,#ABCFE5,#A0CAE1,1.0630,3,Below
+Arrivals,Friuli-Venezia Giulia 2023 / Friuli-Venezia Giulia 2024,#9AC7E0,#A0CAE1,1.0353,3,Below
+Arrivals,Emilia-Romagna 2025 / Friuli-Venezia Giulia 2025,#B4D3E8,#A1CBE2,1.1043,3,Below
+Arrivals,Friuli-Venezia Giulia 2024 / Friuli-Venezia Giulia 2025,#A0CAE1,#A1CBE2,1.0105,3,Below
+Arrivals,Friuli-Venezia Giulia 2020 / Veneto 2020,#5CA3D0,#70B1D7,1.1781,3,Below
+Arrivals,Friuli-Venezia Giulia 2021 / Veneto 2021,#509BCB,#60A6D1,1.1423,3,Below
+Arrivals,Veneto 2020 / Veneto 2021,#70B1D7,#60A6D1,1.1380,3,Below
+Arrivals,Friuli-Venezia Giulia 2022 / Veneto 2022,#7DB8D9,#9ECAE1,1.2322,3,Below
+Arrivals,Veneto 2021 / Veneto 2022,#60A6D1,#9ECAE1,1.5229,3,Below
+Arrivals,Friuli-Venezia Giulia 2023 / Veneto 2023,#9AC7E0,#B5D3E9,1.1583,3,Below
+Arrivals,Veneto 2022 / Veneto 2023,#9ECAE1,#B5D3E9,1.1226,3,Below
+Arrivals,Friuli-Venezia Giulia 2024 / Veneto 2024,#A0CAE1,#BAD6EA,1.1550,3,Below
+Arrivals,Veneto 2023 / Veneto 2024,#B5D3E9,#BAD6EA,1.0324,3,Below
+Arrivals,Friuli-Venezia Giulia 2025 / Veneto 2025,#A1CBE2,#B6D4E9,1.1174,3,Below
+Arrivals,Veneto 2024 / Veneto 2025,#BAD6EA,#B6D4E9,1.0229,3,Below
+Arrivals,Veneto 2020 / Toscana 2020,#70B1D7,#61A7D2,1.1246,3,Below
+Arrivals,Veneto 2021 / Toscana 2021,#60A6D1,#6AADD5,1.0862,3,Below
+Arrivals,Toscana 2020 / Toscana 2021,#61A7D2,#6AADD5,1.0734,3,Below
+Arrivals,Veneto 2022 / Toscana 2022,#9ECAE1,#AACFE5,1.0648,3,Below
+Arrivals,Toscana 2021 / Toscana 2022,#6AADD5,#AACFE5,1.4929,3,Below
+Arrivals,Veneto 2023 / Toscana 2023,#B5D3E9,#C0D8ED,1.0615,3,Below
+Arrivals,Toscana 2022 / Toscana 2023,#AACFE5,#C0D8ED,1.1191,3,Below
+Arrivals,Veneto 2024 / Toscana 2024,#BAD6EA,#C7DBEF,1.0657,3,Below
+Arrivals,Toscana 2023 / Toscana 2024,#C0D8ED,#C7DBEF,1.0365,3,Below
+Arrivals,Veneto 2025 / Toscana 2025,#B6D4E9,#C5DAEE,1.0776,3,Below
+Arrivals,Toscana 2024 / Toscana 2025,#C7DBEF,#C5DAEE,1.0116,3,Below
+Arrivals,Toscana 2020 / Liguria 2020,#61A7D2,#519CCC,1.1418,3,Below
+Arrivals,Toscana 2021 / Liguria 2021,#6AADD5,#66AAD4,1.0345,3,Below
+Arrivals,Liguria 2020 / Liguria 2021,#519CCC,#66AAD4,1.1847,3,Below
+Arrivals,Toscana 2022 / Liguria 2022,#AACFE5,#AACFE5,1.0000,3,Below
+Arrivals,Liguria 2021 / Liguria 2022,#66AAD4,#AACFE5,1.5445,3,Below
+Arrivals,Toscana 2023 / Liguria 2023,#C0D8ED,#BAD6EA,1.0282,3,Below
+Arrivals,Liguria 2022 / Liguria 2023,#AACFE5,#BAD6EA,1.0884,3,Below
+Arrivals,Toscana 2024 / Liguria 2024,#C7DBEF,#B9D5EA,1.0754,3,Below
+Arrivals,Liguria 2023 / Liguria 2024,#BAD6EA,#B9D5EA,1.0091,3,Below
+Arrivals,Toscana 2025 / Liguria 2025,#C5DAEE,#BBD6EB,1.0507,3,Below
+Arrivals,Liguria 2024 / Liguria 2025,#B9D5EA,#BBD6EB,1.0118,3,Below
+Arrivals,Liguria 2020 / Sicilia 2020,#519CCC,#6BAED6,1.2398,3,Below
+Arrivals,Liguria 2021 / Sicilia 2021,#66AAD4,#5AA3CF,1.0912,3,Below
+Arrivals,Sicilia 2020 / Sicilia 2021,#6BAED6,#5AA3CF,1.1421,3,Below
+Arrivals,Liguria 2022 / Sicilia 2022,#AACFE5,#ADD0E6,1.0138,3,Below
+Arrivals,Sicilia 2021 / Sicilia 2022,#5AA3CF,#ADD0E6,1.7086,3,Below
+Arrivals,Liguria 2023 / Sicilia 2023,#BAD6EA,#BFD8EC,1.0255,3,Below
+Arrivals,Sicilia 2022 / Sicilia 2023,#ADD0E6,#BFD8EC,1.1010,3,Below
+Arrivals,Liguria 2024 / Sicilia 2024,#B9D5EA,#C5DAEE,1.0631,3,Below
+Arrivals,Sicilia 2023 / Sicilia 2024,#BFD8EC,#C5DAEE,1.0273,3,Below
+Arrivals,Liguria 2025 / Sicilia 2025,#BBD6EB,#C1D9ED,1.0348,3,Below
+Arrivals,Sicilia 2024 / Sicilia 2025,#C5DAEE,#C1D9ED,1.0154,3,Below
+Arrivals,Sicilia 2020 / Campania 2020,#6BAED6,#67ABD4,1.0357,3,Below
+Arrivals,Sicilia 2021 / Campania 2021,#5AA3CF,#77B4D8,1.2284,3,Below
+Arrivals,Campania 2020 / Campania 2021,#67ABD4,#77B4D8,1.1140,3,Below
+Arrivals,Sicilia 2022 / Campania 2022,#ADD0E6,#B2D2E8,1.0259,3,Below
+Arrivals,Campania 2021 / Campania 2022,#77B4D8,#B2D2E8,1.4269,3,Below
+Arrivals,Sicilia 2023 / Campania 2023,#BFD8EC,#C5DAEE,1.0273,3,Below
+Arrivals,Campania 2022 / Campania 2023,#B2D2E8,#C5DAEE,1.1025,3,Below
+Arrivals,Sicilia 2024 / Campania 2024,#C5DAEE,#C6DBEF,1.0098,3,Below
+Arrivals,Campania 2023 / Campania 2024,#C5DAEE,#C6DBEF,1.0098,3,Below
+Arrivals,Sicilia 2025 / Campania 2025,#C1D9ED,#C4DAEE,1.0135,3,Below
+Arrivals,Campania 2024 / Campania 2025,#C6DBEF,#C4DAEE,1.0116,3,Below
+Arrivals,Campania 2020 / Trento 2020,#67ABD4,#95C5DF,1.3565,3,Below
+Arrivals,Campania 2021 / Trento 2021,#77B4D8,#4A97C9,1.4181,3,Below
+Arrivals,Trento 2020 / Trento 2021,#95C5DF,#4A97C9,1.7268,3,Below
+Arrivals,Campania 2022 / Trento 2022,#B2D2E8,#AACFE5,1.0400,3,Below
+Arrivals,Trento 2021 / Trento 2022,#4A97C9,#AACFE5,1.9456,3,Below
+Arrivals,Campania 2023 / Trento 2023,#C5DAEE,#C0D8ED,1.0245,3,Below
+Arrivals,Trento 2022 / Trento 2023,#AACFE5,#C0D8ED,1.1191,3,Below
+Arrivals,Campania 2024 / Trento 2024,#C6DBEF,#BED7EC,1.0467,3,Below
+Arrivals,Trento 2023 / Trento 2024,#C0D8ED,#BED7EC,1.0117,3,Below
+Arrivals,Campania 2025 / Trento 2025,#C4DAEE,#BAD6EA,1.0515,3,Below
+Arrivals,Trento 2024 / Trento 2025,#BED7EC,#BAD6EA,1.0163,3,Below
+Arrivals,Trento 2020 / Valle d’Aosta 2020,#95C5DF,#98C7DF,1.0212,3,Below
+Arrivals,Trento 2021 / Valle d’Aosta 2021,#4A97C9,#539DCC,1.0764,3,Below
+Arrivals,Valle d’Aosta 2020 / Valle d’Aosta 2021,#98C7DF,#539DCC,1.6382,3,Below
+Arrivals,Trento 2022 / Valle d’Aosta 2022,#AACFE5,#ADD0E6,1.0138,3,Below
+Arrivals,Valle d’Aosta 2021 / Valle d’Aosta 2022,#539DCC,#ADD0E6,1.8325,3,Below
+Arrivals,Trento 2023 / Valle d’Aosta 2023,#C0D8ED,#B5D3E9,1.0615,3,Below
+Arrivals,Valle d’Aosta 2022 / Valle d’Aosta 2023,#ADD0E6,#B5D3E9,1.0400,3,Below
+Arrivals,Trento 2024 / Valle d’Aosta 2024,#BED7EC,#BCD7EB,1.0045,3,Below
+Arrivals,Valle d’Aosta 2023 / Valle d’Aosta 2024,#B5D3E9,#BCD7EB,1.0445,3,Below
+Arrivals,Trento 2025 / Valle d’Aosta 2025,#BAD6EA,#B5D3E9,1.0324,3,Below
+Arrivals,Valle d’Aosta 2024 / Valle d’Aosta 2025,#BCD7EB,#B5D3E9,1.0445,3,Below
+Arrivals,Valle d’Aosta 2020 / Umbria 2020,#98C7DF,#6BAED6,1.3375,3,Below
+Arrivals,Valle d’Aosta 2021 / Umbria 2021,#539DCC,#90C2DE,1.5515,3,Below
+Arrivals,Umbria 2020 / Umbria 2021,#6BAED6,#90C2DE,1.2667,3,Below
+Arrivals,Valle d’Aosta 2022 / Umbria 2022,#ADD0E6,#C8DCEF,1.1544,3,Below
+Arrivals,Umbria 2021 / Umbria 2022,#90C2DE,#C8DCEF,1.3634,3,Below
+Arrivals,Valle d’Aosta 2023 / Umbria 2023,#B5D3E9,#D5E5F4,1.2143,3,Below
+Arrivals,Umbria 2022 / Umbria 2023,#C8DCEF,#D5E5F4,1.0940,3,Below
+Arrivals,Valle d’Aosta 2024 / Umbria 2024,#BCD7EB,#D9E7F5,1.1879,3,Below
+Arrivals,Umbria 2023 / Umbria 2024,#D5E5F4,#D9E7F5,1.0218,3,Below
+Arrivals,Valle d’Aosta 2025 / Umbria 2025,#B5D3E9,#DAE8F5,1.2514,3,Below
+Arrivals,Umbria 2024 / Umbria 2025,#D9E7F5,#DAE8F5,1.0086,3,Below
+Arrivals,Umbria 2020 / Bolzano/Bozen 2020,#6BAED6,#9ECAE1,1.3859,3,Below
+Arrivals,Umbria 2021 / Bolzano/Bozen 2021,#90C2DE,#70B1D7,1.2230,3,Below
+Arrivals,Bolzano/Bozen 2020 / Bolzano/Bozen 2021,#9ECAE1,#70B1D7,1.3382,3,Below
+Arrivals,Umbria 2022 / Bolzano/Bozen 2022,#C8DCEF,#C1D9ED,1.0364,3,Below
+Arrivals,Bolzano/Bozen 2021 / Bolzano/Bozen 2022,#70B1D7,#C1D9ED,1.6090,3,Below
+Arrivals,Umbria 2023 / Bolzano/Bozen 2023,#D5E5F4,#CDDFF1,1.0598,3,Below
+Arrivals,Bolzano/Bozen 2022 / Bolzano/Bozen 2023,#C1D9ED,#CDDFF1,1.0698,3,Below
+Arrivals,Umbria 2024 / Bolzano/Bozen 2024,#D9E7F5,#CCDFF1,1.0849,3,Below
+Arrivals,Bolzano/Bozen 2023 / Bolzano/Bozen 2024,#CDDFF1,#CCDFF1,1.0018,3,Below
+Arrivals,Umbria 2025 / Bolzano/Bozen 2025,#DAE8F5,#C9DDF0,1.1165,3,Below
+Arrivals,Bolzano/Bozen 2024 / Bolzano/Bozen 2025,#CCDFF1,#C9DDF0,1.0204,3,Below
+Arrivals,Bolzano/Bozen 2020 / Piemonte 2020,#9ECAE1,#B6D4E9,1.1329,3,Below
+Arrivals,Bolzano/Bozen 2021 / Piemonte 2021,#70B1D7,#B7D4EA,1.5201,3,Below
+Arrivals,Piemonte 2020 / Piemonte 2021,#B6D4E9,#B7D4EA,1.0026,3,Below
+Arrivals,Bolzano/Bozen 2022 / Piemonte 2022,#C1D9ED,#D3E3F3,1.1135,3,Below
+Arrivals,Piemonte 2021 / Piemonte 2022,#B7D4EA,#D3E3F3,1.1786,3,Below
+Arrivals,Bolzano/Bozen 2023 / Piemonte 2023,#CDDFF1,#D9E7F5,1.0829,3,Below
+Arrivals,Piemonte 2022 / Piemonte 2023,#D3E3F3,#D9E7F5,1.0403,3,Below
+Arrivals,Bolzano/Bozen 2024 / Piemonte 2024,#CCDFF1,#DCE9F6,1.1063,3,Below
+Arrivals,Piemonte 2023 / Piemonte 2024,#D9E7F5,#DCE9F6,1.0198,3,Below
+Arrivals,Bolzano/Bozen 2025 / Piemonte 2025,#C9DDF0,#D9E7F5,1.1071,3,Below
+Arrivals,Piemonte 2024 / Piemonte 2025,#DCE9F6,#D9E7F5,1.0198,3,Below
+Arrivals,Piemonte 2020 / Lombardia 2020,#B6D4E9,#D7E6F4,1.2158,3,Below
+Arrivals,Piemonte 2021 / Lombardia 2021,#B7D4EA,#C3D9EE,1.0632,3,Below
+Arrivals,Lombardia 2020 / Lombardia 2021,#D7E6F4,#C3D9EE,1.1405,3,Below
+Arrivals,Piemonte 2022 / Lombardia 2022,#D3E3F3,#D7E6F4,1.0288,3,Below
+Arrivals,Lombardia 2021 / Lombardia 2022,#C3D9EE,#D7E6F4,1.1405,3,Below
+Arrivals,Piemonte 2023 / Lombardia 2023,#D9E7F5,#DEEBF7,1.0379,3,Below
+Arrivals,Lombardia 2022 / Lombardia 2023,#D7E6F4,#DEEBF7,1.0495,3,Below
+Arrivals,Piemonte 2024 / Lombardia 2024,#DCE9F6,#E0ECF7,1.0283,3,Below
+Arrivals,Lombardia 2023 / Lombardia 2024,#DEEBF7,#E0ECF7,1.0103,3,Below
+Arrivals,Piemonte 2025 / Lombardia 2025,#D9E7F5,#DDEAF6,1.0285,3,Below
+Arrivals,Lombardia 2024 / Lombardia 2025,#E0ECF7,#DDEAF6,1.0196,3,Below
+Arrivals,Lombardia 2020 / Lazio 2020,#D7E6F4,#ECF4FB,1.1444,3,Below
+Arrivals,Lombardia 2021 / Lazio 2021,#C3D9EE,#E4EEF8,1.2351,3,Below
+Arrivals,Lazio 2020 / Lazio 2021,#ECF4FB,#E4EEF8,1.0568,3,Below
+Arrivals,Lombardia 2022 / Lazio 2022,#D7E6F4,#DDEAF6,1.0400,3,Below
+Arrivals,Lazio 2021 / Lazio 2022,#E4EEF8,#DDEAF6,1.0413,3,Below
+Arrivals,Lombardia 2023 / Lazio 2023,#DEEBF7,#E3EEF8,1.0300,3,Below
+Arrivals,Lazio 2022 / Lazio 2023,#DDEAF6,#E3EEF8,1.0394,3,Below
+Arrivals,Lombardia 2024 / Lazio 2024,#E0ECF7,#E6F0F9,1.0392,3,Below
+Arrivals,Lazio 2023 / Lazio 2024,#E3EEF8,#E6F0F9,1.0193,3,Below
+Arrivals,Lombardia 2025 / Lazio 2025,#DDEAF6,#E2EDF8,1.0308,3,Below
+Arrivals,Lazio 2024 / Lazio 2025,#E6F0F9,#E2EDF8,1.0279,3,Below
+Nights,Calabria 2020 / Calabria 2021,#08478E,#08488F,1.0138,3,Below
+Nights,Calabria 2021 / Calabria 2022,#08488F,#083E80,1.1605,3,Below
+Nights,Calabria 2022 / Calabria 2023,#083E80,#083F82,1.0162,3,Below
+Nights,Calabria 2023 / Calabria 2024,#083F82,#0A549E,1.3577,3,Below
+Nights,Calabria 2024 / Calabria 2025,#0A549E,#0F5BA3,1.0976,3,Below
+Nights,Calabria 2020 / Sardegna 2020,#08478E,#1562A9,1.4559,3,Below
+Nights,Calabria 2021 / Sardegna 2021,#08488F,#1360A7,1.3963,3,Below
+Nights,Sardegna 2020 / Sardegna 2021,#1562A9,#1360A7,1.0285,3,Below
+Nights,Calabria 2022 / Sardegna 2022,#083E80,#2272B5,2.0597,3,Below
+Nights,Sardegna 2021 / Sardegna 2022,#1360A7,#2272B5,1.2711,3,Below
+Nights,Calabria 2023 / Sardegna 2023,#083F82,#2E7EBC,2.3618,3,Below
+Nights,Sardegna 2022 / Sardegna 2023,#2272B5,#2E7EBC,1.1653,3,Below
+Nights,Calabria 2024 / Sardegna 2024,#0A549E,#3989C1,1.9902,3,Below
+Nights,Sardegna 2023 / Sardegna 2024,#2E7EBC,#3989C1,1.1441,3,Below
+Nights,Calabria 2025 / Sardegna 2025,#0F5BA3,#3181BD,1.6435,3,Below
+Nights,Sardegna 2024 / Sardegna 2025,#3989C1,#3181BD,1.1032,3,Below
+Nights,Sardegna 2020 / Marche 2020,#1562A9,#2070B4,1.2047,3,Below
+Nights,Sardegna 2021 / Marche 2021,#1360A7,#1663AA,1.0431,3,Below
+Nights,Marche 2020 / Marche 2021,#2070B4,#1663AA,1.1879,3,Below
+Nights,Sardegna 2022 / Marche 2022,#2272B5,#2575B7,1.0398,3,Below
+Nights,Marche 2021 / Marche 2022,#1663AA,#2575B7,1.2670,3,Below
+Nights,Sardegna 2023 / Marche 2023,#2E7EBC,#3A8AC1,1.1572,3,Below
+Nights,Marche 2022 / Marche 2023,#2575B7,#3A8AC1,1.2968,3,Below
+Nights,Sardegna 2024 / Marche 2024,#3989C1,#3A8AC1,1.0114,3,Below
+Nights,Marche 2023 / Marche 2024,#3A8AC1,#3A8AC1,1.0000,3,Below
+Nights,Sardegna 2025 / Marche 2025,#3181BD,#2C7CBB,1.0633,3,Below
+Nights,Marche 2024 / Marche 2025,#3A8AC1,#2C7CBB,1.1864,3,Below
+Nights,Marche 2020 / Puglia 2020,#2070B4,#1866AC,1.1423,3,Below
+Nights,Marche 2021 / Puglia 2021,#1663AA,#135FA7,1.0548,3,Below
+Nights,Puglia 2020 / Puglia 2021,#1866AC,#135FA7,1.0970,3,Below
+Nights,Marche 2022 / Puglia 2022,#2575B7,#2575B7,1.0000,3,Below
+Nights,Puglia 2021 / Puglia 2022,#135FA7,#2575B7,1.3365,3,Below
+Nights,Marche 2023 / Puglia 2023,#3A8AC1,#3181BD,1.1158,3,Below
+Nights,Puglia 2022 / Puglia 2023,#2575B7,#3181BD,1.1622,3,Below
+Nights,Marche 2024 / Puglia 2024,#3A8AC1,#3B8BC2,1.0130,3,Below
+Nights,Puglia 2023 / Puglia 2024,#3181BD,#3B8BC2,1.1304,3,Below
+Nights,Marche 2025 / Puglia 2025,#2C7CBB,#3E8EC4,1.2471,3,Below
+Nights,Puglia 2024 / Puglia 2025,#3B8BC2,#3E8EC4,1.0377,3,Below
+Nights,Puglia 2020 / Abruzzo 2020,#1866AC,#125EA6,1.1126,3,Below
+Nights,Puglia 2021 / Abruzzo 2021,#135FA7,#084E97,1.2653,3,Below
+Nights,Abruzzo 2020 / Abruzzo 2021,#125EA6,#084E97,1.2475,3,Below
+Nights,Puglia 2022 / Abruzzo 2022,#2575B7,#2B7BBA,1.0785,3,Below
+Nights,Abruzzo 2021 / Abruzzo 2022,#084E97,#2B7BBA,1.8237,3,Below
+Nights,Puglia 2023 / Abruzzo 2023,#3181BD,#3383BE,1.0250,3,Below
+Nights,Abruzzo 2022 / Abruzzo 2023,#2B7BBA,#3383BE,1.1046,3,Below
+Nights,Puglia 2024 / Abruzzo 2024,#3B8BC2,#3989C1,1.0246,3,Below
+Nights,Abruzzo 2023 / Abruzzo 2024,#3383BE,#3989C1,1.0763,3,Below
+Nights,Puglia 2025 / Abruzzo 2025,#3E8EC4,#3B8BC2,1.0377,3,Below
+Nights,Abruzzo 2024 / Abruzzo 2025,#3989C1,#3B8BC2,1.0246,3,Below
+Nights,Abruzzo 2020 / Molise 2020,#125EA6,#1764AB,1.0849,3,Below
+Nights,Abruzzo 2021 / Molise 2021,#084E97,#2171B5,1.6074,3,Below
+Nights,Molise 2020 / Molise 2021,#1764AB,#2171B5,1.1876,3,Below
+Nights,Abruzzo 2022 / Molise 2022,#2B7BBA,#559FCD,1.5559,3,Below
+Nights,Molise 2021 / Molise 2022,#2171B5,#559FCD,1.7653,3,Below
+Nights,Abruzzo 2023 / Molise 2023,#3383BE,#4191C5,1.1852,3,Below
+Nights,Molise 2022 / Molise 2023,#559FCD,#4191C5,1.1884,3,Below
+Nights,Abruzzo 2024 / Molise 2024,#3989C1,#3D8DC3,1.0496,3,Below
+Nights,Molise 2023 / Molise 2024,#4191C5,#3D8DC3,1.0491,3,Below
+Nights,Abruzzo 2025 / Molise 2025,#3B8BC2,#3585BF,1.0759,3,Below
+Nights,Molise 2024 / Molise 2025,#3D8DC3,#3585BF,1.1022,3,Below
+Nights,Molise 2020 / Basilicata 2020,#1764AB,#1E6EB2,1.1396,3,Below
+Nights,Molise 2021 / Basilicata 2021,#2171B5,#1D6CB1,1.0683,3,Below
+Nights,Basilicata 2020 / Basilicata 2021,#1E6EB2,#1D6CB1,1.0251,3,Below
+Nights,Molise 2022 / Basilicata 2022,#559FCD,#3484BF,1.3901,3,Below
+Nights,Basilicata 2021 / Basilicata 2022,#1D6CB1,#3484BF,1.3566,3,Below
+Nights,Molise 2023 / Basilicata 2023,#4191C5,#4C99CA,1.1045,3,Below
+Nights,Basilicata 2022 / Basilicata 2023,#3484BF,#4C99CA,1.2920,3,Below
+Nights,Molise 2024 / Basilicata 2024,#3D8DC3,#4C99CA,1.1588,3,Below
+Nights,Basilicata 2023 / Basilicata 2024,#4C99CA,#4C99CA,1.0000,3,Below
+Nights,Molise 2025 / Basilicata 2025,#3585BF,#549ECD,1.3595,3,Below
+Nights,Basilicata 2024 / Basilicata 2025,#4C99CA,#549ECD,1.0644,3,Below
+Nights,Basilicata 2020 / Emilia-Romagna 2020,#1E6EB2,#2171B5,1.0421,3,Below
+Nights,Basilicata 2021 / Emilia-Romagna 2021,#1D6CB1,#2070B4,1.0538,3,Below
+Nights,Emilia-Romagna 2020 / Emilia-Romagna 2021,#2171B5,#2070B4,1.0138,3,Below
+Nights,Basilicata 2022 / Emilia-Romagna 2022,#3484BF,#3B8BC2,1.0883,3,Below
+Nights,Emilia-Romagna 2021 / Emilia-Romagna 2022,#2070B4,#3B8BC2,1.4011,3,Below
+Nights,Basilicata 2023 / Emilia-Romagna 2023,#4C99CA,#4C99CA,1.0000,3,Below
+Nights,Emilia-Romagna 2022 / Emilia-Romagna 2023,#3B8BC2,#4C99CA,1.1871,3,Below
+Nights,Basilicata 2024 / Emilia-Romagna 2024,#4C99CA,#549ECD,1.0644,3,Below
+Nights,Emilia-Romagna 2023 / Emilia-Romagna 2024,#4C99CA,#549ECD,1.0644,3,Below
+Nights,Basilicata 2025 / Emilia-Romagna 2025,#549ECD,#5CA3D0,1.0637,3,Below
+Nights,Emilia-Romagna 2024 / Emilia-Romagna 2025,#549ECD,#5CA3D0,1.0637,3,Below
+Nights,Emilia-Romagna 2020 / Friuli-Venezia Giulia 2020,#2171B5,#3A8AC1,1.3643,3,Below
+Nights,Emilia-Romagna 2021 / Friuli-Venezia Giulia 2021,#2070B4,#2B7BBA,1.1503,3,Below
+Nights,Friuli-Venezia Giulia 2020 / Friuli-Venezia Giulia 2021,#3A8AC1,#2B7BBA,1.2025,3,Below
+Nights,Emilia-Romagna 2022 / Friuli-Venezia Giulia 2022,#3B8BC2,#4694C7,1.1172,3,Below
+Nights,Friuli-Venezia Giulia 2021 / Friuli-Venezia Giulia 2022,#2B7BBA,#4694C7,1.3609,3,Below
+Nights,Emilia-Romagna 2023 / Friuli-Venezia Giulia 2023,#4C99CA,#5DA4D0,1.1444,3,Below
+Nights,Friuli-Venezia Giulia 2022 / Friuli-Venezia Giulia 2023,#4694C7,#5DA4D0,1.2160,3,Below
+Nights,Emilia-Romagna 2024 / Friuli-Venezia Giulia 2024,#549ECD,#67ABD4,1.1683,3,Below
+Nights,Friuli-Venezia Giulia 2023 / Friuli-Venezia Giulia 2024,#5DA4D0,#67ABD4,1.0867,3,Below
+Nights,Emilia-Romagna 2025 / Friuli-Venezia Giulia 2025,#5CA3D0,#69ACD5,1.1128,3,Below
+Nights,Friuli-Venezia Giulia 2024 / Friuli-Venezia Giulia 2025,#67ABD4,#69ACD5,1.0132,3,Below
+Nights,Friuli-Venezia Giulia 2020 / Veneto 2020,#3A8AC1,#4896C8,1.1588,3,Below
+Nights,Friuli-Venezia Giulia 2021 / Veneto 2021,#2B7BBA,#3787C0,1.1602,3,Below
+Nights,Veneto 2020 / Veneto 2021,#4896C8,#3787C0,1.2009,3,Below
+Nights,Friuli-Venezia Giulia 2022 / Veneto 2022,#4694C7,#58A1CE,1.1713,3,Below
+Nights,Veneto 2021 / Veneto 2022,#3787C0,#58A1CE,1.3739,3,Below
+Nights,Friuli-Venezia Giulia 2023 / Veneto 2023,#5DA4D0,#6FB0D6,1.1523,3,Below
+Nights,Veneto 2022 / Veneto 2023,#58A1CE,#6FB0D6,1.1962,3,Below
+Nights,Friuli-Venezia Giulia 2024 / Veneto 2024,#67ABD4,#7BB7D9,1.1514,3,Below
+Nights,Veneto 2023 / Veneto 2024,#6FB0D6,#7BB7D9,1.0859,3,Below
+Nights,Friuli-Venezia Giulia 2025 / Veneto 2025,#69ACD5,#70B1D7,1.0587,3,Below
+Nights,Veneto 2024 / Veneto 2025,#7BB7D9,#70B1D7,1.0735,3,Below
+Nights,Veneto 2020 / Toscana 2020,#4896C8,#3D8DC3,1.1166,3,Below
+Nights,Veneto 2021 / Toscana 2021,#3787C0,#3989C1,1.0247,3,Below
+Nights,Toscana 2020 / Toscana 2021,#3D8DC3,#3989C1,1.0496,3,Below
+Nights,Veneto 2022 / Toscana 2022,#58A1CE,#62A8D2,1.0874,3,Below
+Nights,Toscana 2021 / Toscana 2022,#3989C1,#62A8D2,1.4579,3,Below
+Nights,Veneto 2023 / Toscana 2023,#6FB0D6,#7FB8DA,1.1032,3,Below
+Nights,Toscana 2022 / Toscana 2023,#62A8D2,#7FB8DA,1.2136,3,Below
+Nights,Veneto 2024 / Toscana 2024,#7BB7D9,#8ABFDC,1.0987,3,Below
+Nights,Toscana 2023 / Toscana 2024,#7FB8DA,#8ABFDC,1.0814,3,Below
+Nights,Veneto 2025 / Toscana 2025,#70B1D7,#83BBDB,1.1269,3,Below
+Nights,Toscana 2024 / Toscana 2025,#8ABFDC,#83BBDB,1.0466,3,Below
+Nights,Toscana 2020 / Liguria 2020,#3D8DC3,#4795C8,1.1043,3,Below
+Nights,Toscana 2021 / Liguria 2021,#3989C1,#4594C7,1.1433,3,Below
+Nights,Liguria 2020 / Liguria 2021,#4795C8,#4594C7,1.0138,3,Below
+Nights,Toscana 2022 / Liguria 2022,#62A8D2,#7AB6D9,1.1825,3,Below
+Nights,Liguria 2021 / Liguria 2022,#4594C7,#7AB6D9,1.5079,3,Below
+Nights,Toscana 2023 / Liguria 2023,#7FB8DA,#93C4DE,1.1454,3,Below
+Nights,Liguria 2022 / Liguria 2023,#7AB6D9,#93C4DE,1.1755,3,Below
+Nights,Toscana 2024 / Liguria 2024,#8ABFDC,#95C5DF,1.0723,3,Below
+Nights,Liguria 2023 / Liguria 2024,#93C4DE,#95C5DF,1.0124,3,Below
+Nights,Toscana 2025 / Liguria 2025,#83BBDB,#95C5DF,1.1222,3,Below
+Nights,Liguria 2024 / Liguria 2025,#95C5DF,#95C5DF,1.0000,3,Below
+Nights,Liguria 2020 / Sicilia 2020,#4795C8,#5AA3CF,1.1834,3,Below
+Nights,Liguria 2021 / Sicilia 2021,#4594C7,#4191C5,1.0382,3,Below
+Nights,Sicilia 2020 / Sicilia 2021,#5AA3CF,#4191C5,1.2456,3,Below
+Nights,Liguria 2022 / Sicilia 2022,#7AB6D9,#7FB8DA,1.0263,3,Below
+Nights,Sicilia 2021 / Sicilia 2022,#4191C5,#7FB8DA,1.6068,3,Below
+Nights,Liguria 2023 / Sicilia 2023,#93C4DE,#9BC8E0,1.0483,3,Below
+Nights,Sicilia 2022 / Sicilia 2023,#7FB8DA,#9BC8E0,1.2007,3,Below
+Nights,Liguria 2024 / Sicilia 2024,#95C5DF,#9BC8E0,1.0355,3,Below
+Nights,Sicilia 2023 / Sicilia 2024,#9BC8E0,#9BC8E0,1.0000,3,Below
+Nights,Liguria 2025 / Sicilia 2025,#95C5DF,#9ECAE1,1.0582,3,Below
+Nights,Sicilia 2024 / Sicilia 2025,#9BC8E0,#9ECAE1,1.0219,3,Below
+Nights,Sicilia 2020 / Campania 2020,#5AA3CF,#4C99CA,1.1277,3,Below
+Nights,Sicilia 2021 / Campania 2021,#4191C5,#4F9BCB,1.1319,3,Below
+Nights,Campania 2020 / Campania 2021,#4C99CA,#4F9BCB,1.0248,3,Below
+Nights,Sicilia 2022 / Campania 2022,#7FB8DA,#8BC0DD,1.0932,3,Below
+Nights,Campania 2021 / Campania 2022,#4F9BCB,#8BC0DD,1.5518,3,Below
+Nights,Sicilia 2023 / Campania 2023,#9BC8E0,#A6CDE3,1.0623,3,Below
+Nights,Campania 2022 / Campania 2023,#8BC0DD,#A6CDE3,1.1668,3,Below
+Nights,Sicilia 2024 / Campania 2024,#9BC8E0,#AACFE5,1.0881,3,Below
+Nights,Campania 2023 / Campania 2024,#A6CDE3,#AACFE5,1.0243,3,Below
+Nights,Sicilia 2025 / Campania 2025,#9ECAE1,#ACD0E6,1.0776,3,Below
+Nights,Campania 2024 / Campania 2025,#AACFE5,#ACD0E6,1.0120,3,Below
+Nights,Campania 2020 / Trento 2020,#4C99CA,#8FC1DD,1.6139,3,Below
+Nights,Campania 2021 / Trento 2021,#4F9BCB,#2777B8,1.5583,3,Below
+Nights,Trento 2020 / Trento 2021,#8FC1DD,#2777B8,2.4541,3,Below
+Nights,Campania 2022 / Trento 2022,#8BC0DD,#8BC0DD,1.0000,3,Below
+Nights,Trento 2021 / Trento 2022,#2777B8,#8BC0DD,2.4183,3,Below
+Nights,Campania 2023 / Trento 2023,#A6CDE3,#AACFE5,1.0243,3,Below
+Nights,Trento 2022 / Trento 2023,#8BC0DD,#AACFE5,1.1951,3,Below
+Nights,Campania 2024 / Trento 2024,#AACFE5,#ACD0E6,1.0120,3,Below
+Nights,Trento 2023 / Trento 2024,#AACFE5,#ACD0E6,1.0120,3,Below
+Nights,Campania 2025 / Trento 2025,#ACD0E6,#A6CDE3,1.0366,3,Below
+Nights,Trento 2024 / Trento 2025,#ACD0E6,#A6CDE3,1.0366,3,Below
+Nights,Trento 2020 / Valle d’Aosta 2020,#8FC1DD,#A0CAE1,1.1098,3,Below
+Nights,Trento 2021 / Valle d’Aosta 2021,#2777B8,#2B7BBA,1.0516,3,Below
+Nights,Valle d’Aosta 2020 / Valle d’Aosta 2021,#A0CAE1,#2B7BBA,2.5900,3,Below
+Nights,Trento 2022 / Valle d’Aosta 2022,#8BC0DD,#A6CDE3,1.1668,3,Below
+Nights,Valle d’Aosta 2021 / Valle d’Aosta 2022,#2B7BBA,#A6CDE3,2.6832,3,Below
+Nights,Trento 2023 / Valle d’Aosta 2023,#AACFE5,#B2D2E8,1.0400,3,Below
+Nights,Valle d’Aosta 2022 / Valle d’Aosta 2023,#A6CDE3,#B2D2E8,1.0653,3,Below
+Nights,Trento 2024 / Valle d’Aosta 2024,#ACD0E6,#C0D8ED,1.1058,3,Below
+Nights,Valle d’Aosta 2023 / Valle d’Aosta 2024,#B2D2E8,#C0D8ED,1.0760,3,Below
+Nights,Trento 2025 / Valle d’Aosta 2025,#A6CDE3,#B5D3E9,1.0799,3,Below
+Nights,Valle d’Aosta 2024 / Valle d’Aosta 2025,#C0D8ED,#B5D3E9,1.0615,3,Below
+Nights,Valle d’Aosta 2020 / Umbria 2020,#A0CAE1,#539DCC,1.7034,3,Below
+Nights,Valle d’Aosta 2021 / Umbria 2021,#2B7BBA,#69ACD5,1.8219,3,Below
+Nights,Umbria 2020 / Umbria 2021,#539DCC,#69ACD5,1.1982,3,Below
+Nights,Valle d’Aosta 2022 / Umbria 2022,#A6CDE3,#A5CDE3,1.0017,3,Below
+Nights,Umbria 2021 / Umbria 2022,#69ACD5,#A5CDE3,1.4702,3,Below
+Nights,Valle d’Aosta 2023 / Umbria 2023,#B2D2E8,#BFD8EC,1.0732,3,Below
+Nights,Umbria 2022 / Umbria 2023,#A5CDE3,#BFD8EC,1.1453,3,Below
+Nights,Valle d’Aosta 2024 / Umbria 2024,#C0D8ED,#C5DAEE,1.0245,3,Below
+Nights,Umbria 2023 / Umbria 2024,#BFD8EC,#C5DAEE,1.0273,3,Below
+Nights,Valle d’Aosta 2025 / Umbria 2025,#B5D3E9,#C5DAEE,1.0875,3,Below
+Nights,Umbria 2024 / Umbria 2025,#C5DAEE,#C5DAEE,1.0000,3,Below
+Nights,Umbria 2020 / Bolzano/Bozen 2020,#539DCC,#98C7DF,1.6382,3,Below
+Nights,Umbria 2021 / Bolzano/Bozen 2021,#69ACD5,#559FCD,1.1709,3,Below
+Nights,Bolzano/Bozen 2020 / Bolzano/Bozen 2021,#98C7DF,#559FCD,1.6009,3,Below
+Nights,Umbria 2022 / Bolzano/Bozen 2022,#A5CDE3,#B1D2E7,1.0643,3,Below
+Nights,Bolzano/Bozen 2021 / Bolzano/Bozen 2022,#559FCD,#B1D2E7,1.8323,3,Below
+Nights,Umbria 2023 / Bolzano/Bozen 2023,#BFD8EC,#C4DAEE,1.0254,3,Below
+Nights,Bolzano/Bozen 2022 / Bolzano/Bozen 2023,#B1D2E7,#C4DAEE,1.1033,3,Below
+Nights,Umbria 2024 / Bolzano/Bozen 2024,#C5DAEE,#C8DCEF,1.0207,3,Below
+Nights,Bolzano/Bozen 2023 / Bolzano/Bozen 2024,#C4DAEE,#C8DCEF,1.0225,3,Below
+Nights,Umbria 2025 / Bolzano/Bozen 2025,#C5DAEE,#C0D8ED,1.0245,3,Below
+Nights,Bolzano/Bozen 2024 / Bolzano/Bozen 2025,#C8DCEF,#C0D8ED,1.0457,3,Below
+Nights,Bolzano/Bozen 2020 / Piemonte 2020,#98C7DF,#B4D3E8,1.1602,3,Below
+Nights,Bolzano/Bozen 2021 / Piemonte 2021,#559FCD,#9ECAE1,1.6589,3,Below
+Nights,Piemonte 2020 / Piemonte 2021,#B4D3E8,#9ECAE1,1.1196,3,Below
+Nights,Bolzano/Bozen 2022 / Piemonte 2022,#B1D2E7,#C7DBEF,1.1182,3,Below
+Nights,Piemonte 2021 / Piemonte 2022,#9ECAE1,#C7DBEF,1.2351,3,Below
+Nights,Bolzano/Bozen 2023 / Piemonte 2023,#C4DAEE,#CBDEF0,1.0435,3,Below
+Nights,Piemonte 2022 / Piemonte 2023,#C7DBEF,#CBDEF0,1.0296,3,Below
+Nights,Bolzano/Bozen 2024 / Piemonte 2024,#C8DCEF,#CEE0F1,1.0413,3,Below
+Nights,Piemonte 2023 / Piemonte 2024,#CBDEF0,#CEE0F1,1.0204,3,Below
+Nights,Bolzano/Bozen 2025 / Piemonte 2025,#C0D8ED,#C8DCEF,1.0457,3,Below
+Nights,Piemonte 2024 / Piemonte 2025,#CEE0F1,#C8DCEF,1.0413,3,Below
+Nights,Piemonte 2020 / Lombardia 2020,#B4D3E8,#CBDEF0,1.1358,3,Below
+Nights,Piemonte 2021 / Lombardia 2021,#9ECAE1,#B0D1E7,1.0943,3,Below
+Nights,Lombardia 2020 / Lombardia 2021,#CBDEF0,#B0D1E7,1.1620,3,Below
+Nights,Piemonte 2022 / Lombardia 2022,#C7DBEF,#C8DCEF,1.0089,3,Below
+Nights,Lombardia 2021 / Lombardia 2022,#B0D1E7,#C8DCEF,1.1387,3,Below
+Nights,Piemonte 2023 / Lombardia 2023,#CBDEF0,#D0E1F2,1.0320,3,Below
+Nights,Lombardia 2022 / Lombardia 2023,#C8DCEF,#D0E1F2,1.0532,3,Below
+Nights,Piemonte 2024 / Lombardia 2024,#CEE0F1,#D4E4F3,1.0408,3,Below
+Nights,Lombardia 2023 / Lombardia 2024,#D0E1F2,#D4E4F3,1.0290,3,Below
+Nights,Piemonte 2025 / Lombardia 2025,#C8DCEF,#CFE1F2,1.0513,3,Below
+Nights,Lombardia 2024 / Lombardia 2025,#D4E4F3,#CFE1F2,1.0309,3,Below
+Nights,Lombardia 2020 / Lazio 2020,#CBDEF0,#E9F2FA,1.2164,3,Below
+Nights,Lombardia 2021 / Lazio 2021,#B0D1E7,#D1E2F2,1.2097,3,Below
+Nights,Lazio 2020 / Lazio 2021,#E9F2FA,#D1E2F2,1.1685,3,Below
+Nights,Lombardia 2022 / Lazio 2022,#C8DCEF,#D9E7F5,1.1178,3,Below
+Nights,Lazio 2021 / Lazio 2022,#D1E2F2,#D9E7F5,1.0521,3,Below
+Nights,Lombardia 2023 / Lazio 2023,#D0E1F2,#E1ECF7,1.1149,3,Below
+Nights,Lazio 2022 / Lazio 2023,#D9E7F5,#E1ECF7,1.0505,3,Below
+Nights,Lombardia 2024 / Lazio 2024,#D4E4F3,#E3EEF8,1.1026,3,Below
+Nights,Lazio 2023 / Lazio 2024,#E1ECF7,#E3EEF8,1.0176,3,Below
+Nights,Lombardia 2025 / Lazio 2025,#CFE1F2,#E7F0F9,1.1607,3,Below
+Nights,Lazio 2024 / Lazio 2025,#E3EEF8,#E7F0F9,1.0212,3,Below

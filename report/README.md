@@ -6,9 +6,9 @@
 - [Sources and licences](sources-and-licences.md) · [Chart credit examples](../data/README.md#chart-credits-for-the-report)
 - [Methodology and worked example](../docs/data-trail.md) · [Indicator definitions](../docs/indicator-options.md)
 - [Findings for Q1–Q4](#findings-by-research-question)
-- Visualisations and story
+- [Visualisations and story](../exercises/09-alternative-output/beyond-summer.md)
 - Answer and limits
-- [Exercises and evidence links](../exercises/README.md)
+- [Exercises and evidence links](../exercises/README.md) · [Accessibility report and figure descriptions](../exercises/exercise_11_accessibility_report.md)
 - Licence of this work (see the [proposed licence](../README.md#sources-and-licences), pending the author’s decision)
 - [Appendix A · Generative AI Usage](../ai/appendix-a.md)
 - Appendix B: Changes after feedback (optional)
@@ -36,13 +36,13 @@ Only 3 of 21 regions kept the same rank for arrivals across all six years. For n
 
 In **123 of 126 region-year observations**, June–August accounted for a larger share of annual overnight stays than of annual arrivals. The exceptions were Valle d’Aosta in 2020 and 2024 and Lazio in 2025.
 
-The [scatterplot](../visualisations/rawgraphs/summer_arrivals_vs_nights_scatterplot.jpg) shows that the two summer shares generally rise together. Comparing the unrounded percentages in the [regional table](../data/processed/regional_summer.csv) adds a practical point. Looking at check-ins alone would usually understate how concentrated overnight accommodation use was in summer. The data do not link individual arrivals to nights, so this finding cannot establish how long each guest stayed.
+The [Tableau scatterplot](../visualisations/tableau/summer_concentration_arrivals_vs_nights.png) shows that the two summer shares generally rise together. Comparing the unrounded percentages in the [regional table](../data/processed/regional_summer.csv) adds a practical point. Looking at check-ins alone would usually understate how concentrated overnight accommodation use was in summer. The data do not link individual arrivals to nights, so this finding cannot establish how long each guest stayed.
 
 ### Q4 · Do domestic and foreign tourists follow different seasonal patterns in Italy?
 
 In the [2022–2025 monthly profiles](../data/processed/residence_indices_2022_2025.csv), foreign nights peaked in July and domestic nights in August. In September, foreign nights were still 54% above their own monthly mean, compared with 10% for domestic nights. Each index compares a month with the same group’s mean month in that year, then averages across the four years.
 
-## Supplementary analysis
+## Further regional comparisons
 
 ### Regional comparisons by residence
 
@@ -52,14 +52,20 @@ In the [2022–2025 monthly profiles](../data/processed/residence_indices_2022_2
 
 In [Notebook 04](../notebooks/04_indicators_and_analysis.ipynb), Section 4.1, the average August index for nights in 2022–2025 was 1.56 in Lombardia, 2.25 in Liguria and 3.22 in Puglia. Puglia had the sharpest peak relative to its own monthly average. These indices do not rank the regions by tourism volume.
 
-### Winter tourism
+## Beyond Summer
+
+### [Winter tourism](../visualisations/matplotlib/italy_winter_nights_and_shares.png)
 
 Italy recorded 11.49 million winter nights in 2020/21 and 64.86 million in 2024/25. Winter’s share of [July–June nights](../docs/data-trail.md#winter-nights-in-202425) rose from 5.42% to 13.15%. Starting in 2022/23 instead reduces the increase from 7.73 to 0.74 percentage points. The first comparison includes an unusually quiet pandemic winter.
 
-From 2022/23 to 2024/25, winter nights increased in 20 of the 21 regions. The winter share rose in 19. In 2024/25 it ranged from 2.47% in Sardegna to 33.39% in Valle d’Aosta. These counts include all types of overnight stays, so I cannot isolate ski tourism.
+From 2022/23 to 2024/25, winter nights increased in 20 of the 21 regions. The winter share rose in 19. In the [2024/25 regional ranking](../visualisations/matplotlib/regional_winter_share_2024_25.png) it ranged from 2.47% in Sardegna to 33.39% in Valle d’Aosta. COVID-19 restrictions affected 2020/21. January and February 2025 follow ISTAT’s coverage expansion, whose effect on Eurostat nights is uncertain. These counts include all types of overnight stays, so I cannot isolate ski tourism.
 
-### Year-round balance
+### [Year-round balance](../visualisations/matplotlib/regional_overnight_cv.png)
 
 Piemonte had the lowest coefficient of variation for nights in 2020. Lazio had the lowest in every subsequent year, including 2024 (0.219). A lower CV means nights were spread more evenly across months. It does not measure tourism performance.
 
 The [2025 sensitivity comparison](../docs/data-trail.md#including-2025) shows why I treat changes across the coverage expansion cautiously. The data cannot isolate the effect of the change, and it is unclear whether Eurostat nights were affected.
+
+### What the national peak hides
+
+Italy’s national peak is in August. The [2024 regional profiles](../visualisations/matplotlib/three_tourism_calendars_2024.png) show why a single summer staffing plan would miss important differences. Calabria had its strongest demand in summer, Valle d’Aosta had a second busy period in winter and Lazio had comparatively steady overnight demand. A summer share alone cannot distinguish the latter two patterns.

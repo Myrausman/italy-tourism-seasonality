@@ -25,7 +25,7 @@ In [Notebook 03](../notebooks/03_descriptive_analysis.ipynb), I explored monthly
 
 One [finding](README.md#findings-by-research-question) I want to discuss is that overnight stays were more concentrated in summer than arrivals in **123 of 126 region-year observations**. This helps explain why I chose to compare both measures.
 
-For [Exercise 7](../exercises/exercise_7_visualisation_log.md), I tested three charts in Matplotlib and three in RAWGraphs. I kept five and dropped the RAWGraphs arrivals-only chart because the Matplotlib version also showed overnight stays. I’ll make a separate selection for the final report.
+For [Exercise 7](../exercises/exercise_7_visualisation_log.md), I tested three charts in Matplotlib and three in RAWGraphs. I kept five and dropped the RAWGraphs arrivals-only chart because the Matplotlib version also showed overnight stays. I later added four seasonal Matplotlib charts for Exercise 9 and the Tableau Cloud scatterplot for Q3. The log now covers 11 tests across three tools.
 
 For Exercise 8, I used the national trends to establish context for Q1. I compared regional rankings and the gap between measures for Q2 and Q3. I also compared the July peak for foreign nights with the August peak for domestic nights in the 2022–2025 national profiles for Q4. Regional differences by residence, the three-region comparison, winter results, year-round balance and sensitivity checks remain available as supplementary analysis.
 
@@ -35,9 +35,9 @@ An automated rerun reproduced the cleaned data, merged table, chart inputs and M
 
 ## What I’ll do next
 
-Exercises 9 and 10 remain optional and cover an alternative output and a communication plan.
+For [Exercise 9](../exercises/09-alternative-output/README.md), I selected the 90-second seasonal video. The story, captions and four stills are in the repository. The video and production files stay local. The latest [Beyond Summer story](../exercises/09-alternative-output/beyond-summer.md) adds five winters and year-round variation to the national and regional comparisons. Notebook 05 now includes a [ranking of all 21 regions](../visualisations/matplotlib/regional_winter_share_2024_25.png) by the share of July 2024–June 2025 overnight stays that fell in December–February. Automated checks against Eurostat reproduced 110 winter results and 126 regional CVs. I still need to listen to the narration, check the captions and decide on the output licence. Exercise 10 is an optional communication plan.
 
-1. **Choose my final charts.** I’ll include work from both Matplotlib and RAWGraphs and explain which question each chart answers. I can use the tables in Notebook 04 where a few numbers make the comparison clearer.
-2. **Complete Exercise 11.** I’ll check contrast and colour-blind accessibility, write alternative text and document any changes. If I use the scatterplot, I’ll make sure readers can distinguish the years without relying on colour alone.
+1. **Prepare the four selected charts.** I chose the three Matplotlib charts for national trends, regional summer shares and guest residence. The Tableau scatterplot replaces the earlier RAWGraphs experiment for Q3.
+2. **Complete [Exercise 11](../exercises/exercise_11_accessibility_report.md).** Automated checks flagged three Tableau marker colours and the horizontal tick labels. I’ll revise the Tableau export, verify the measurements personally and check the alternative text and chart legibility in the PDF. The [regional table](../exercises/11-checks/regional-shares.md) gives readers the percentages without relying on shading or tooltips.
 3. **Prepare my draft PDF.** I’ll follow the 2026/27 template, answer each question, show one worked calculation and link my exercise evidence in Section 8. I’ll also choose a compatible Creative Commons licence and credit the sources and tools for each chart.
 4. **Finish my AI appendix and submit the draft.** I’ll add the missing conversation records, explain why I used AI for restricted tasks and test the links. I’ll allow up to seven days for feedback before revising and submitting my final PDF.

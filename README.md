@@ -2,7 +2,13 @@
 
 Individual Data Visualization project · MSc in Data Science · University of Milano-Bicocca · 2026/27
 
-**Current stage** — [Exercises 1–8](exercises/README.md) are documented. [Exercise 8](exercises/08-research-questions.md) explains how the charts shaped the questions below. The next steps are figure selection, accessibility checks and the draft PDF. See the [progress report](report/progress.md).
+**Current stage** — [Exercise 11](exercises/exercise_11_accessibility_report.md) covers the four figures selected for the PDF, including the Tableau scatterplot. [Exercises 1–8](exercises/README.md) are documented. [Exercise 8](exercises/08-research-questions.md) explains how the charts shaped the questions below. The next steps are correcting contrast in Tableau, verifying the checks and preparing the draft PDF. See the [progress report](report/progress.md).
+
+## Is summer the whole story?
+
+Overnight stays in Italy peaked in August every year from 2020 through 2025. The [regional calendars](visualisations/matplotlib/three_tourism_calendars_2024.png) reveal three different patterns. Calabria had a sharp summer peak, Valle d’Aosta also had a busy winter and Lazio had the most even spread of nights in 2024.
+
+The [Exercise 9 story](exercises/09-alternative-output/beyond-summer.md) follows these differences from the [summer heatmaps](visualisations/matplotlib/regional_summer_concentration_2020_2025.png) through [five winters](visualisations/matplotlib/italy_winter_nights_and_shares.png) and [regional winter shares](visualisations/matplotlib/regional_winter_share_2024_25.png) to [year-round variation](visualisations/matplotlib/regional_overnight_cv.png).
 
 ## Current research questions
 
@@ -23,7 +29,7 @@ Q1 follows [monthly arrivals and overnight stays in Italy](data/processed/nation
 
 Regional planners need to know when guests check in and when they occupy accommodation. Calabria led both measures in all six years, but the rankings differed elsewhere. Summer accounted for a larger share of nights than arrivals in **123 of 126 region-year comparisons**. The [findings](report/README.md#findings-by-research-question) include the exceptions and the different peak months by residence.
 
-**Supplementary analysis**
+**Seasonal profiles and supplementary comparisons**
 
 [Notebook 04, Sections 4 and 5.2](notebooks/04_indicators_and_analysis.ipynb) retains the Lombardia, Liguria and Puglia comparison, year-round evenness, the 2025 sensitivity check, five complete winters and regional comparisons by residence. The [indicator notes](docs/indicator-options.md) explain the original choices.
 
@@ -37,8 +43,8 @@ Regional planners need to know when guests check in and when they occupy accommo
 | [Raw data](data/raw/) | Unchanged originals where redistribution is permitted |
 | [Data trail](docs/data-trail.md) | Follow each source through inspection, cleaning and analysis |
 | [Notebooks](notebooks/) | Ordered Python, pandas and Jupyter workflows for quality checks, cleaning and analysis |
-| [Processed data](data/processed/) | Prepared inputs for the three Exercise 7 visualisations |
-| [Exercise 7 figures](exercises/07-tools-and-libraries/README.md) | Matplotlib and RAWGraphs figures and the six-test visualisation log |
+| [Processed data](data/processed/) | Chart inputs for Exercises 7 and 9 |
+| [Exercise 7 figures](exercises/07-tools-and-libraries/README.md) | 11 tests across Matplotlib, RAWGraphs and Tableau Cloud |
 | [Report](report/README.md) | PDF outline, [About the data](report/about-the-data.md) and submission checks |
 | [AI log](ai/README.md) | Actual interactions, verification and conversation records for Appendix A |
 
@@ -85,7 +91,7 @@ The [methods and results](docs/indicator-options.md#notebook-04) explain how the
 
 ## Visualisation · Exercise 7
 
-[Notebook 05](notebooks/05_visualizations.ipynb) uses the [three prepared tables](data/processed/README.md) from Notebook 04. The [Exercise 7 log](exercises/exercise_7_visualisation_log.md) records three RAWGraphs and three Matplotlib tests. Five charts were kept. The dropped arrivals-only chart remains available for comparison.
+[Notebook 05](notebooks/05_visualizations.ipynb) uses the [five prepared tables](data/processed/README.md) from Notebook 04. The [Exercise 7 log](exercises/exercise_7_visualisation_log.md) records seven Matplotlib charts, three RAWGraphs experiments and one Tableau Cloud scatterplot. The PDF selection pairs the [Tableau scatterplot](visualisations/tableau/summer_concentration_arrivals_vs_nights.png) with the three original Matplotlib figures. Four additional Matplotlib charts support Exercise 9.
 
 ## Source checks
 
