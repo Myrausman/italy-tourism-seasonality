@@ -13,25 +13,31 @@ Based on the [official exercise template](https://elearning.unimib.it/mod/page/v
 
 | AI tool and model | Phase | Task | Level in the Learning Agreement |
 | --- | --- | --- | --- |
-| Codex (GPT-6) | Using AI | Help me fill in this personal statement | Allowed |
-| ChatGPT | Find | Suggest where to find monthly tourism datasets for Italian regions | Allowed |
-| Codex (GPT-6) | Clean | Explain errors in pandas or how a tool works | Encouraged |
-| Codex (GPT-6) | Clean | Help document transformations in the README | Encouraged |
-| Codex (GPT-6) | Clean | Suggest cleaning steps or code | Allowed |
-| Codex (GPT-6) | Analyze | Suggest alternative indicators or methods to compare | Encouraged |
-| Codex (GPT-6) | Analyze | Draft analysis code for a notebook | Allowed |
-| Codex (GPT-6) | Visualize | Propose chart types to compare | Encouraged |
-| Codex (GPT-6) | Visualize | Help write chart code | Allowed |
-| Codex (GPT-6) | Present | Help structure project documentation | Allowed |
+| ChatGPT (GPT-6) | Using AI | Help review and fill in my Personal Statement template | Allowed |
+| ChatGPT (GPT-6) | Find | Suggest sources for monthly tourism data for Italian regions | Allowed |
+| Codex (GPT-6) | Clean | Explain errors in Pandas or how a tool works | Encouraged |
+| Codex (GPT-6) | Clean | Help document data transformations | Encouraged |
+| Codex (GPT-6) | Clean | Suggest data cleaning steps or code | Allowed |
+| Codex (GPT-6) | Analyze | Suggest alternative indicators or methods | Encouraged |
+| Codex (GPT-6) | Analyze | Help write analysis code | Allowed |
+| Codex (GPT-6) | Visualize | Suggest different chart types | Encouraged |
+| Codex (GPT-6) | Visualize | Help write visualization code | Allowed |
+| ChatGPT (GPT-6) | Visualize | Give feedback on my completed charts | Encouraged |
 
-I will check suggested sources against the publisher's pages and compare the data before and after cleaning. I will choose the indicators and charts, rerun calculations, compare charts with their source tables and verify written claims. I need to be able to explain these decisions in the oral examination.
+I plan to use AI mainly for guidance and technical support. I will verify the suggested data sources, check the results of data cleaning and analysis, and compare the visualizations with the original data.
+
+I will make the final decisions myself and make sure that I can understand and explain every step of my project.
+
+If my plan changes, I will declare my actual use of AI in the Generative AI Usage appendix.
 
 ## 3. How I will keep track of my conversations
 
 - [X] As links to the conversations
 - [ ] As exports saved in my repository
 
-I will keep links to full conversations in my [AI usage log](../ai/README.md) and include the corresponding links in Appendix A.
+Where in my repository — [ai/README.md](../ai/README.md)
+
+I will maintain links to the complete AI conversations in my repository and include the relevant links in Appendix A of my final project work.
 
 I have watched all three parts of M2.07.
 
@@ -42,6 +48,8 @@ I have watched all three parts of M2.07.
 - [X] I understand that the Learning Agreement may be revised during the course.
 
 ## 5. Comments on the levels (optional)
+
+No comments.
 
 ## Date and version
 

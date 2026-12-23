@@ -5,14 +5,18 @@ Data Visualization · 2026/27 · 23 December 2026
 
 **Working draft.** Eight chart exports have been checked. The [tagged chart PDF](../report/checked-charts.pdf) is a review copy. All 24 tick labels on the revised Tableau export meet the 4.5:1 reference. The final project PDF and personal verification are outstanding.
 
-Chart numbers follow the eight-page review PDF.
+Can readers identify a seasonal peak, compare regions and distinguish years when colours look alike? I checked all eight figures. Chart numbers follow the accessibility review PDF.
 
 - **Six main project visualisations** in presentation order are national trends (1), regional summer shares (2), the Tableau comparison (4), guest residence (3), regional winter shares (6) and three calendars (8).
 - **Two supplementary visualisations** cover national winter trends (5) and monthly variation (7). Both remain in Exercise 9.
 
 Original chart files are preserved for comparison. [Exercise 7](exercise_7_visualisation_log.md) covers the earlier experiments.
 
-## Checks and evidence
+## What changed
+
+Five Matplotlib figures now have clearer labels or reference lines. All 378 numbers printed on the two revised heatmaps meet the text reference, including in the colour simulations. In the Tableau scatterplot, all six marker colours pass. After the font change, all 24 axis labels pass the 4.5:1 reference. The lowest measured contrast is 12.45:1.
+
+## How I checked the figures
 
 The [course brief](https://elearning.unimib.it/mod/page/view.php?id=1731170) uses 4.5:1 for regular text and 3:1 for large text and essential graphics as reference values. All text here uses 4.5:1. The [Python checker](../scripts/check_accessibility.py) uses Pillow and NumPy to sample exported PNGs. It divides the lighter linear sRGB luminance plus 0.05 by the darker plus 0.05. Decisions use unrounded ratios.
 
@@ -23,7 +27,7 @@ Colorspacious 1.1.2 simulated protanopia, deuteranopia and tritanopia using seve
 - [All 126 summer comparisons](11-checks/regional-shares.md) give the percentages and gaps without requiring a tooltip. The [processed tables](../data/processed/README.md) document the sources. The [seasonal checks](../scripts/check_seasons.py) independently recompute the 110 winter results and 126 CVs from archived Eurostat totals.
 - [Print figures](../visualisations/checked/) come from [Notebook 05](../notebooks/05_visualizations.ipynb). The two heatmaps use the same increasing blue scale with a gap in the middle tones to keep black and white labels legible. Use numbers to compare close values.
 
-## Chart 1 — August led for nights in all six years
+## Chart 1 — Monthly arrivals and nights
 
 **Main PDF** · [Q1 · National peaks](../visualisations/matplotlib/italy_monthly_tourism_2020_2025.png)
 
@@ -37,7 +41,7 @@ Colorspacious 1.1.2 simulated protanopia, deuteranopia and tritanopia using seve
 
 **Decision.** Retained the original chart. The pale guides (1.19:1 against white) are optional because the axes and peak labels carry the comparison.
 
-## Chart 2 — Calabria led both measures every summer
+## Chart 2 — Regional summer concentration
 
 **Main PDF** · [Q2 and Q3 · Summer concentration](../visualisations/checked/regional_summer_concentration_2020_2025.png) · [Original](../visualisations/matplotlib/regional_summer_concentration_2020_2025.png)
 
@@ -51,7 +55,7 @@ Colorspacious 1.1.2 simulated protanopia, deuteranopia and tritanopia using seve
 
 **Decision.** Added bold percentages and adjusted the blue scale to avoid the middle shades that weakened the labels. Compare small differences using the full-precision data.
 
-## Chart 3 — Foreign nights peaked one month earlier
+## Chart 3 — Overnight stays by guest residence
 
 **Main PDF** · [Q4 · Guest residence](../visualisations/checked/overnight_stays_by_residence_2022_2025.png) · [Original](../visualisations/matplotlib/overnight_stays_by_residence_2022_2025.png)
 
@@ -65,7 +69,7 @@ Colorspacious 1.1.2 simulated protanopia, deuteranopia and tritanopia using seve
 
 **Decision.** Added white separation at crossings and direct labels at the July and August peaks. The dotted line marks an average month.
 
-## Chart 4 — Summer took a larger share of nights in 123 of 126 cases
+## Chart 4 — Summer arrivals versus overnight stays
 
 **Main PDF** · [Q3 · Comparing summer shares](../visualisations/tableau/summer_concentration_arrivals_vs_nights.png) · [Earlier unequal scales](../visualisations/tableau/history/unequal-axis-ranges.png) · [Original](../visualisations/tableau/history/original.png)
 
@@ -98,7 +102,7 @@ The Python checker sampled the centres of the six legend swatches and confirmed 
 
 **Decision.** I chose the equal-scale export for Q3. The earlier plot spread points farther apart but used different axis ranges. The new 2024 asterisk improves from 2.78:1 to 7.58:1 on white. Both axes now have the same scale and all 126 observations fit. The earlier horizontal labels measured 4.48:1. I retained the darker labels and exported the chart with both axes on white.
 
-## Chart 5 — Winter’s share rose from 5.42% to 13.15%
+## Chart 5 — Five winters in Italy
 
 **Supplementary** · [Seasonal comparison · Five winters](../visualisations/matplotlib/italy_winter_nights_and_shares.png)
 
@@ -112,7 +116,7 @@ The Python checker sampled the centres of the six legend swatches and confirmed 
 
 **Decision.** Retained the original. The shared starting point and the labels at the bar ends make the zero-line colour unnecessary for reading the values.
 
-## Chart 6 — Winter accounted for one night in three in Valle d’Aosta
+## Chart 6 — Regional winter shares in 2024/25
 
 **Main PDF** · [Seasonal comparison · 2024/25](../visualisations/checked/regional_winter_share_2024_25.png) · [Original](../visualisations/matplotlib/regional_winter_share_2024_25.png)
 
@@ -126,7 +130,7 @@ The Python checker sampled the centres of the six legend swatches and confirmed 
 
 **Decision.** Brought the Italy reference line in front of the bars and added a white edge to separate it from each fill. The national share is labelled above the line.
 
-## Chart 7 — Lazio had the most even spread of nights from 2021 to 2025
+## Chart 7 — Monthly variation in overnight stays
 
 **Supplementary** · [Seasonal comparison · Monthly variation](../visualisations/checked/regional_overnight_cv.png) · [Original](../visualisations/matplotlib/regional_overnight_cv.png)
 
@@ -140,7 +144,7 @@ The Python checker sampled the centres of the six legend swatches and confirmed 
 
 **Decision.** Replaced the fixed label threshold with a choice based on the fill’s luminance, adjusted the blue scale, made the numbers bold and darkened the outlines.
 
-## Chart 8 — Three regions followed different calendars in 2024
+## Chart 8 — Three tourism calendars in 2024
 
 **Main PDF** · [Seasonal comparison · Monthly profiles](../visualisations/checked/three_tourism_calendars_2024.png) · [Original](../visualisations/matplotlib/three_tourism_calendars_2024.png)
 
@@ -158,7 +162,7 @@ The Python checker sampled the centres of the six legend swatches and confirmed 
 
 The [file list](11-checks/exports.json) records the exact filenames, SHA-256 digests and short descriptions. The eight review pages were rendered for inspection. Each embedded RGB image matched the corresponding PNG pixel for pixel. All eight short descriptions were present as figure tags. The PDF also includes visible descriptions and links to the regional table.
 
-Run these checks from the repository root with Pillow, NumPy, Colorspacious and PyMuPDF installed.
+The [PDF checker](../scripts/check_chart_pdf.py) compares the exported figures and alternative text with the recorded versions. Run these checks from the repository root with Pillow, NumPy, Colorspacious and PyMuPDF installed.
 
 ```sh
 python scripts/check_seasons.py

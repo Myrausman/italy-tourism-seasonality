@@ -1,6 +1,6 @@
 # Exercise 7 – Visualisation Tools and Experiments
 
-I tested 11 charts using RAWGraphs, Matplotlib and Tableau Cloud. The [figure index](07-tools-and-libraries/README.md) links each chart to its current use. The original paper sketch and all test exports are still available.
+I tested 11 charts using RAWGraphs, Matplotlib and Tableau Cloud. The first six tests appear in the initial log. I later added four seasonal charts and a Tableau scatterplot. Exercise 11 checks all eight figures retained for the project and video. The original paper sketch and all test exports are still available.
 
 ## Final chart selection
 
@@ -8,7 +8,7 @@ I tested 11 charts using RAWGraphs, Matplotlib and Tableau Cloud. The [figure in
 
 **For the [Exercise 9 video](09-alternative-output/README.md)**, I reused the national series and regional heatmaps, then added four charts (7–10) to examine winter and monthly variation.
 
-**Two supplementary figures.** I kept the national winter trend (7) for pandemic context. The regional ranking answers the geographical question more directly. The coefficient of variation heatmap (9) compares six years, while the calendars show when peaks occurred in 2024. Exercise 11 covers all eight figures.
+**Two supplementary figures.** I kept the national winter trend (7) for pandemic context. The regional ranking answers the geographical question more directly. The coefficient of variation heatmap (9) compares six years, while the calendars show when peaks occurred in 2024. The [figure index](07-tools-and-libraries/README.md) connects these tests to the eight review pages.
 
 **Three earlier experiments.** I retained the RAWGraphs bars (1) for exploration, dropped the arrivals-only chart (2) and replaced the colour-only scatterplot (3) with Tableau. All three original exports remain available.
 

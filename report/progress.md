@@ -31,7 +31,7 @@ For Exercise 8, I used the national trends to establish context for Q1. I compar
 
 ## What I still need to verify
 
-An automated rerun reproduced the cleaned data, merged table, chart inputs and Matplotlib figures exactly. A separate calculation also checked all 110 winter results. I still need to verify the AI-assisted findings myself, including the 123 out of 126 comparison, and record how I checked them in [Appendix A](../ai/appendix-a.md).
+All seven notebooks ran in a separate repository copy. The cleaned data, merged table, chart inputs, Matplotlib figures and accessibility measurements matched the saved files exactly. The eight review figures and their alternative text passed the automated PDF check. I still need to verify the AI-assisted findings myself, including the 123 out of 126 comparison, and record how I checked them in [Appendix A](../ai/appendix-a.md).
 
 ## Presentation progress
 

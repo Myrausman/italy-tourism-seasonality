@@ -11,15 +11,17 @@
 
 ## 1. Cleaning plan
 
-### About my data
+### What I needed from the data
 
-I am comparing when guests arrive with when they spend nights in accommodation. One guest staying five nights contributes one arrival and five nights. The two regional files cover the same 21 areas. The national file gives Italy’s overnight stays for every month from January 2020 to December 2025. I use all 72 months to check the regional figures. Selecting winter months for Q3 is a later analysis step. Both regional files cover the same period. I kept the Lombardia and Piemonte provincial files for [Exercise 2](02-ckan.md) only.
+A guest who checks in once and stays five nights contributes one arrival and five nights. I needed both measures to see whether summer accounts for a larger share of nights than of arrivals.
+
+I used three files covering January 2020 to December 2025. Each row represents one destination, one month and one residence group. The regional files cover 21 areas because Trento and Bolzano/Bozen are reported separately. The national file lets me check the regional figures for all 72 months. I kept the Lombardia and Piemonte provincial files for [Exercise 2](02-ckan.md) only.
 
 | Original dataset | Publisher | Rows | Columns | Purpose |
 | --- | --- | ---: | ---: | --- |
-| [Regional nights](../data/raw/eurostat/2026-12-16/tour_occ_nin2m.csv) | Eurostat | 4,536 | 12 | Regional comparisons for Q1–Q4 |
-| [National nights](../data/raw/eurostat/2026-12-16/tour_occ_nim.csv) | Eurostat | 216 | 11 | Monthly national totals, regional checks and Q3 |
-| [Regional arrivals](../data/raw/istat/2026-12-17/arrivals.csv) | ISTAT | 4,536 | 30 | Compare summer arrivals and nights for Q1 |
+| [Regional nights](../data/raw/eurostat/2026-12-16/tour_occ_nin2m.csv) | Eurostat | 4,536 | 12 | Regional shares for Q2–Q3 and aggregated totals for Q1 and Q4 |
+| [National nights](../data/raw/eurostat/2026-12-16/tour_occ_nim.csv) | Eurostat | 216 | 11 | Cross-checks for Q1 and Q4 and the five complete winters |
+| [Regional arrivals](../data/raw/istat/2026-12-17/arrivals.csv) | ISTAT | 4,536 | 30 | National arrivals for Q1 and regional summer shares for Q2–Q3 |
 
 ### Initial inspection
 
@@ -55,7 +57,7 @@ I kept the dated raw files unchanged. Each notebook creates a working copy and a
 | 4 | Checked original columns for blanks and missing markers. Empty fields were already excluded in step 1. | 0 partially missing columns, 0 imputations | No file change |
 | 5 | Confirmed that `I551-I553` and `551_553` each describe one combined accommodation group. | 0 cells split | No file change |
 | 6 | Checked area and residence codes for outer spaces and unexpected case. | 0 corrections | No file change |
-| 7 | Used [matching area names](../docs/data-trail.md#istat-arrivals-for-q1) to map ISTAT `ITD1–ITD5 → ITH1–ITH5` and `ITE1–ITE4 → ITI1–ITI4` in order. | 9 areas × 72 months × 3 groups = 1,944 cells | Clean in memory, original codes retained in working copy |
+| 7 | Used [matching area names](../docs/data-trail.md#istat-arrivals) to map ISTAT `ITD1–ITD5 → ITH1–ITH5` and `ITE1–ITE4 → ITI1–ITI4` in order. | 9 areas × 72 months × 3 groups = 1,944 cells | Clean in memory, original codes retained in working copy |
 | 8 | Checked the final key `geo + period + residence`, totals and coverage. | 9,288 rows checked, 0 duplicates removed | No file change |
 | 9 | Saved three separate four-column CSVs after review. | All 9,288 rows retained | Dated raw files → cleaned v1 |
 
@@ -71,7 +73,7 @@ I kept the dated raw files unchanged. Each notebook creates a working copy and a
 | [National nights](../data/raw/eurostat/2026-12-16/tour_occ_nim.csv) | [02b](../notebooks/02b_clean_eurostat_national.ipynb) | [national_nights.csv](../data/cleaned/v1/national_nights.csv) |
 | [Regional arrivals](../data/raw/istat/2026-12-17/arrivals.csv) | [02c](../notebooks/02c_clean_istat_arrivals.ipynb) | [regional_arrivals.csv](../data/cleaned/v1/regional_arrivals.csv) |
 
-Each cell shows **before → after**.
+I kept every observation. The reduction in columns reflects the metadata I left in the original files and the two date fields I combined in the regional nights file. Each cell shows **before → after**.
 
 | Quality measure | Regional nights | National nights | Regional arrivals |
 | --- | ---: | ---: | ---: |
@@ -113,7 +115,7 @@ Run `python exercises/check_v1.py` from the repository root with pandas installe
 | National nights 201 | IT, 2024-10, TOTAL | IT, 2024-10, TOTAL | 31,416,979 → 31,416,979 |
 | Regional arrivals 1334 | ITD3, 2023-03, IT | ITH3, 2023-03, DOM | 463,466 → 463,466 |
 
-All 9,288 counts matched. Domestic and foreign counts added up to the total for every destination-month. Regional nights summed to the national figure in all 216 month and residence combinations. The [exploration notebook](../notebooks/01_initial_exploration.ipynb) checks the raw files in section 3.3. The script repeats the comparison on v1. Both found zero differences in 72 domestic, 72 foreign and 72 total comparisons. The two regional files have identical sets of 4,536 keys. Exercise 4 ended with three separate cleaned tables. [Exercise 6](06-merge-log.md) subsequently joined the two regional tables.
+For example, the March 2023 record for domestic arrivals in Veneto changed from `ITD3` and `IT` to `ITH3` and `DOM`. The count stayed at 463,466. All 9,288 counts matched. Domestic and foreign counts added up to the total for every destination-month. Regional nights summed to the national figure in all 216 month and residence combinations. The [exploration notebook](../notebooks/01_initial_exploration.ipynb) checks the raw files in section 3.3. The script repeats the comparison on v1. Both found zero differences in 72 domestic, 72 foreign and 72 total comparisons. The two regional files have identical sets of 4,536 keys. Exercise 4 ended with three separate cleaned tables. [Exercise 6](06-merge-log.md) subsequently joined the two regional tables.
 
 I ran the cleaning cells and reviewed their outputs. Codex helped with pandas, metadata, documentation and verification. Codex also reproduced the four notebooks in a separate folder and obtained byte-identical exports. The [AI log](../ai/README.md) distinguishes these automated checks from my own review.
 

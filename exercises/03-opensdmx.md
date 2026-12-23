@@ -1,8 +1,12 @@
 # Exercise 3 · Retrieving tourism statistics with OpenSDMX
 
-**16 December 2026** · Extraction and coverage checks completed under the available exercise description. Independent student verification remains pending.
+**16–17 December 2026** · Extraction and coverage checks completed under the available exercise description. Independent student verification remains pending.
 
-## Choosing the tables
+## Which series did I need?
+
+I needed arrivals and overnight stays for the same destinations and months. I also wanted an independently published national total to check the sum of regional nights.
+
+## Eurostat overnight stays
 
 Searching Eurostat with `uvx opensdmx@0.35.0 search "nights spent"` identified the regional table. The project's two selected tables provide a regional comparison and a directly published national series. Eurostat's [occupancy methodology](https://ec.europa.eu/eurostat/cache/metadata/en/tour_occ_esms.htm) defines overnight stays by guest and night. A guest staying three nights contributes three overnight stays.
 
@@ -62,11 +66,11 @@ In the two browser links above, match the unit, accommodation category and resid
 
 See the [source register](../data/README.md) for attribution and reuse terms.
 
-## ISTAT arrivals for Q1
+## ISTAT arrivals
 
 On 17 December 2026 OpenSDMX 0.35.0 retrieved [monthly guest arrivals](../data/raw/istat/2026-12-17/arrivals.csv) from ISTAT flow `122_54_DF_DCSC_TUR_3` (IT1, version 1.0). The [download script](../scripts/download_istat.py) selects provider `istat`, checks the dimension order in the [structure and code lists](../data/raw/istat/2026-12-17/metadata.xml), builds the key with `make_url_key` and uses `sdmx_request` to preserve the original response. The [manifest](../data/raw/istat/2026-12-17/manifest.json) records filters, URLs, UTC times and SHA-256 checksums.
 
-The request selects monthly unadjusted arrivals (`AR`) in accommodation group `551_553` across 21 areas, January 2020 through December 2025. In `COUNTRY_RES_GUESTS`, `IT` means residents of Italy, `WRL_X_ITA` residents abroad and `WORLD` all origins. Use only `WORLD` for Q1. Keep the original ISTAT codes until [geographical alignment](../docs/data-trail.md#istat-arrivals-for-q1).
+The request selects monthly unadjusted arrivals (`AR`) in accommodation group `551_553` across 21 areas, January 2020 through December 2025. In `COUNTRY_RES_GUESTS`, `IT` means residents of Italy, `WRL_X_ITA` residents abroad and `WORLD` all origins. Use only `WORLD` for overall arrivals in Q1–Q3. It already includes both residence groups. Keep the original ISTAT codes until [geographical alignment](../docs/data-trail.md#istat-arrivals).
 
 The [offline check](../scripts/validate_istat.py) found 4,536 observations, one per area, month and residence category. All counts were present and numeric. All 1,512 residence sums matched the published totals. All `OBS_STATUS` fields were blank. Independent student review remains pending.
 

@@ -18,7 +18,7 @@ Q1 follows national monthly arrivals and nights from 2020 to 2025. Q2 and Q3 com
 
 The [initial checks](../notebooks/01_initial_exploration.ipynb) found all 72 months in every series, with no missing counts or duplicate observation keys. Both Eurostat status fields were blank throughout. Domestic and foreign nights added up to the published total in every comparison. The 21 regional totals matched Italy’s national figure in each month.
 
-The [ISTAT checks](../exercises/03-opensdmx.md#istat-arrivals-for-q1) found that domestic and foreign arrivals matched the published totals in all 1,512 area-months. Sixteen columns were entirely blank, including status and notes. All arrival counts were present.
+The [ISTAT checks](../exercises/03-opensdmx.md#istat-arrivals) found that domestic and foreign arrivals matched the published totals in all 1,512 area-months. Sixteen columns were entirely blank, including status and notes. All arrival counts were present.
 
 [Italy’s metadata, sections 5, 13 and 15](https://ec.europa.eu/eurostat/cache/metadata/EN/tour_occ_esmssp_it.htm), describe how provisional figures can be estimated when providers do not respond and how changes in accommodation classifications can interrupt regional series. The report refers to 2021. It does not identify which observations, if any, were affected across 2020–2025. Blank flags and matching totals cannot rule out these issues.
 

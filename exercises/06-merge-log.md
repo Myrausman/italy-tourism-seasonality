@@ -4,7 +4,7 @@ Each row in the [merged CSV](../data/merged/regional_arrivals_nights.csv) pairs 
 
 ## Why I chose this merge
 
-My first research question asks whether the regions with the highest summer share of arrivals also have the highest summer share of overnight stays. A guest who checks in once and stays five nights contributes one arrival and five nights. Pairing these measures lets me compare their seasonal patterns for the same areas and months.
+The [revised questions](08-research-questions.md) ask which regions have the highest summer shares (Q2) and how arrivals compare with nights (Q3). A guest who checks in once and stays five nights contributes one arrival and five nights. Pairing these measures lets me compare their seasonal patterns for the same areas and months.
 
 I chose the two regional series because they supply both measures. The suggested NUTS 2 boundary file would supply shapes for a map. That can be a separate step if I map the results. I kept national nights separate because the national figure covers all 21 destinations combined.
 
@@ -43,7 +43,7 @@ Run `python scripts/merge_regional.py --check` from the repository root with pan
 2. Keep every key in the full outer join. The temporary `_merge` column identifies matches (`both`), arrivals alone (`left_only`) and nights alone (`right_only`). If any key appears on only one side, the script prints the affected keys and stops before export.
 3. Check every combination of the 21 areas in the [crosswalk](../data/istat_eurostat_crosswalk.csv), 72 months and three residence groups. Save `geo`, `period`, `residence`, `arrivals` and `nights`. Reopen the CSV and compare each measure with its cleaned source.
 
-## 2. Merge results
+## 2. Counts after the merge
 
 | Check | Initial join | Saved CSV checked against both inputs |
 | --- | ---: | ---: |
@@ -61,11 +61,11 @@ Run `python scripts/merge_regional.py --check` from the repository root with pan
 
 No corrections were needed. [Exercise 4](04-cleaning-report.md) had already aligned the destination codes, month formats and residence labels. No rows were dropped or recoded. Both cleaned files had identical checksums before and after the merge.
 
-## 4. Verification
+## 4. Final checks
 
 The saved file covers 21 destinations × 72 months (January 2020 through December 2025) × 3 residence groups = **4,536 observations**. Every combination occurs once. The script reopened the CSV and compared all 4,536 arrivals and all 4,536 overnight stays with their source records by key. All values agreed.
 
-### Using the merged file for Q1
+### Using the merged file for Q2 and Q3
 
 I kept all residence groups so that the merge also checks domestic and foreign records. For the overall comparison, selecting `TOTAL` leaves 21 × 72 = **1,512 destination-months**. Within each destination and year, divide June–August arrivals by annual arrivals and repeat for nights. Multiply each result by 100. In [Calabria in 2024](../docs/data-trail.md#calabria-in-2024), the shares were 59.43% for arrivals and 72.33% for nights.
 
@@ -73,7 +73,7 @@ The join pairs monthly aggregates. It cannot link individual guests to their sta
 
 ### Five records for a manual check
 
-The script selected these rows with `sample(n=5, random_state=42)`. Find each key in both input files and compare the two counts.
+For example, Marche (`ITI3`) recorded 381,552 arrivals and 1,565,168 nights across all residence groups in June 2022. The script selected these rows with `sample(n=5, random_state=42)`. Find each key in both input files and compare the two counts.
 
 | geo | period | residence | arrivals | nights |
 | --- | --- | --- | ---: | ---: |

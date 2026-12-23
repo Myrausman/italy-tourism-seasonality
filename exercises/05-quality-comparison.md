@@ -4,6 +4,10 @@ Maira Usman · Data Visualization 2026/27 · University of Milano-Bicocca
 
 Exercise 5 · [PDF report](05-quality-comparison.pdf)
 
+**Summary**
+
+I wanted to know how much confidence I could place in the summer shares for the 21 areas. A file can contain every month and still miss accommodation providers. I use ISTAT’s assessment to interpret who is covered in the arrivals survey and Eurostat’s to understand how monthly nights are validated. I need both because my question compares two measures.
+
 ## 1. Introduction
 
 My project, Beyond Summer: Visualizing Tourism Seasonality Across Italian Regions (2020–2025), uses monthly regional tourist arrivals from ISTAT and monthly overnight stays from Eurostat. The regional data cover 21 Italian geographical areas from January 2020 to December 2025.

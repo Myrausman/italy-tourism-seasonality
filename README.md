@@ -25,7 +25,7 @@ The [Exercise 9 story](exercises/09-alternative-output/beyond-summer.md) follows
 - **Q3** How do summer concentration patterns differ between guest arrivals and overnight stays?
 - **Q4** Do domestic and foreign tourists follow different seasonal patterns in Italy?
 
-Q1 follows [monthly arrivals and overnight stays in Italy](data/processed/national_monthly.csv) from January 2020 through December 2025. Q2 and Q3 answer the primary question. I divide June–August [ISTAT arrivals](docs/data-trail.md#istat-arrivals-for-q1) and Eurostat overnight stays by their respective calendar-year totals for each of 21 Italian NUTS 2 areas, with Trento and Bolzano/Bozen separate. I rank the shares separately each year from 2020 to 2025 and compare them before rounding. For Q4, I compare domestic and foreign overnight stays using [national monthly indices](data/processed/residence_indices_2022_2025.csv) averaged over 2022–2025.
+Q1 follows [monthly arrivals and overnight stays in Italy](data/processed/national_monthly.csv) from January 2020 through December 2025. Q2 and Q3 answer the primary question. I divide June–August [ISTAT arrivals](docs/data-trail.md#istat-arrivals) and Eurostat overnight stays by their respective calendar-year totals for each of 21 Italian NUTS 2 areas, with Trento and Bolzano/Bozen separate. I rank the shares separately each year from 2020 to 2025 and compare them before rounding. For Q4, I compare domestic and foreign overnight stays using [national monthly indices](data/processed/residence_indices_2022_2025.csv) averaged over 2022–2025.
 
 **Why it matters**
 
@@ -99,7 +99,7 @@ The [methods and results](docs/indicator-options.md#notebook-04) explain how the
 
 ## Source checks
 
-Run `python3 scripts/validate_istat.py` to check the [ISTAT snapshot](data/raw/istat/2026-12-17/). See [Exercise 3](exercises/03-opensdmx.md#istat-arrivals-for-q1) for download instructions.
+Run `python3 scripts/validate_istat.py` to check the [ISTAT snapshot](data/raw/istat/2026-12-17/). See [Exercise 3](exercises/03-opensdmx.md#istat-arrivals) for download instructions.
 
 Run `python3 scripts/validate_eurostat.py` to check the archived Eurostat snapshot offline. The [OpenSDMX guide](exercises/03-opensdmx.md) explains how to download a fresh copy and reproduce the checks.
 

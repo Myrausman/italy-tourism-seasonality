@@ -8,7 +8,7 @@ Use this page for the methodology section. The [source register](../data/README.
 | --- | --- | --- | --- |
 | [Eurostat regional](../data/raw/eurostat/2026-12-16/tour_occ_nin2m.csv) | [OpenSDMX script](../scripts/download_eurostat.py) | Sections 1 and 3 | Q1–Q4, 21 NUTS 2 areas. Combine year in `TIME_PERIOD` with `month`. |
 | [Eurostat Italy](../data/raw/eurostat/2026-12-16/tour_occ_nim.csv) | [OpenSDMX script](../scripts/download_eurostat.py) | Sections 2 and 3 | National checks and supplementary winter analysis. `TIME_PERIOD` already contains year and month. |
-| [ISTAT guest arrivals](../data/raw/istat/2026-12-17/arrivals.csv) | [OpenSDMX script](../scripts/download_istat.py) | Section 4 · [Coverage checks](../exercises/03-opensdmx.md#istat-arrivals-for-q1) | Q1–Q3, all origins (`WORLD`) |
+| [ISTAT guest arrivals](../data/raw/istat/2026-12-17/arrivals.csv) | [OpenSDMX script](../scripts/download_istat.py) | Section 4 · [Coverage checks](../exercises/03-opensdmx.md#istat-arrivals) | Q1–Q3, all origins (`WORLD`) |
 
 The section numbers refer to the [exploration notebook](../notebooks/01_initial_exploration.ipynb). The [Eurostat checks](../scripts/validate_eurostat.py) also run directly on the archived extracts.
 
@@ -69,7 +69,7 @@ To reproduce the comparison for Calabria, use the same region and residence filt
 
 Across all 21 regions the peak month remained unchanged for each measure. The degree of concentration still varied. Calabria’s mean summer share of nights fell by 1.14 percentage points using unrounded values. The overlapping periods show sensitivity to including 2025. They cannot isolate the effect of changes in coverage, and it remains unclear whether Eurostat nights reflect the same expansion as ISTAT arrivals.
 
-## ISTAT arrivals for Q1
+## ISTAT arrivals
 
 On 16 December 2026 Codex checked the [ISTAT accommodation survey](https://www.istat.it/informazioni-sulla-rilevazione/movimento-dei-clienti-negli-esercizi-ricettivi/) as a candidate. OpenSDMX identified monthly flow `122_54_DF_DCSC_TUR_3`. The coverage check used temporary responses from the ISTAT SDMX API. Maira chose to compare both measures. The [17 December snapshot](../data/raw/istat/2026-12-17/) includes all three residence categories. The links below describe the earlier total-only comparison.
 
