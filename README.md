@@ -1,10 +1,10 @@
 # Beyond Summer: Visualizing Tourism Seasonality Across Italian Regions (2020–2025)
 
-**[Watch Beyond Summer (90 seconds)](https://raw.githubusercontent.com/Myrausman/italy-tourism-seasonality/main/exercises/09-alternative-output/beyond-summer-seasons.mp4)** · [Video story and script](exercises/09-video-story-and-script.pdf) · [English captions](exercises/09-alternative-output/seasons.srt) · [All 11 exercise PDFs](exercises/README.md)
+**[Watch Beyond Summer (90 seconds)](https://raw.githubusercontent.com/Myrausman/italy-tourism-seasonality/main/exercises/09-alternative-output/beyond-summer-seasons.mp4)** · [Video story and script](exercises/09-video-story-and-script.pdf) · [English captions](exercises/09-alternative-output/seasons.srt) · [10 exercise PDFs](exercises/README.md)
 
 Individual Data Visualization project · MSc in Data Science · University of Milano-Bicocca · 2026/27
 
-**Current stage** — [Exercise 11](exercises/11-accessibility-report.pdf) covers the six figures selected for the PDF and two supplementary figures. The [chart review PDF](report/checked-charts.pdf) includes the revised Tableau scatterplot. [Exercises 1–8](exercises/README.md) are documented. The Exercise 9 video is available in the repository and the [Exercise 10 plan](exercises/10-communication-plan.pdf) is in draft. [Exercise 8](exercises/08-research-questions.pdf) explains how the charts shaped the questions below. The next steps are personally verifying the measurements and preparing the draft PDF. See the [progress report](report/progress.md).
+**Current stage** — [Exercise 11](exercises/11-accessibility-report.pdf) covers the six figures selected for the PDF and two supplementary figures. The [chart review PDF](report/checked-charts.pdf) includes the revised Tableau scatterplot. [Exercises 1–8](exercises/README.md) are documented. The Exercise 9 video is available in the repository. [Exercise 8](exercises/08-research-questions.pdf) explains how the charts shaped the questions below. The next steps are personally verifying the measurements and preparing the draft PDF. See the [progress report](report/progress.md).
 
 ## Is summer the whole story?
 

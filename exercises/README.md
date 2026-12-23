@@ -2,7 +2,7 @@
 
 Maira Usman · Data Visualization 2026/27 · University of Milano-Bicocca
 
-Each exercise has one PDF. Exercise 9 includes a video and English captions. The [project progress report](../report/progress.md) records the remaining checks.
+The ten reports cover Exercises 1–9 and 11. I skipped optional Exercise 10. Exercise 9 includes a video and English captions. The [project progress report](../report/progress.md) records the remaining checks.
 
 | No. | Exercise | Course status |
 | --- | --- | --- |
@@ -15,7 +15,6 @@ Each exercise has one PDF. Exercise 9 includes a video and English captions. The
 | 07 | [Visualisation experiments and selection](07-visualisation-experiments.pdf) | Mandatory |
 | 08 | [How my research questions changed](08-research-questions.pdf) | Optional |
 | 09 | [Beyond Summer · Video story and narration script](09-video-story-and-script.pdf) | Optional |
-| 10 | [Communication plan (draft)](10-communication-plan.pdf) | Optional |
 | 11 | [Accessibility report for eight charts](11-accessibility-report.pdf) | Mandatory |
 
 ## Exercise 9
