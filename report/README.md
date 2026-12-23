@@ -1,7 +1,7 @@
 # Final PDF outline
 
 - Cover
-- [Research questions and draft audience context](../README.md#current-research-questions)
+- [Research questions](../README.md#current-research-questions) and [draft communication plan](../exercises/10-communication-plan.md)
 - [About the data](about-the-data.md) · [Cleaning report](../exercises/04-cleaning-report.md) · [Quality comparison](../exercises/05-quality-comparison.pdf) · [Merge log](../exercises/06-merge-log.md)
 - [Sources and licences](sources-and-licences.md) · [Chart credit examples](../data/README.md#chart-credits-for-the-report)
 - [Methodology and worked example](../docs/data-trail.md) · [Indicator definitions](../docs/indicator-options.md)
@@ -9,12 +9,16 @@
 - [Visualisations and story](../exercises/09-alternative-output/beyond-summer.md)
 - Answer and limits
 - [Exercises and evidence links](../exercises/README.md) · [Accessibility report and figure descriptions](../exercises/exercise_11_accessibility_report.md)
-- Licence of this work (see the [proposed licence](../README.md#sources-and-licences), pending the author’s decision)
+- [Licence of this work](../LICENSE.md) · © 2026 Maira Usman · [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/) for original content and [MIT](../LICENSE) for original code. Source data retain their own terms.
 - [Appendix A · Generative AI Usage](../ai/appendix-a.md)
 - Appendix B: Changes after feedback (optional)
 
-Use the course template. Check slide numbers, English text, a consistent accessible repository link, a chosen Creative Commons licence for the work, and a source, licence and tool credit under each chart. Link each completed exercise to its proof. Build Appendix A from the [AI log](../ai/README.md) and test each conversation link.
+Use the course template. Check slide numbers, English text, a consistent accessible repository link, the CC BY-NC-ND 4.0 notice, and a source, licence and tool credit under each chart. Link each completed exercise to its proof. Build Appendix A from the [AI log](../ai/README.md) and test each conversation link.
 
+
+## Chart versions for the PDF
+
+Use the [eight-page chart review](checked-charts.pdf) and [export list with alternative text](../exercises/11-checks/exports.json) for the six selected figures in presentation order (pages 1, 2, 4, 3, 6 and 8). Pages 5 and 7 remain supplementary for Exercise 9. Page 4 uses the equal-scale Tableau plot. Its horizontal tick labels still need stronger contrast. Run the [PDF checks](../exercises/exercise_11_accessibility_report.md#pdf-and-submission-checks) on the final export.
 
 ## Findings by research question
 

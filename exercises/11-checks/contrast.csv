@@ -3,37 +3,37 @@ Tableau,Title,#333333,#FFFFFF,12.6347,4.5,Pass
 Tableau,Y title,#333333,#FFFFFF,12.6347,4.5,Pass
 Tableau,X title,#333333,#FFFFFF,12.6347,4.5,Pass
 Tableau,Y ticks,#727272,#FFFFFF,4.8106,4.5,Pass
-Tableau,X ticks,#7C7C7C,#FFFFFF,4.1740,4.5,Below
+Tableau,X ticks,#777777,#FFFFFF,4.4781,4.5,Below
 Tableau,Shape key labels,#434343,#FFFFFF,9.8937,4.5,Pass
 Tableau,Colour key labels,#434343,#FFFFFF,9.8937,4.5,Pass
 Tableau,Shape key symbols,#000000,#FFFFFF,21.0000,3,Pass
 Tableau,2020,#1170AA,#FFFFFF,5.3545,3,Pass
 Tableau,2020,#1170AA,#F2F2F2,4.7829,3,Pass
-Tableau,2021,#FC7D0B,#FFFFFF,2.5999,3,Below
-Tableau,2021,#FC7D0B,#F2F2F2,2.3223,3,Below
-Tableau,2022,#A3ACB9,#FFFFFF,2.2929,3,Below
-Tableau,2022,#A3ACB9,#F2F2F2,2.0481,3,Below
+Tableau,2021,#7851A9,#FFFFFF,5.9180,3,Pass
+Tableau,2021,#7851A9,#F2F2F2,5.2863,3,Pass
+Tableau,2022,#00756A,#FFFFFF,5.5961,3,Pass
+Tableau,2022,#00756A,#F2F2F2,4.9987,3,Pass
 Tableau,2023,#57606C,#FFFFFF,6.3734,3,Pass
 Tableau,2023,#57606C,#F2F2F2,5.6931,3,Pass
-Tableau,2024,#5FA2CE,#FFFFFF,2.7829,3,Below
-Tableau,2024,#5FA2CE,#F2F2F2,2.4859,3,Below
+Tableau,2024,#942A63,#FFFFFF,7.5798,3,Pass
+Tableau,2024,#942A63,#F2F2F2,6.7707,3,Pass
 Tableau,2025,#C85200,#FFFFFF,4.5037,3,Pass
 Tableau,2025,#C85200,#F2F2F2,4.0230,3,Pass
-Tableau,Potential overlap,#1170AA,#FC7D0B,2.0595,3,Below
-Tableau,Potential overlap,#1170AA,#A3ACB9,2.3353,3,Below
+Tableau,Potential overlap,#1170AA,#7851A9,1.1052,3,Below
+Tableau,Potential overlap,#1170AA,#00756A,1.0451,3,Below
 Tableau,Potential overlap,#1170AA,#57606C,1.1903,3,Below
-Tableau,Potential overlap,#1170AA,#5FA2CE,1.9240,3,Below
+Tableau,Potential overlap,#1170AA,#942A63,1.4156,3,Below
 Tableau,Potential overlap,#1170AA,#C85200,1.1889,3,Below
-Tableau,Potential overlap,#FC7D0B,#A3ACB9,1.1339,3,Below
-Tableau,Potential overlap,#FC7D0B,#57606C,2.4514,3,Below
-Tableau,Potential overlap,#FC7D0B,#5FA2CE,1.0704,3,Below
-Tableau,Potential overlap,#FC7D0B,#C85200,1.7323,3,Below
-Tableau,Potential overlap,#A3ACB9,#57606C,2.7797,3,Below
-Tableau,Potential overlap,#A3ACB9,#5FA2CE,1.2137,3,Below
-Tableau,Potential overlap,#A3ACB9,#C85200,1.9642,3,Below
-Tableau,Potential overlap,#57606C,#5FA2CE,2.2902,3,Below
+Tableau,Potential overlap,#7851A9,#00756A,1.0575,3,Below
+Tableau,Potential overlap,#7851A9,#57606C,1.0770,3,Below
+Tableau,Potential overlap,#7851A9,#942A63,1.2808,3,Below
+Tableau,Potential overlap,#7851A9,#C85200,1.3140,3,Below
+Tableau,Potential overlap,#00756A,#57606C,1.1389,3,Below
+Tableau,Potential overlap,#00756A,#942A63,1.3545,3,Below
+Tableau,Potential overlap,#00756A,#C85200,1.2425,3,Below
+Tableau,Potential overlap,#57606C,#942A63,1.1893,3,Below
 Tableau,Potential overlap,#57606C,#C85200,1.4151,3,Below
-Tableau,Potential overlap,#5FA2CE,#C85200,1.6183,3,Below
+Tableau,Potential overlap,#942A63,#C85200,1.6830,3,Below
 National,Labels,#000000,#FFFFFF,21.0000,4.5,Pass
 National,Note,#4D4D4D,#FFFFFF,8.4532,4.5,Pass
 National,Series,#176075,#FFFFFF,7.0792,3,Pass
@@ -501,3 +501,558 @@ Nights,Lombardia 2024 / Lazio 2024,#D4E4F3,#E3EEF8,1.1026,3,Below
 Nights,Lazio 2023 / Lazio 2024,#E1ECF7,#E3EEF8,1.0176,3,Below
 Nights,Lombardia 2025 / Lazio 2025,#CFE1F2,#E7F0F9,1.1607,3,Below
 Nights,Lazio 2024 / Lazio 2025,#E3EEF8,#E7F0F9,1.0212,3,Below
+Five winters,Text or mark on white,#0B3040,#FFFFFF,13.8977,4.5,Pass
+Five winters,Text or mark on white,#000000,#FFFFFF,21.0000,4.5,Pass
+Five winters,Text or mark on white,#176075,#FFFFFF,7.0792,3,Pass
+Five winters,Text or mark on white,#AE4822,#FFFFFF,5.6003,3,Pass
+Winter ranking,Text or mark on white,#0B3040,#FFFFFF,13.8977,4.5,Pass
+Winter ranking,Text or mark on white,#176075,#FFFFFF,7.0792,3,Pass
+Winter ranking,Text or mark on white,#AE4822,#FFFFFF,5.6003,3,Pass
+Calendars,Text or mark on white,#0B3040,#FFFFFF,13.8977,4.5,Pass
+Calendars,Text or mark on white,#176075,#FFFFFF,7.0792,4.5,Pass
+Calendars,Text or mark on white,#AE4822,#FFFFFF,5.6003,4.5,Pass
+Calendars,Text or mark on white,#666666,#FFFFFF,5.7418,3,Pass
+Residence print,Text or mark on white,#000000,#FFFFFF,21.0000,4.5,Pass
+Residence print,Text or mark on white,#4D4D4D,#FFFFFF,8.4532,4.5,Pass
+Residence print,Text or mark on white,#176075,#FFFFFF,7.0792,4.5,Pass
+Residence print,Text or mark on white,#AE4822,#FFFFFF,5.6003,4.5,Pass
+Residence print,Text or mark on white,#808080,#FFFFFF,3.9494,3,Pass
+Calendars original,Mean line on bar,#666666,#176075,1.2329,3,Below
+Calendars original,Mean line on bar,#666666,#AE4822,1.0253,3,Below
+Calendars original,Mean line on bar,#666666,#0B3040,2.4204,3,Below
+Winter ranking original,Guide behind bar,#0B3040,#176075,1.9632,3,Below
+Five winters,Axis beside bar,#0B3040,#176075,1.9632,3,Below
+Winter ranking original,Guide behind bar,#0B3040,#AE4822,2.4816,3,Below
+Five winters,Axis beside bar,#0B3040,#AE4822,2.4816,3,Below
+CV original,"Headings, tick labels and source",#0B3040,#FFFFFF,13.8977,4.5,Pass
+CV original,CV Lazio 2020,#0B3040,#6DAFD6,5.7928,4.5,Pass
+CV original,CV Lazio 2021,#0B3040,#ABCFE5,8.4631,4.5,Pass
+CV original,Minimum outline 2021,#AE4822,#ABCFE5,3.4104,3,Pass
+CV original,CV Lazio 2022,#0B3040,#D1E2F2,10.5038,4.5,Pass
+CV original,Minimum outline 2022,#AE4822,#D1E2F2,4.2327,3,Pass
+CV original,CV Lazio 2023,#0B3040,#DEEBF7,11.4704,4.5,Pass
+CV original,Minimum outline 2023,#AE4822,#DEEBF7,4.6222,3,Pass
+CV original,CV Lazio 2024,#0B3040,#DDEAF6,11.3659,4.5,Pass
+CV original,Minimum outline 2024,#AE4822,#DDEAF6,4.5801,3,Pass
+CV original,CV Lazio 2025,#0B3040,#E4EEF8,11.8356,4.5,Pass
+CV original,Minimum outline 2025,#AE4822,#E4EEF8,4.7694,3,Pass
+CV original,CV Lombardia 2020,#0B3040,#8DC0DD,7.0921,4.5,Pass
+CV original,CV Lombardia 2021,#0B3040,#A0CAE1,7.9615,4.5,Pass
+CV original,CV Lombardia 2022,#0B3040,#CBDEF0,10.0898,4.5,Pass
+CV original,CV Lombardia 2023,#0B3040,#D2E3F3,10.6034,4.5,Pass
+CV original,CV Lombardia 2024,#0B3040,#D5E5F4,10.8159,4.5,Pass
+CV original,CV Lombardia 2025,#0B3040,#D2E3F3,10.6034,4.5,Pass
+CV original,CV Piemonte 2020,#0B3040,#90C2DE,7.2515,4.5,Pass
+CV original,Minimum outline 2020,#AE4822,#90C2DE,2.9221,3,Below
+CV original,CV Piemonte 2021,#0B3040,#98C7DF,7.6570,4.5,Pass
+CV original,CV Piemonte 2022,#0B3040,#CBDEF0,10.0898,4.5,Pass
+CV original,CV Piemonte 2023,#0B3040,#CFE1F2,10.3937,4.5,Pass
+CV original,CV Piemonte 2024,#0B3040,#D1E2F2,10.5038,4.5,Pass
+CV original,CV Piemonte 2025,#0B3040,#CEE0F1,10.2954,4.5,Pass
+CV original,CV Umbria 2020,#FFFFFF,#3585BF,3.9934,4.5,Below
+CV original,CV Umbria 2021,#0B3040,#5CA3D0,5.0328,4.5,Pass
+CV original,CV Umbria 2022,#0B3040,#A7CEE4,8.3333,4.5,Pass
+CV original,CV Umbria 2023,#0B3040,#BCD7EB,9.3036,4.5,Pass
+CV original,CV Umbria 2024,#0B3040,#C5DAEE,9.6868,4.5,Pass
+CV original,CV Umbria 2025,#0B3040,#C3D9EE,9.5829,4.5,Pass
+CV original,CV Bolzano/Bozen 2020,#FFFFFF,#519CCC,3.0098,4.5,Below
+CV original,CV Bolzano/Bozen 2021,#FFFFFF,#4B98C9,3.1656,4.5,Below
+CV original,CV Bolzano/Bozen 2022,#0B3040,#B6D4E9,8.9892,4.5,Pass
+CV original,CV Bolzano/Bozen 2023,#0B3040,#C3D9EE,9.5829,4.5,Pass
+CV original,CV Bolzano/Bozen 2024,#0B3040,#C1D9ED,9.5401,4.5,Pass
+CV original,CV Bolzano/Bozen 2025,#0B3040,#C1D9ED,9.5401,4.5,Pass
+CV original,CV Campania 2020,#FFFFFF,#3585BF,3.9934,4.5,Below
+CV original,CV Campania 2021,#FFFFFF,#4B98C9,3.1656,4.5,Below
+CV original,CV Campania 2022,#0B3040,#93C4DE,7.4064,4.5,Pass
+CV original,CV Campania 2023,#0B3040,#A7CEE4,8.3333,4.5,Pass
+CV original,CV Campania 2024,#0B3040,#ABCFE5,8.4631,4.5,Pass
+CV original,CV Campania 2025,#0B3040,#ACD0E6,8.5498,4.5,Pass
+CV original,CV Trento 2020,#FFFFFF,#4292C6,3.4098,4.5,Below
+CV original,CV Trento 2021,#FFFFFF,#2E7EBC,4.3508,4.5,Below
+CV original,CV Trento 2022,#0B3040,#97C6DF,7.5835,4.5,Pass
+CV original,CV Trento 2023,#0B3040,#A5CDE3,8.2338,4.5,Pass
+CV original,CV Trento 2024,#0B3040,#A3CCE3,8.1425,4.5,Pass
+CV original,CV Trento 2025,#0B3040,#A5CDE3,8.2338,4.5,Pass
+CV original,CV Liguria 2020,#FFFFFF,#3F8FC4,3.5369,4.5,Below
+CV original,CV Liguria 2021,#FFFFFF,#559FCD,2.9057,4.5,Below
+CV original,CV Liguria 2022,#0B3040,#90C2DE,7.2515,4.5,Pass
+CV original,CV Liguria 2023,#0B3040,#A0CAE1,7.9615,4.5,Pass
+CV original,CV Liguria 2024,#0B3040,#A1CBE2,8.0448,4.5,Pass
+CV original,CV Liguria 2025,#0B3040,#A2CBE2,8.0586,4.5,Pass
+CV original,CV Valle d’Aosta 2020,#FFFFFF,#3888C0,3.8525,4.5,Below
+CV original,CV Valle d’Aosta 2021,#FFFFFF,#2676B7,4.8192,4.5,Pass
+CV original,CV Valle d’Aosta 2022,#0B3040,#97C6DF,7.5835,4.5,Pass
+CV original,CV Valle d’Aosta 2023,#0B3040,#9BC8E0,7.7640,4.5,Pass
+CV original,CV Valle d’Aosta 2024,#0B3040,#A0CAE1,7.9615,4.5,Pass
+CV original,CV Valle d’Aosta 2025,#0B3040,#9ECAE1,7.9344,4.5,Pass
+CV original,CV Sicilia 2020,#FFFFFF,#3181BD,4.1954,4.5,Below
+CV original,CV Sicilia 2021,#FFFFFF,#4393C6,3.3721,4.5,Below
+CV original,CV Sicilia 2022,#0B3040,#85BCDB,6.7592,4.5,Pass
+CV original,CV Sicilia 2023,#0B3040,#9DC9E0,7.8520,4.5,Pass
+CV original,CV Sicilia 2024,#0B3040,#9ECAE1,7.9344,4.5,Pass
+CV original,CV Sicilia 2025,#0B3040,#A0CAE1,7.9615,4.5,Pass
+CV original,CV Toscana 2020,#FFFFFF,#3383BE,4.0929,4.5,Below
+CV original,CV Toscana 2021,#FFFFFF,#4594C7,3.3261,4.5,Below
+CV original,CV Toscana 2022,#0B3040,#7DB8D9,6.4394,4.5,Pass
+CV original,CV Toscana 2023,#0B3040,#95C5DF,7.4981,4.5,Pass
+CV original,CV Toscana 2024,#0B3040,#9BC8E0,7.7640,4.5,Pass
+CV original,CV Toscana 2025,#0B3040,#98C7DF,7.6570,4.5,Pass
+CV original,CV Veneto 2020,#FFFFFF,#3A8AC1,3.7598,4.5,Below
+CV original,CV Veneto 2021,#FFFFFF,#4393C6,3.3721,4.5,Below
+CV original,CV Veneto 2022,#0B3040,#78B5D8,6.2207,4.5,Pass
+CV original,CV Veneto 2023,#0B3040,#8BC0DD,7.0691,4.5,Pass
+CV original,CV Veneto 2024,#0B3040,#92C3DE,7.3347,4.5,Pass
+CV original,CV Veneto 2025,#0B3040,#8FC1DD,7.1739,4.5,Pass
+CV original,CV Friuli-Venezia Giulia 2020,#FFFFFF,#3080BD,4.2440,4.5,Below
+CV original,CV Friuli-Venezia Giulia 2021,#FFFFFF,#3F8FC4,3.5369,4.5,Below
+CV original,CV Friuli-Venezia Giulia 2022,#0B3040,#6BAED6,5.7249,4.5,Pass
+CV original,CV Friuli-Venezia Giulia 2023,#0B3040,#7FB8DA,6.4664,4.5,Pass
+CV original,CV Friuli-Venezia Giulia 2024,#0B3040,#87BDDC,6.8447,4.5,Pass
+CV original,CV Friuli-Venezia Giulia 2025,#0B3040,#8BC0DD,7.0691,4.5,Pass
+CV original,CV Emilia-Romagna 2020,#FFFFFF,#2A7AB9,4.5823,4.5,Pass
+CV original,CV Emilia-Romagna 2021,#FFFFFF,#3F8FC4,3.5369,4.5,Below
+CV original,CV Emilia-Romagna 2022,#0B3040,#65AAD3,5.4557,4.5,Pass
+CV original,CV Emilia-Romagna 2023,#0B3040,#73B2D7,6.0080,4.5,Pass
+CV original,CV Emilia-Romagna 2024,#0B3040,#7BB7D9,6.3648,4.5,Pass
+CV original,CV Emilia-Romagna 2025,#0B3040,#83BBDB,6.6815,4.5,Pass
+CV original,CV Basilicata 2020,#FFFFFF,#1967AD,5.8580,4.5,Pass
+CV original,CV Basilicata 2021,#FFFFFF,#2B7BBA,4.5211,4.5,Pass
+CV original,CV Basilicata 2022,#FFFFFF,#549ECD,2.9374,4.5,Below
+CV original,CV Basilicata 2023,#0B3040,#66AAD4,5.4701,4.5,Pass
+CV original,CV Basilicata 2024,#0B3040,#6AADD5,5.6591,4.5,Pass
+CV original,CV Basilicata 2025,#0B3040,#70B1D7,5.9291,4.5,Pass
+CV original,CV Marche 2020,#FFFFFF,#2A7AB9,4.5823,4.5,Pass
+CV original,CV Marche 2021,#FFFFFF,#3181BD,4.1954,4.5,Below
+CV original,CV Marche 2022,#FFFFFF,#4C99CA,3.1266,4.5,Below
+CV original,CV Marche 2023,#0B3040,#60A6D1,5.2100,4.5,Pass
+CV original,CV Marche 2024,#0B3040,#60A6D1,5.2100,4.5,Pass
+CV original,CV Marche 2025,#FFFFFF,#509BCB,3.0470,4.5,Below
+CV original,CV Abruzzo 2020,#FFFFFF,#125EA6,6.6091,4.5,Pass
+CV original,CV Abruzzo 2021,#FFFFFF,#1A69AE,5.7131,4.5,Pass
+CV original,CV Abruzzo 2022,#FFFFFF,#4E9ACA,3.0887,4.5,Below
+CV original,CV Abruzzo 2023,#0B3040,#58A1CE,4.9000,4.5,Pass
+CV original,CV Abruzzo 2024,#0B3040,#5DA4D0,5.0868,4.5,Pass
+CV original,CV Abruzzo 2025,#0B3040,#5DA4D0,5.0868,4.5,Pass
+CV original,CV Puglia 2020,#FFFFFF,#115DA5,6.7031,4.5,Pass
+CV original,CV Puglia 2021,#FFFFFF,#1E6EB2,5.3456,4.5,Pass
+CV original,CV Puglia 2022,#FFFFFF,#4191C5,3.4533,4.5,Below
+CV original,CV Puglia 2023,#FFFFFF,#4E9ACA,3.0887,4.5,Below
+CV original,CV Puglia 2024,#FFFFFF,#57A0CE,2.8670,4.5,Below
+CV original,CV Puglia 2025,#0B3040,#59A2CF,4.9594,4.5,Pass
+CV original,CV Molise 2020,#FFFFFF,#1866AC,5.9404,4.5,Pass
+CV original,CV Molise 2021,#FFFFFF,#3989C1,3.8028,4.5,Below
+CV original,CV Molise 2022,#0B3040,#70B1D7,5.9291,4.5,Pass
+CV original,CV Molise 2023,#0B3040,#59A2CF,4.9594,4.5,Pass
+CV original,CV Molise 2024,#FFFFFF,#559FCD,2.9057,4.5,Below
+CV original,CV Molise 2025,#FFFFFF,#549ECD,2.9374,4.5,Below
+CV original,CV Sardegna 2020,#FFFFFF,#084B94,8.5911,4.5,Pass
+CV original,CV Sardegna 2021,#FFFFFF,#1A68AE,5.7768,4.5,Pass
+CV original,CV Sardegna 2022,#FFFFFF,#3A8AC1,3.7598,4.5,Below
+CV original,CV Sardegna 2023,#FFFFFF,#4594C7,3.3261,4.5,Below
+CV original,CV Sardegna 2024,#FFFFFF,#4B98C9,3.1656,4.5,Below
+CV original,CV Sardegna 2025,#FFFFFF,#4795C8,3.2808,4.5,Below
+CV original,CV Calabria 2020,#FFFFFF,#083978,11.2493,4.5,Pass
+CV original,CV Calabria 2021,#FFFFFF,#0D58A1,7.1730,4.5,Pass
+CV original,CV Calabria 2022,#FFFFFF,#1360A7,6.4440,4.5,Pass
+CV original,CV Calabria 2023,#FFFFFF,#125EA6,6.6091,4.5,Pass
+CV original,CV Calabria 2024,#FFFFFF,#2575B7,4.8758,4.5,Pass
+CV original,CV Calabria 2025,#FFFFFF,#2C7CBB,4.4608,4.5,Below
+CV print,"Headings, tick labels and source",#0B3040,#FFFFFF,13.8977,4.5,Pass
+CV print,CV Lazio 2020,#000000,#7BB7D9,9.6175,4.5,Pass
+CV print,CV Lazio 2021,#000000,#B2D2E8,13.2769,4.5,Pass
+CV print,Minimum outline 2021,#0B3040,#B2D2E8,8.7866,3,Pass
+CV print,CV Lazio 2022,#000000,#D4E4F3,16.1910,4.5,Pass
+CV print,Minimum outline 2022,#0B3040,#D4E4F3,10.7151,3,Pass
+CV print,CV Lazio 2023,#000000,#E1ECF7,17.5428,4.5,Pass
+CV print,Minimum outline 2023,#0B3040,#E1ECF7,11.6097,3,Pass
+CV print,CV Lazio 2024,#000000,#E0ECF7,17.5107,4.5,Pass
+CV print,Minimum outline 2024,#0B3040,#E0ECF7,11.5885,3,Pass
+CV print,CV Lazio 2025,#000000,#E5EFF9,18.0461,4.5,Pass
+CV print,Minimum outline 2025,#0B3040,#E5EFF9,11.9428,3,Pass
+CV print,CV Lombardia 2020,#000000,#9AC7E0,11.6197,4.5,Pass
+CV print,CV Lombardia 2021,#000000,#A8CEE4,12.6138,4.5,Pass
+CV print,CV Lombardia 2022,#000000,#CEE0F1,15.5568,4.5,Pass
+CV print,CV Lombardia 2023,#000000,#D5E5F4,16.3433,4.5,Pass
+CV print,CV Lombardia 2024,#000000,#D8E7F5,16.6687,4.5,Pass
+CV print,CV Lombardia 2025,#000000,#D5E5F4,16.3433,4.5,Pass
+CV print,CV Piemonte 2020,#000000,#9DC9E0,11.8646,4.5,Pass
+CV print,Minimum outline 2020,#0B3040,#9DC9E0,7.8520,3,Pass
+CV print,CV Piemonte 2021,#000000,#A2CBE2,12.1768,4.5,Pass
+CV print,CV Piemonte 2022,#000000,#CEE0F1,15.5568,4.5,Pass
+CV print,CV Piemonte 2023,#000000,#D2E3F3,16.0222,4.5,Pass
+CV print,CV Piemonte 2024,#000000,#D4E4F3,16.1910,4.5,Pass
+CV print,CV Piemonte 2025,#000000,#D1E2F2,15.8718,4.5,Pass
+CV print,CV Umbria 2020,#000000,#4393C6,6.2276,4.5,Pass
+CV print,CV Umbria 2021,#000000,#69ACD5,8.4625,4.5,Pass
+CV print,CV Umbria 2022,#000000,#B0D1E7,13.1201,4.5,Pass
+CV print,CV Umbria 2023,#000000,#C3D9EE,14.4802,4.5,Pass
+CV print,CV Umbria 2024,#000000,#C9DDF0,15.0843,4.5,Pass
+CV print,CV Umbria 2025,#000000,#C8DCEF,14.9396,4.5,Pass
+CV print,CV Bolzano/Bozen 2020,#000000,#60A6D1,7.8725,4.5,Pass
+CV print,CV Bolzano/Bozen 2021,#000000,#59A2CF,7.4939,4.5,Pass
+CV print,CV Bolzano/Bozen 2022,#000000,#BED7EC,14.1208,4.5,Pass
+CV print,CV Bolzano/Bozen 2023,#000000,#C8DCEF,14.9396,4.5,Pass
+CV print,CV Bolzano/Bozen 2024,#000000,#C7DBEF,14.8074,4.5,Pass
+CV print,CV Bolzano/Bozen 2025,#000000,#C7DBEF,14.8074,4.5,Pass
+CV print,CV Campania 2020,#000000,#4393C6,6.2276,4.5,Pass
+CV print,CV Campania 2021,#000000,#59A2CF,7.4939,4.5,Pass
+CV print,CV Campania 2022,#000000,#A0CAE1,12.0302,4.5,Pass
+CV print,CV Campania 2023,#000000,#B0D1E7,13.1201,4.5,Pass
+CV print,CV Campania 2024,#000000,#B2D2E8,13.2769,4.5,Pass
+CV print,CV Campania 2025,#000000,#B4D3E8,13.4236,4.5,Pass
+CV print,CV Trento 2020,#000000,#519CCC,6.9772,4.5,Pass
+CV print,CV Trento 2021,#000000,#3C8CC3,5.7314,4.5,Pass
+CV print,CV Trento 2022,#000000,#A2CBE2,12.1768,4.5,Pass
+CV print,CV Trento 2023,#000000,#ADD0E6,12.9418,4.5,Pass
+CV print,CV Trento 2024,#000000,#ACD0E6,12.9191,4.5,Pass
+CV print,CV Trento 2025,#000000,#ADD0E6,12.9418,4.5,Pass
+CV print,CV Liguria 2020,#000000,#4E9ACA,6.7990,4.5,Pass
+CV print,CV Liguria 2021,#000000,#63A9D3,8.1463,4.5,Pass
+CV print,CV Liguria 2022,#000000,#9DC9E0,11.8646,4.5,Pass
+CV print,CV Liguria 2023,#000000,#A8CEE4,12.6138,4.5,Pass
+CV print,CV Liguria 2024,#000000,#AACFE5,12.7658,4.5,Pass
+CV print,CV Liguria 2025,#000000,#ABCFE5,12.7881,4.5,Pass
+CV print,CV Valle d’Aosta 2020,#000000,#4594C7,6.3137,4.5,Pass
+CV print,CV Valle d’Aosta 2021,#FFFFFF,#1967AD,5.8580,4.5,Pass
+CV print,CV Valle d’Aosta 2022,#000000,#A2CBE2,12.1768,4.5,Pass
+CV print,CV Valle d’Aosta 2023,#000000,#A5CDE3,12.4416,4.5,Pass
+CV print,CV Valle d’Aosta 2024,#000000,#A8CEE4,12.6138,4.5,Pass
+CV print,CV Valle d’Aosta 2025,#000000,#A7CEE4,12.5919,4.5,Pass
+CV print,CV Sicilia 2020,#000000,#3F8FC4,5.9374,4.5,Pass
+CV print,CV Sicilia 2021,#000000,#539DCC,7.0625,4.5,Pass
+CV print,CV Sicilia 2022,#000000,#92C3DE,11.0830,4.5,Pass
+CV print,CV Sicilia 2023,#000000,#A6CDE3,12.4631,4.5,Pass
+CV print,CV Sicilia 2024,#000000,#A7CEE4,12.5919,4.5,Pass
+CV print,CV Sicilia 2025,#000000,#A8CEE4,12.6138,4.5,Pass
+CV print,CV Toscana 2020,#000000,#4191C5,6.0812,4.5,Pass
+CV print,CV Toscana 2021,#000000,#549ECD,7.1493,4.5,Pass
+CV print,CV Toscana 2022,#000000,#8BC0DD,10.6817,4.5,Pass
+CV print,CV Toscana 2023,#000000,#A1CBE2,12.1560,4.5,Pass
+CV print,CV Toscana 2024,#000000,#A5CDE3,12.4416,4.5,Pass
+CV print,CV Toscana 2025,#000000,#A2CBE2,12.1768,4.5,Pass
+CV print,CV Veneto 2020,#000000,#4795C8,6.4009,4.5,Pass
+CV print,CV Veneto 2021,#000000,#539DCC,7.0625,4.5,Pass
+CV print,CV Veneto 2022,#000000,#87BDDC,10.3427,4.5,Pass
+CV print,CV Veneto 2023,#000000,#98C7DF,11.5700,4.5,Pass
+CV print,CV Veneto 2024,#000000,#9ECAE1,11.9893,4.5,Pass
+CV print,CV Veneto 2025,#000000,#9BC8E0,11.7318,4.5,Pass
+CV print,CV Friuli-Venezia Giulia 2020,#000000,#3E8EC4,5.8711,4.5,Pass
+CV print,CV Friuli-Venezia Giulia 2021,#000000,#4E9ACA,6.7990,4.5,Pass
+CV print,CV Friuli-Venezia Giulia 2022,#000000,#7AB6D9,9.5206,4.5,Pass
+CV print,CV Friuli-Venezia Giulia 2023,#000000,#8DC0DD,10.7165,4.5,Pass
+CV print,CV Friuli-Venezia Giulia 2024,#000000,#93C4DE,11.1914,4.5,Pass
+CV print,CV Friuli-Venezia Giulia 2025,#000000,#98C7DF,11.5700,4.5,Pass
+CV print,CV Emilia-Romagna 2020,#FFFFFF,#1B6AAF,5.6342,4.5,Pass
+CV print,CV Emilia-Romagna 2021,#000000,#4E9ACA,6.7990,4.5,Pass
+CV print,CV Emilia-Romagna 2022,#000000,#73B2D7,9.0784,4.5,Pass
+CV print,CV Emilia-Romagna 2023,#000000,#82BADB,9.9956,4.5,Pass
+CV print,CV Emilia-Romagna 2024,#000000,#8ABFDC,10.5664,4.5,Pass
+CV print,CV Emilia-Romagna 2025,#000000,#90C2DE,10.9574,4.5,Pass
+CV print,CV Basilicata 2020,#FFFFFF,#0F5BA3,6.8952,4.5,Pass
+CV print,CV Basilicata 2021,#FFFFFF,#1C6BB0,5.5565,4.5,Pass
+CV print,CV Basilicata 2022,#000000,#62A8D2,8.0510,4.5,Pass
+CV print,CV Basilicata 2023,#000000,#75B3D8,9.1960,4.5,Pass
+CV print,CV Basilicata 2024,#000000,#7AB6D9,9.5206,4.5,Pass
+CV print,CV Basilicata 2025,#000000,#7FB8DA,9.7710,4.5,Pass
+CV print,CV Marche 2020,#FFFFFF,#1B6AAF,5.6342,4.5,Pass
+CV print,CV Marche 2021,#000000,#3F8FC4,5.9374,4.5,Pass
+CV print,CV Marche 2022,#000000,#5AA3CF,7.5746,4.5,Pass
+CV print,CV Marche 2023,#000000,#6DAFD6,8.7532,4.5,Pass
+CV print,CV Marche 2024,#000000,#6DAFD6,8.7532,4.5,Pass
+CV print,CV Marche 2025,#000000,#5EA5D1,7.7787,4.5,Pass
+CV print,CV Abruzzo 2020,#FFFFFF,#0A549E,7.5682,4.5,Pass
+CV print,CV Abruzzo 2021,#FFFFFF,#105CA4,6.7984,4.5,Pass
+CV print,CV Abruzzo 2022,#000000,#5CA3D0,7.6048,4.5,Pass
+CV print,CV Abruzzo 2023,#000000,#65AAD3,8.2439,4.5,Pass
+CV print,CV Abruzzo 2024,#000000,#6AADD5,8.5511,4.5,Pass
+CV print,CV Abruzzo 2025,#000000,#6AADD5,8.5511,4.5,Pass
+CV print,CV Puglia 2020,#FFFFFF,#09539D,7.6760,4.5,Pass
+CV print,CV Puglia 2021,#FFFFFF,#1360A7,6.4440,4.5,Pass
+CV print,CV Puglia 2022,#000000,#509BCB,6.8920,4.5,Pass
+CV print,CV Puglia 2023,#000000,#5CA3D0,7.6048,4.5,Pass
+CV print,CV Puglia 2024,#000000,#65AAD3,8.2439,4.5,Pass
+CV print,CV Puglia 2025,#000000,#66AAD4,8.2655,4.5,Pass
+CV print,CV Molise 2020,#FFFFFF,#0F5AA3,6.9729,4.5,Pass
+CV print,CV Molise 2021,#000000,#4694C7,6.3211,4.5,Pass
+CV print,CV Molise 2022,#000000,#7FB8DA,9.7710,4.5,Pass
+CV print,CV Molise 2023,#000000,#66AAD4,8.2655,4.5,Pass
+CV print,CV Molise 2024,#000000,#63A9D3,8.1463,4.5,Pass
+CV print,CV Molise 2025,#000000,#62A8D2,8.0510,4.5,Pass
+CV print,CV Sardegna 2020,#FFFFFF,#08458B,9.3985,4.5,Pass
+CV print,CV Sardegna 2021,#FFFFFF,#105CA4,6.7984,4.5,Pass
+CV print,CV Sardegna 2022,#000000,#4795C8,6.4009,4.5,Pass
+CV print,CV Sardegna 2023,#000000,#549ECD,7.1493,4.5,Pass
+CV print,CV Sardegna 2024,#000000,#59A2CF,7.4939,4.5,Pass
+CV print,CV Sardegna 2025,#000000,#559FCD,7.2271,4.5,Pass
+CV print,CV Calabria 2020,#FFFFFF,#083775,11.5787,4.5,Pass
+CV print,CV Calabria 2021,#FFFFFF,#084F99,8.1122,4.5,Pass
+CV print,CV Calabria 2022,#FFFFFF,#0B559F,7.4620,4.5,Pass
+CV print,CV Calabria 2023,#FFFFFF,#0A549E,7.5682,4.5,Pass
+CV print,CV Calabria 2024,#FFFFFF,#1866AC,5.9404,4.5,Pass
+CV print,CV Calabria 2025,#FFFFFF,#1C6BB0,5.5565,4.5,Pass
+Summer print,Arrivals Calabria 2020,#FFFFFF,#1764AB,6.0916,4.5,Pass
+Summer print,Arrivals Calabria 2021,#FFFFFF,#1360A7,6.4440,4.5,Pass
+Summer print,Arrivals Calabria 2022,#FFFFFF,#1A68AE,5.7768,4.5,Pass
+Summer print,Arrivals Calabria 2023,#FFFFFF,#1C6BB0,5.5565,4.5,Pass
+Summer print,Arrivals Calabria 2024,#000000,#509BCB,6.8920,4.5,Pass
+Summer print,Arrivals Calabria 2025,#000000,#559FCD,7.2271,4.5,Pass
+Summer print,Arrivals Sardegna 2020,#FFFFFF,#1C6BB0,5.5565,4.5,Pass
+Summer print,Arrivals Sardegna 2021,#000000,#4191C5,6.0812,4.5,Pass
+Summer print,Arrivals Sardegna 2022,#000000,#60A6D1,7.8725,4.5,Pass
+Summer print,Arrivals Sardegna 2023,#000000,#73B2D7,9.0784,4.5,Pass
+Summer print,Arrivals Sardegna 2024,#000000,#77B4D8,9.3045,4.5,Pass
+Summer print,Arrivals Sardegna 2025,#000000,#72B1D7,8.9856,4.5,Pass
+Summer print,Arrivals Marche 2020,#FFFFFF,#1C6BB0,5.5565,4.5,Pass
+Summer print,Arrivals Marche 2021,#000000,#4694C7,6.3211,4.5,Pass
+Summer print,Arrivals Marche 2022,#000000,#6AADD5,8.5511,4.5,Pass
+Summer print,Arrivals Marche 2023,#000000,#88BEDC,10.4457,4.5,Pass
+Summer print,Arrivals Marche 2024,#000000,#8DC0DD,10.7165,4.5,Pass
+Summer print,Arrivals Marche 2025,#000000,#88BEDC,10.4457,4.5,Pass
+Summer print,Arrivals Puglia 2020,#000000,#4191C5,6.0812,4.5,Pass
+Summer print,Arrivals Puglia 2021,#000000,#4C99CA,6.7166,4.5,Pass
+Summer print,Arrivals Puglia 2022,#000000,#7AB6D9,9.5206,4.5,Pass
+Summer print,Arrivals Puglia 2023,#000000,#8FC1DD,10.8400,4.5,Pass
+Summer print,Arrivals Puglia 2024,#000000,#98C7DF,11.5700,4.5,Pass
+Summer print,Arrivals Puglia 2025,#000000,#9BC8E0,11.7318,4.5,Pass
+Summer print,Arrivals Abruzzo 2020,#000000,#4795C8,6.4009,4.5,Pass
+Summer print,Arrivals Abruzzo 2021,#000000,#4393C6,6.2276,4.5,Pass
+Summer print,Arrivals Abruzzo 2022,#000000,#7DB8D9,9.7301,4.5,Pass
+Summer print,Arrivals Abruzzo 2023,#000000,#88BEDC,10.4457,4.5,Pass
+Summer print,Arrivals Abruzzo 2024,#000000,#8FC1DD,10.8400,4.5,Pass
+Summer print,Arrivals Abruzzo 2025,#000000,#98C7DF,11.5700,4.5,Pass
+Summer print,Arrivals Molise 2020,#000000,#4E9ACA,6.7990,4.5,Pass
+Summer print,Arrivals Molise 2021,#000000,#6AADD5,8.5511,4.5,Pass
+Summer print,Arrivals Molise 2022,#000000,#B6D4E9,13.5830,4.5,Pass
+Summer print,Arrivals Molise 2023,#000000,#AFD1E6,13.0856,4.5,Pass
+Summer print,Arrivals Molise 2024,#000000,#ADD0E6,12.9418,4.5,Pass
+Summer print,Arrivals Molise 2025,#000000,#98C7DF,11.5700,4.5,Pass
+Summer print,Arrivals Basilicata 2020,#000000,#559FCD,7.2271,4.5,Pass
+Summer print,Arrivals Basilicata 2021,#000000,#61A7D2,7.9664,4.5,Pass
+Summer print,Arrivals Basilicata 2022,#000000,#9AC7E0,11.6197,4.5,Pass
+Summer print,Arrivals Basilicata 2023,#000000,#B1D2E7,13.2420,4.5,Pass
+Summer print,Arrivals Basilicata 2024,#000000,#B7D4EA,13.6190,4.5,Pass
+Summer print,Arrivals Basilicata 2025,#000000,#BBD6EB,13.9312,4.5,Pass
+Summer print,Arrivals Emilia-Romagna 2020,#000000,#58A1CE,7.4041,4.5,Pass
+Summer print,Arrivals Emilia-Romagna 2021,#000000,#63A9D3,8.1463,4.5,Pass
+Summer print,Arrivals Emilia-Romagna 2022,#000000,#98C7DF,11.5700,4.5,Pass
+Summer print,Arrivals Emilia-Romagna 2023,#000000,#ACD0E6,12.9191,4.5,Pass
+Summer print,Arrivals Emilia-Romagna 2024,#000000,#B2D2E8,13.2769,4.5,Pass
+Summer print,Arrivals Emilia-Romagna 2025,#000000,#BBD6EB,13.9312,4.5,Pass
+Summer print,Arrivals Friuli-Venezia Giulia 2020,#000000,#69ACD5,8.4625,4.5,Pass
+Summer print,Arrivals Friuli-Venezia Giulia 2021,#000000,#5EA5D1,7.7787,4.5,Pass
+Summer print,Arrivals Friuli-Venezia Giulia 2022,#000000,#8BC0DD,10.6817,4.5,Pass
+Summer print,Arrivals Friuli-Venezia Giulia 2023,#000000,#A3CCE3,12.3037,4.5,Pass
+Summer print,Arrivals Friuli-Venezia Giulia 2024,#000000,#A8CEE4,12.6138,4.5,Pass
+Summer print,Arrivals Friuli-Venezia Giulia 2025,#000000,#AACFE5,12.7658,4.5,Pass
+Summer print,Arrivals Veneto 2020,#000000,#7FB8DA,9.7710,4.5,Pass
+Summer print,Arrivals Veneto 2021,#000000,#6DAFD6,8.7532,4.5,Pass
+Summer print,Arrivals Veneto 2022,#000000,#A7CEE4,12.5919,4.5,Pass
+Summer print,Arrivals Veneto 2023,#000000,#BCD7EB,14.0581,4.5,Pass
+Summer print,Arrivals Veneto 2024,#000000,#C1D9ED,14.4155,4.5,Pass
+Summer print,Arrivals Veneto 2025,#000000,#BED7EC,14.1208,4.5,Pass
+Summer print,Arrivals Toscana 2020,#000000,#6FB0D6,8.8570,4.5,Pass
+Summer print,Arrivals Toscana 2021,#000000,#7AB6D9,9.5206,4.5,Pass
+Summer print,Arrivals Toscana 2022,#000000,#B2D2E8,13.2769,4.5,Pass
+Summer print,Arrivals Toscana 2023,#000000,#C6DBEF,14.7802,4.5,Pass
+Summer print,Arrivals Toscana 2024,#000000,#CBDEF0,15.2461,4.5,Pass
+Summer print,Arrivals Toscana 2025,#000000,#C9DDF0,15.0843,4.5,Pass
+Summer print,Arrivals Liguria 2020,#000000,#60A6D1,7.8725,4.5,Pass
+Summer print,Arrivals Liguria 2021,#000000,#75B3D8,9.1960,4.5,Pass
+Summer print,Arrivals Liguria 2022,#000000,#B2D2E8,13.2769,4.5,Pass
+Summer print,Arrivals Liguria 2023,#000000,#C1D9ED,14.4155,4.5,Pass
+Summer print,Arrivals Liguria 2024,#000000,#C0D8ED,14.2865,4.5,Pass
+Summer print,Arrivals Liguria 2025,#000000,#C3D9EE,14.4802,4.5,Pass
+Summer print,Arrivals Sicilia 2020,#000000,#7AB6D9,9.5206,4.5,Pass
+Summer print,Arrivals Sicilia 2021,#000000,#67ABD4,8.3526,4.5,Pass
+Summer print,Arrivals Sicilia 2022,#000000,#B5D3E9,13.4591,4.5,Pass
+Summer print,Arrivals Sicilia 2023,#000000,#C5DAEE,14.6372,4.5,Pass
+Summer print,Arrivals Sicilia 2024,#000000,#C9DDF0,15.0843,4.5,Pass
+Summer print,Arrivals Sicilia 2025,#000000,#C7DBEF,14.8074,4.5,Pass
+Summer print,Arrivals Campania 2020,#000000,#77B4D8,9.3045,4.5,Pass
+Summer print,Arrivals Campania 2021,#000000,#85BCDB,10.2135,4.5,Pass
+Summer print,Arrivals Campania 2022,#000000,#BAD6EA,13.8946,4.5,Pass
+Summer print,Arrivals Campania 2023,#000000,#C9DDF0,15.0843,4.5,Pass
+Summer print,Arrivals Campania 2024,#000000,#CADDF0,15.1121,4.5,Pass
+Summer print,Arrivals Campania 2025,#000000,#C8DCEF,14.9396,4.5,Pass
+Summer print,Arrivals Trento 2020,#000000,#A1CBE2,12.1560,4.5,Pass
+Summer print,Arrivals Trento 2021,#000000,#58A1CE,7.4041,4.5,Pass
+Summer print,Arrivals Trento 2022,#000000,#B2D2E8,13.2769,4.5,Pass
+Summer print,Arrivals Trento 2023,#000000,#C6DBEF,14.7802,4.5,Pass
+Summer print,Arrivals Trento 2024,#000000,#C4DAEE,14.6103,4.5,Pass
+Summer print,Arrivals Trento 2025,#000000,#C1D9ED,14.4155,4.5,Pass
+Summer print,Arrivals Valle d’Aosta 2020,#000000,#A2CBE2,12.1768,4.5,Pass
+Summer print,Arrivals Valle d’Aosta 2021,#000000,#61A7D2,7.9664,4.5,Pass
+Summer print,Arrivals Valle d’Aosta 2022,#000000,#B5D3E9,13.4591,4.5,Pass
+Summer print,Arrivals Valle d’Aosta 2023,#000000,#BCD7EB,14.0581,4.5,Pass
+Summer print,Arrivals Valle d’Aosta 2024,#000000,#C3D9EE,14.4802,4.5,Pass
+Summer print,Arrivals Valle d’Aosta 2025,#000000,#BCD7EB,14.0581,4.5,Pass
+Summer print,Arrivals Umbria 2020,#000000,#7AB6D9,9.5206,4.5,Pass
+Summer print,Arrivals Umbria 2021,#000000,#9DC9E0,11.8646,4.5,Pass
+Summer print,Arrivals Umbria 2022,#000000,#CBDEF0,15.2461,4.5,Pass
+Summer print,Arrivals Umbria 2023,#000000,#D8E7F5,16.6687,4.5,Pass
+Summer print,Arrivals Umbria 2024,#000000,#DBE9F6,16.9983,4.5,Pass
+Summer print,Arrivals Umbria 2025,#000000,#DDEAF6,17.1743,4.5,Pass
+Summer print,Arrivals Bolzano/Bozen 2020,#000000,#A7CEE4,12.5919,4.5,Pass
+Summer print,Arrivals Bolzano/Bozen 2021,#000000,#7FB8DA,9.7710,4.5,Pass
+Summer print,Arrivals Bolzano/Bozen 2022,#000000,#C7DBEF,14.8074,4.5,Pass
+Summer print,Arrivals Bolzano/Bozen 2023,#000000,#D0E1F2,15.7342,4.5,Pass
+Summer print,Arrivals Bolzano/Bozen 2024,#000000,#CFE1F2,15.7053,4.5,Pass
+Summer print,Arrivals Bolzano/Bozen 2025,#000000,#CDDFF1,15.4211,4.5,Pass
+Summer print,Arrivals Piemonte 2020,#000000,#BED7EC,14.1208,4.5,Pass
+Summer print,Arrivals Piemonte 2021,#000000,#BFD8EC,14.2488,4.5,Pass
+Summer print,Arrivals Piemonte 2022,#000000,#D6E5F4,16.3733,4.5,Pass
+Summer print,Arrivals Piemonte 2023,#000000,#DBE9F6,16.9983,4.5,Pass
+Summer print,Arrivals Piemonte 2024,#000000,#DEEBF7,17.3323,4.5,Pass
+Summer print,Arrivals Piemonte 2025,#000000,#DBE9F6,16.9983,4.5,Pass
+Summer print,Arrivals Lombardia 2020,#000000,#DAE8F5,16.8422,4.5,Pass
+Summer print,Arrivals Lombardia 2021,#000000,#C8DCEF,14.9396,4.5,Pass
+Summer print,Arrivals Lombardia 2022,#000000,#D9E7F5,16.6992,4.5,Pass
+Summer print,Arrivals Lombardia 2023,#000000,#E1ECF7,17.5428,4.5,Pass
+Summer print,Arrivals Lombardia 2024,#000000,#E2EDF8,17.7029,4.5,Pass
+Summer print,Arrivals Lombardia 2025,#000000,#E0ECF7,17.5107,4.5,Pass
+Summer print,Arrivals Lazio 2020,#000000,#EDF4FB,18.9342,4.5,Pass
+Summer print,Arrivals Lazio 2021,#000000,#E5EFF9,18.0461,4.5,Pass
+Summer print,Arrivals Lazio 2022,#000000,#E0ECF7,17.5107,4.5,Pass
+Summer print,Arrivals Lazio 2023,#000000,#E4EFF9,18.0133,4.5,Pass
+Summer print,Arrivals Lazio 2024,#000000,#E8F1FA,18.3937,4.5,Pass
+Summer print,Arrivals Lazio 2025,#000000,#E4EEF8,17.8841,4.5,Pass
+Summer print,Nights Calabria 2020,#FFFFFF,#084286,9.8413,4.5,Pass
+Summer print,Nights Calabria 2021,#FFFFFF,#084286,9.8413,4.5,Pass
+Summer print,Nights Calabria 2022,#FFFFFF,#083A7A,11.0726,4.5,Pass
+Summer print,Nights Calabria 2023,#FFFFFF,#083B7B,10.9266,4.5,Pass
+Summer print,Nights Calabria 2024,#FFFFFF,#084B94,8.5911,4.5,Pass
+Summer print,Nights Calabria 2025,#FFFFFF,#08519C,7.8730,4.5,Pass
+Summer print,Nights Sardegna 2020,#FFFFFF,#0C57A0,7.2752,4.5,Pass
+Summer print,Nights Sardegna 2021,#FFFFFF,#0B559F,7.4620,4.5,Pass
+Summer print,Nights Sardegna 2022,#FFFFFF,#1764AB,6.0916,4.5,Pass
+Summer print,Nights Sardegna 2023,#000000,#3C8CC3,5.7314,4.5,Pass
+Summer print,Nights Sardegna 2024,#000000,#4694C7,6.3211,4.5,Pass
+Summer print,Nights Sardegna 2025,#000000,#3F8FC4,5.9374,4.5,Pass
+Summer print,Nights Marche 2020,#FFFFFF,#1562A9,6.2652,4.5,Pass
+Summer print,Nights Marche 2021,#FFFFFF,#0D58A1,7.1730,4.5,Pass
+Summer print,Nights Marche 2022,#FFFFFF,#1866AC,5.9404,4.5,Pass
+Summer print,Nights Marche 2023,#000000,#4795C8,6.4009,4.5,Pass
+Summer print,Nights Marche 2024,#000000,#4795C8,6.4009,4.5,Pass
+Summer print,Nights Marche 2025,#FFFFFF,#1C6BB0,5.5565,4.5,Pass
+Summer print,Nights Puglia 2020,#FFFFFF,#0F5AA3,6.9729,4.5,Pass
+Summer print,Nights Puglia 2021,#FFFFFF,#0B559F,7.4620,4.5,Pass
+Summer print,Nights Puglia 2022,#FFFFFF,#1866AC,5.9404,4.5,Pass
+Summer print,Nights Puglia 2023,#000000,#3F8FC4,5.9374,4.5,Pass
+Summer print,Nights Puglia 2024,#000000,#4896C8,6.4721,4.5,Pass
+Summer print,Nights Puglia 2025,#000000,#4C99CA,6.7166,4.5,Pass
+Summer print,Nights Abruzzo 2020,#FFFFFF,#0A549E,7.5682,4.5,Pass
+Summer print,Nights Abruzzo 2021,#FFFFFF,#08468C,9.2712,4.5,Pass
+Summer print,Nights Abruzzo 2022,#FFFFFF,#1C6BB0,5.5565,4.5,Pass
+Summer print,Nights Abruzzo 2023,#000000,#4191C5,6.0812,4.5,Pass
+Summer print,Nights Abruzzo 2024,#000000,#4694C7,6.3211,4.5,Pass
+Summer print,Nights Abruzzo 2025,#000000,#4896C8,6.4721,4.5,Pass
+Summer print,Nights Molise 2020,#FFFFFF,#0E59A2,7.0723,4.5,Pass
+Summer print,Nights Molise 2021,#FFFFFF,#1663AA,6.1777,4.5,Pass
+Summer print,Nights Molise 2022,#000000,#63A9D3,8.1463,4.5,Pass
+Summer print,Nights Molise 2023,#000000,#509BCB,6.8920,4.5,Pass
+Summer print,Nights Molise 2024,#000000,#4B98C9,6.6339,4.5,Pass
+Summer print,Nights Molise 2025,#000000,#4393C6,6.2276,4.5,Pass
+Summer print,Nights Basilicata 2020,#FFFFFF,#1360A7,6.4440,4.5,Pass
+Summer print,Nights Basilicata 2021,#FFFFFF,#135FA7,6.5165,4.5,Pass
+Summer print,Nights Basilicata 2022,#000000,#4292C6,6.1586,4.5,Pass
+Summer print,Nights Basilicata 2023,#000000,#5AA3CF,7.5746,4.5,Pass
+Summer print,Nights Basilicata 2024,#000000,#5AA3CF,7.5746,4.5,Pass
+Summer print,Nights Basilicata 2025,#000000,#62A8D2,8.0510,4.5,Pass
+Summer print,Nights Emilia-Romagna 2020,#FFFFFF,#1663AA,6.1777,4.5,Pass
+Summer print,Nights Emilia-Romagna 2021,#FFFFFF,#1562A9,6.2652,4.5,Pass
+Summer print,Nights Emilia-Romagna 2022,#000000,#4896C8,6.4721,4.5,Pass
+Summer print,Nights Emilia-Romagna 2023,#000000,#5AA3CF,7.5746,4.5,Pass
+Summer print,Nights Emilia-Romagna 2024,#000000,#62A8D2,8.0510,4.5,Pass
+Summer print,Nights Emilia-Romagna 2025,#000000,#69ACD5,8.4625,4.5,Pass
+Summer print,Nights Friuli-Venezia Giulia 2020,#000000,#4795C8,6.4009,4.5,Pass
+Summer print,Nights Friuli-Venezia Giulia 2021,#FFFFFF,#1C6BB0,5.5565,4.5,Pass
+Summer print,Nights Friuli-Venezia Giulia 2022,#000000,#549ECD,7.1493,4.5,Pass
+Summer print,Nights Friuli-Venezia Giulia 2023,#000000,#6AADD5,8.5511,4.5,Pass
+Summer print,Nights Friuli-Venezia Giulia 2024,#000000,#77B4D8,9.3045,4.5,Pass
+Summer print,Nights Friuli-Venezia Giulia 2025,#000000,#78B5D8,9.3997,4.5,Pass
+Summer print,Nights Veneto 2020,#000000,#57A0CE,7.3248,4.5,Pass
+Summer print,Nights Veneto 2021,#000000,#4393C6,6.2276,4.5,Pass
+Summer print,Nights Veneto 2022,#000000,#65AAD3,8.2439,4.5,Pass
+Summer print,Nights Veneto 2023,#000000,#7DB8D9,9.7301,4.5,Pass
+Summer print,Nights Veneto 2024,#000000,#8ABFDC,10.5664,4.5,Pass
+Summer print,Nights Veneto 2025,#000000,#7FB8DA,9.7710,4.5,Pass
+Summer print,Nights Toscana 2020,#000000,#4B98C9,6.6339,4.5,Pass
+Summer print,Nights Toscana 2021,#000000,#4694C7,6.3211,4.5,Pass
+Summer print,Nights Toscana 2022,#000000,#70B1D7,8.9591,4.5,Pass
+Summer print,Nights Toscana 2023,#000000,#8DC0DD,10.7165,4.5,Pass
+Summer print,Nights Toscana 2024,#000000,#97C6DF,11.4590,4.5,Pass
+Summer print,Nights Toscana 2025,#000000,#90C2DE,10.9574,4.5,Pass
+Summer print,Nights Liguria 2020,#000000,#559FCD,7.2271,4.5,Pass
+Summer print,Nights Liguria 2021,#000000,#549ECD,7.1493,4.5,Pass
+Summer print,Nights Liguria 2022,#000000,#88BEDC,10.4457,4.5,Pass
+Summer print,Nights Liguria 2023,#000000,#A0CAE1,12.0302,4.5,Pass
+Summer print,Nights Liguria 2024,#000000,#A1CBE2,12.1560,4.5,Pass
+Summer print,Nights Liguria 2025,#000000,#A1CBE2,12.1560,4.5,Pass
+Summer print,Nights Sicilia 2020,#000000,#67ABD4,8.3526,4.5,Pass
+Summer print,Nights Sicilia 2021,#000000,#509BCB,6.8920,4.5,Pass
+Summer print,Nights Sicilia 2022,#000000,#8DC0DD,10.7165,4.5,Pass
+Summer print,Nights Sicilia 2023,#000000,#A5CDE3,12.4416,4.5,Pass
+Summer print,Nights Sicilia 2024,#000000,#A5CDE3,12.4416,4.5,Pass
+Summer print,Nights Sicilia 2025,#000000,#A7CEE4,12.5919,4.5,Pass
+Summer print,Nights Campania 2020,#000000,#5AA3CF,7.5746,4.5,Pass
+Summer print,Nights Campania 2021,#000000,#5DA4D0,7.6864,4.5,Pass
+Summer print,Nights Campania 2022,#000000,#98C7DF,11.5700,4.5,Pass
+Summer print,Nights Campania 2023,#000000,#AFD1E6,13.0856,4.5,Pass
+Summer print,Nights Campania 2024,#000000,#B2D2E8,13.2769,4.5,Pass
+Summer print,Nights Campania 2025,#000000,#B4D3E8,13.4236,4.5,Pass
+Summer print,Nights Trento 2020,#000000,#9BC8E0,11.7318,4.5,Pass
+Summer print,Nights Trento 2021,#FFFFFF,#1967AD,5.8580,4.5,Pass
+Summer print,Nights Trento 2022,#000000,#98C7DF,11.5700,4.5,Pass
+Summer print,Nights Trento 2023,#000000,#B2D2E8,13.2769,4.5,Pass
+Summer print,Nights Trento 2024,#000000,#B4D3E8,13.4236,4.5,Pass
+Summer print,Nights Trento 2025,#000000,#AFD1E6,13.0856,4.5,Pass
+Summer print,Nights Valle d’Aosta 2020,#000000,#A8CEE4,12.6138,4.5,Pass
+Summer print,Nights Valle d’Aosta 2021,#FFFFFF,#1C6BB0,5.5565,4.5,Pass
+Summer print,Nights Valle d’Aosta 2022,#000000,#AFD1E6,13.0856,4.5,Pass
+Summer print,Nights Valle d’Aosta 2023,#000000,#BAD6EA,13.8946,4.5,Pass
+Summer print,Nights Valle d’Aosta 2024,#000000,#C6DBEF,14.7802,4.5,Pass
+Summer print,Nights Valle d’Aosta 2025,#000000,#BCD7EB,14.0581,4.5,Pass
+Summer print,Nights Umbria 2020,#000000,#61A7D2,7.9664,4.5,Pass
+Summer print,Nights Umbria 2021,#000000,#78B5D8,9.3997,4.5,Pass
+Summer print,Nights Umbria 2022,#000000,#ADD0E6,12.9418,4.5,Pass
+Summer print,Nights Umbria 2023,#000000,#C5DAEE,14.6372,4.5,Pass
+Summer print,Nights Umbria 2024,#000000,#C9DDF0,15.0843,4.5,Pass
+Summer print,Nights Umbria 2025,#000000,#C9DDF0,15.0843,4.5,Pass
+Summer print,Nights Bolzano/Bozen 2020,#000000,#A2CBE2,12.1768,4.5,Pass
+Summer print,Nights Bolzano/Bozen 2021,#000000,#63A9D3,8.1463,4.5,Pass
+Summer print,Nights Bolzano/Bozen 2022,#000000,#B9D5EA,13.7687,4.5,Pass
+Summer print,Nights Bolzano/Bozen 2023,#000000,#C8DCEF,14.9396,4.5,Pass
+Summer print,Nights Bolzano/Bozen 2024,#000000,#CBDEF0,15.2461,4.5,Pass
+Summer print,Nights Bolzano/Bozen 2025,#000000,#C6DBEF,14.7802,4.5,Pass
+Summer print,Nights Piemonte 2020,#000000,#BBD6EB,13.9312,4.5,Pass
+Summer print,Nights Piemonte 2021,#000000,#A7CEE4,12.5919,4.5,Pass
+Summer print,Nights Piemonte 2022,#000000,#CBDEF0,15.2461,4.5,Pass
+Summer print,Nights Piemonte 2023,#000000,#CEE0F1,15.5568,4.5,Pass
+Summer print,Nights Piemonte 2024,#000000,#D1E2F2,15.8718,4.5,Pass
+Summer print,Nights Piemonte 2025,#000000,#CCDFF1,15.3927,4.5,Pass
+Summer print,Nights Lombardia 2020,#000000,#CEE0F1,15.5568,4.5,Pass
+Summer print,Nights Lombardia 2021,#000000,#B7D4EA,13.6190,4.5,Pass
+Summer print,Nights Lombardia 2022,#000000,#CCDFF1,15.3927,4.5,Pass
+Summer print,Nights Lombardia 2023,#000000,#D3E3F3,16.0516,4.5,Pass
+Summer print,Nights Lombardia 2024,#000000,#D7E6F4,16.5145,4.5,Pass
+Summer print,Nights Lombardia 2025,#000000,#D2E3F3,16.0222,4.5,Pass
+Summer print,Nights Lazio 2020,#000000,#EBF3FB,18.7457,4.5,Pass
+Summer print,Nights Lazio 2021,#000000,#D4E4F3,16.1910,4.5,Pass
+Summer print,Nights Lazio 2022,#000000,#DBE9F6,16.9983,4.5,Pass
+Summer print,Nights Lazio 2023,#000000,#E2EDF8,17.7029,4.5,Pass
+Summer print,Nights Lazio 2024,#000000,#E4EFF9,18.0133,4.5,Pass
+Summer print,Nights Lazio 2025,#000000,#E8F1FA,18.3937,4.5,Pass
+Tableau original,2020,#1170AA,#FFFFFF,5.3545,3,Pass
+Tableau original,2021,#FC7D0B,#FFFFFF,2.5999,3,Below
+Tableau original,2022,#A3ACB9,#FFFFFF,2.2929,3,Below
+Tableau original,2023,#57606C,#FFFFFF,6.3734,3,Pass
+Tableau original,2024,#5FA2CE,#FFFFFF,2.7829,3,Below
+Tableau original,2025,#C85200,#FFFFFF,4.5037,3,Pass
+Tableau original,X ticks,#7C7C7C,#FFFFFF,4.1740,4.5,Below
+Tableau unequal-axis-ranges,2020,#1170AA,#FFFFFF,5.3545,3,Pass
+Tableau unequal-axis-ranges,2021,#7851A9,#FFFFFF,5.9180,3,Pass
+Tableau unequal-axis-ranges,2022,#00756A,#FFFFFF,5.5961,3,Pass
+Tableau unequal-axis-ranges,2023,#57606C,#FFFFFF,6.3734,3,Pass
+Tableau unequal-axis-ranges,2024,#5FA2CE,#FFFFFF,2.7829,3,Below
+Tableau unequal-axis-ranges,2025,#C85200,#FFFFFF,4.5037,3,Pass
+Tableau unequal-axis-ranges,X ticks,#7C7C7C,#FFFFFF,4.1740,4.5,Below

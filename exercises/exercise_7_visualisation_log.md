@@ -2,9 +2,15 @@
 
 I tested 11 charts using RAWGraphs, Matplotlib and Tableau Cloud. The [figure index](07-tools-and-libraries/README.md) links each chart to its current use. The original paper sketch and all test exports are still available.
 
-**For the project PDF**, I selected the national time series (4), regional heatmaps (5), Tableau scatterplot (11) and guest residence profiles (6). Together they answer the [four revised questions](08-research-questions.md). The Tableau export still needs the contrast changes identified in [Exercise 11](exercise_11_accessibility_report.md).
+## Final chart selection
+
+**Six figures for the project PDF.** The national time series (4), regional heatmaps (5), Tableau scatterplot (11) and guest residence profiles (6) answer the [four revised questions](08-research-questions.md). I kept both summer comparisons because the heatmaps identify regions and the scatterplot shows the relationship across all 126 observations. The regional winter ranking (8) and three tourism calendars (10) close the discussion by showing how seasons differ across regions. The Tableau export still needs the tick label adjustment identified in [Exercise 11](exercise_11_accessibility_report.md).
 
 **For the [Exercise 9 video](09-alternative-output/README.md)**, I reused the national series and regional heatmaps, then added four charts (7–10) to examine winter and monthly variation.
+
+**Two supplementary figures.** I kept the national winter trend (7) for pandemic context. The regional ranking answers the geographical question more directly. The coefficient of variation heatmap (9) compares six years, while the calendars show when peaks occurred in 2024. Exercise 11 covers all eight figures.
+
+**Three earlier experiments.** I retained the RAWGraphs bars (1) for exploration, dropped the arrivals-only chart (2) and replaced the colour-only scatterplot (3) with Tableau. All three original exports remain available.
 
 ## Initial paper sketch for the regional comparison
 
@@ -24,11 +30,11 @@ On 21 December I kept five of the first six tests. The decisions below show how 
 | 4 | 21 Dec 2026 | Matplotlib 3.11.2 | Monthly arrivals and nights in Italy, 2020–2025 · [national_monthly.csv](../data/processed/national_monthly.csv) | [Paired time series](../visualisations/matplotlib/italy_monthly_tourism_2020_2025.png) | **Kept for Q1 and the video.** The two panels show the recurring summer peaks and the recovery after the 2020 downturn. |
 | 5 | 21 Dec 2026 | Matplotlib 3.11.2 | Summer shares of arrivals and nights across 21 regions and six years · [regional_summer.csv](../data/processed/regional_summer.csv) | [Regional heatmaps](../visualisations/matplotlib/regional_summer_concentration_2020_2025.png) | **Kept for Q2, Q3 and the video.** Matching scales and row order let me compare arrivals with nights for each region and year. |
 | 6 | 21 Dec 2026 | Matplotlib 3.11.2 | Mean monthly overnight indices by residence, 2022–2025 · [residence_indices_2022_2025.csv](../data/processed/residence_indices_2022_2025.csv) | [Domestic and foreign profiles](../visualisations/matplotlib/overnight_stays_by_residence_2022_2025.png) | **Kept for Q4.** The two lines reveal differences in peak timing that the national totals hide. |
-| 7 | 22 Dec 2026 | Matplotlib 3.11.2 | National overnight counts and winter shares for five December–February periods · [winter data](../data/processed/winter_nights.csv) | [Five winters](../visualisations/matplotlib/italy_winter_nights_and_shares.png) | **Kept for Exercise 9.** Separate scales show how the counts and the share of July–June nights changed after the pandemic winter. |
-| 8 | 23 Dec 2026 | Matplotlib 3.11.2 | Ranked 2024/25 shares for all 21 regions · [winter data](../data/processed/winter_nights.csv) | [Regional winter shares](../visualisations/matplotlib/regional_winter_share_2024_25.png) | **Kept for Exercise 9.** The national reference line puts Valle d’Aosta’s 33.39% and Sardegna’s 2.47% in context. |
-| 9 | 22 Dec 2026 | Matplotlib 3.11.2 | Monthly variation in overnight stays by region and year · [annual CVs](../data/processed/annual_nights_cv.csv) | [Regional CV heatmap](../visualisations/matplotlib/regional_overnight_cv.png) | **Kept for Exercise 9.** The outlined minima identify the most even spread each year, independently of total volume. |
-| 10 | 22 Dec 2026 | Matplotlib 3.11.2 | Indexed monthly nights in three regions in 2024 · [regional nights](../data/cleaned/v1/regional_nights.csv) | [Three calendars](../visualisations/matplotlib/three_tourism_calendars_2024.png) | **Kept for Exercise 9.** Indexing each region to its own monthly mean reveals Calabria’s summer peak, Valle d’Aosta’s two busy seasons and Lazio’s more even profile. |
-| 11 | 23 Dec 2026 | Tableau Cloud | Summer shares of arrivals and nights for 126 region-years · [regional data](../data/processed/regional_summer.csv) | [Tableau scatterplot](../visualisations/tableau/summer_concentration_arrivals_vs_nights.png) | **Selected for Q3 in the PDF.** Shape and colour both identify year. [Exercise 11](exercise_11_accessibility_report.md) flags three marker colours and the horizontal tick labels for revision. |
+| 7 | 22 Dec 2026 | Matplotlib 3.11.2 | National overnight counts and winter shares for five December–February periods · [winter data](../data/processed/winter_nights.csv) | [Five winters](../visualisations/matplotlib/italy_winter_nights_and_shares.png) | **Supplementary and used in Exercise 9.** Separate scales show how the counts and the share of July–June nights changed after the pandemic winter. |
+| 8 | 23 Dec 2026 | Matplotlib 3.11.2 | Ranked 2024/25 shares for all 21 regions · [winter data](../data/processed/winter_nights.csv) | [Regional winter shares](../visualisations/matplotlib/regional_winter_share_2024_25.png) | **Kept for the PDF and Exercise 9.** The national reference line puts Valle d’Aosta’s 33.39% and Sardegna’s 2.47% in context. |
+| 9 | 22 Dec 2026 | Matplotlib 3.11.2 | Monthly variation in overnight stays by region and year · [annual CVs](../data/processed/annual_nights_cv.csv) | [Regional CV heatmap](../visualisations/matplotlib/regional_overnight_cv.png) | **Supplementary and used in Exercise 9.** The outlined minima identify the most even spread each year, independently of total volume. |
+| 10 | 22 Dec 2026 | Matplotlib 3.11.2 | Indexed monthly nights in three regions in 2024 · [regional nights](../data/cleaned/v1/regional_nights.csv) | [Three calendars](../visualisations/matplotlib/three_tourism_calendars_2024.png) | **Kept for the PDF and Exercise 9.** Indexing each region to its own monthly mean reveals Calabria’s summer peak, Valle d’Aosta’s two busy seasons and Lazio’s more even profile. |
+| 11 | 23 Dec 2026 | Tableau Cloud | Summer shares of arrivals and nights for 126 region-years · [regional data](../data/processed/regional_summer.csv) | [Tableau scatterplot](../visualisations/tableau/summer_concentration_arrivals_vs_nights.png) | **Selected for Q3 in the PDF.** Shape and colour both identify year. [Exercise 11](exercise_11_accessibility_report.md) flags the horizontal tick numbers for revision. |
 
 ## Experiment 1 – RAWGraphs
 
@@ -144,11 +150,11 @@ Calabria reached 3.86 times its mean in August. Valle d’Aosta reached 2.29 tim
 
 ### Comparing summer arrivals and overnight stays
 
-I revisited experiment 3 with the same 126 observations. Each point represents a region and year. The horizontal axis shows the summer share of arrivals (25–70%) and the vertical axis shows the share of overnight stays (25–85%). I used a distinct marker shape for each year as well as colour.
+I revisited experiment 3 with the same 126 observations. Each point represents a region and year. The horizontal axis shows the summer share of arrivals and the vertical axis shows the summer share of overnight stays. I used a distinct marker shape for each year as well as colour.
 
-The axes cover different ranges, so I checked the unrounded percentages to count the exceptions. The share of nights exceeded the share of arrivals in 123 cases. The exceptions were Valle d’Aosta in 2020 and 2024 and Lazio in 2025.
+I checked the unrounded percentages to count the exceptions. The share of nights exceeded the share of arrivals in 123 cases. The exceptions were Valle d’Aosta in 2020 and 2024 and Lazio in 2025.
 
-I selected Tableau for Q3 because the shapes give readers another way to identify years. Some points still overlap. The [accessible table](11-checks/regional-shares.md) lets readers look up each pair without hovering. Before using the PNG in the PDF, I need to darken the 2021, 2022 and 2024 markers and the horizontal tick labels, then repeat the contrast checks.
+I selected Tableau for Q3 because the shapes give readers another way to identify years. Some points still overlap. The [accessible table](11-checks/regional-shares.md) lets readers look up each pair without hovering. The [previous version](../visualisations/tableau/history/unequal-axis-ranges.png) used 25–70% for arrivals and 25–85% for nights. I chose 25–80% on both axes because the same distance now represents the same percentage-point change. All 126 points fit. The darker 2024 asterisk passes the contrast check. Horizontal tick labels still need stronger contrast. The [original export](../visualisations/tableau/history/original.png) preserves the earlier colours.
 
 ## Tools and sources
 

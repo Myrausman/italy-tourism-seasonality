@@ -4,7 +4,7 @@
 
 **Is tourism in Italy mainly a summer phenomenon, or do some regions maintain tourism throughout the year, including winter?**
 
-The latest local review copy is `beyond-summer-seasons.mp4` (90 seconds, 1920 × 1080). The [full story](beyond-summer.md) and [captions](seasons.srt) describe this version. For audio alone, open the local file `beyond-summer-seasons.m4a`. The video and production files stay on the author’s computer. No voice recordings or narrated videos are tracked in Git.
+I watched the final local video `beyond-summer-seasons.mp4` (90 seconds, 1920 × 1080). The [full story](beyond-summer.md) and [captions](seasons.srt) describe this version. For audio alone, open the local file `beyond-summer-seasons.m4a`. The video and production files stay on the author’s computer. No voice recordings or narrated videos are tracked in Git.
 
 For tourism planners, the timing of overnight demand can affect how they schedule staff and services. The national chart introduces the summer peak. The seasonal comparisons then show why the same staffing schedule may not fit every region.
 
@@ -29,7 +29,9 @@ For tourism planners, the timing of overnight demand can affect how they schedul
 
 ## Sources and production
 
-ISTAT arrivals (CC BY 4.0) and Eurostat overnight stays (Eurostat statistical data reuse policy). The project aggregates and compares published counts. Eurostat bears no responsibility for these changes. See [source tables and terms](../../report/sources-and-licences.md). The licence for the original material is pending.
+ISTAT arrivals (CC BY 4.0) and Eurostat overnight stays (Eurostat statistical data reuse policy). The project aggregates and compares published counts. Eurostat bears no responsibility for these changes. See [source tables and terms](../../report/sources-and-licences.md).
+
+© 2026 Maira Usman. The original contributions to the video `beyond-summer-seasons.mp4`, story, captions and stills are licensed under [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/). See the [project licence](../../LICENSE.md) for exclusions.
 
 Codex (GPT-6) assisted with the script, captions, animation and music using [animate-pls](https://github.com/samadpls/animate-pls), Chromium and FFmpeg. At my request, VoxCPM2 generated the narration after the opening from my own sample. Automatic transcription helped check the takes. Personal review of pronunciation and voice similarity is pending.
 

@@ -1,4 +1,4 @@
-"""Measure the four Exercise 11 PNGs. Requires Pillow, numpy, colorspacious 1.1.2."""
+"""Measure the eight Exercise 11 charts and their earlier versions. Requires Pillow, numpy, colorspacious 1.1.2."""
 import csv
 from itertools import combinations
 from pathlib import Path
@@ -101,13 +101,69 @@ for title, start in [('Arrivals', 304), ('Nights', 1053)]:
                     check(title, f'{other} / {label}', c, colour)
                     pairs.append((c, colour))
 assert len(pairs) == 450
+# Check the actual central glyph pixels and a clear patch of each cell.
+ink = '#0B3040'
+white = '#FFFFFF'
+black = '#000000'
+for group, file, size, palette in [
+    ('Five winters','italy_winter_nights_and_shares',(2160,900),[ink,black,teal,rust]),
+    ('Winter ranking','regional_winter_share_2024_25',(2160,1548),[ink,teal,rust]),
+    ('Calendars','three_tourism_calendars_2024',(2340,864),[ink,teal,rust,'#666666']),
+    ('Residence print','overnight_stays_by_residence_2022_2025',(1800,800),[black,'#4D4D4D',teal,rust,'#808080'])]:
+    folder = 'checked' if group in ['Calendars','Residence print','Winter ranking'] else 'matplotlib'
+    arr = png(f'{folder}/{file}.png',size)
+    present = {hexcode(c) for n,c in Image.fromarray(arr).getcolors(100000)}
+    for colour in palette:
+        assert colour in present, (file,colour)
+        check(group,'Text or mark on white',colour,white,3 if colour in ['#666666','#808080'] or (group in ['Five winters','Winter ranking'] and colour in [teal,rust]) else 4.5)
+for c in [teal,rust,ink]:
+    check('Calendars original','Mean line on bar','#666666',c)
+for c in [teal,rust]:
+    check('Winter ranking original','Guide behind bar',ink,c)
+    check('Five winters','Axis beside bar',ink,c)
+for group in ['CV original','CV print','Summer print']:
+    cv = group.startswith('CV')
+    old = group.endswith('original')
+    if cv:
+        folder = 'matplotlib' if old else 'checked'
+        arr = png(folder+'/regional_overnight_cv.png',(1800,1710))
+        with (ROOT/'data/processed/annual_nights_cv.csv').open() as f:
+            values = {(r['region'],int(r['year'])):float(r['nights_cv']) for r in csv.DictReader(f)}
+        names = sorted(regions,key=lambda n:values[n,2024])
+        panels = [('CV',.265*1800,.72*1800,.12*1710,.805*1710)]
+        check(group,'Headings, tick labels and source',ink,white,4.5)
+    else:
+        arr = png('checked/regional_summer_concentration_2020_2025.png',(2000,1400))
+        names = regions
+        panels = [('Arrivals',304,718,107,1195),('Nights',1053,718,107,1195)]
+    for label, left, width, top, height in panels:
+        for i,region in enumerate(names):
+            for j in range(6):
+                x,y = int(left+(j+.5)*width/6),int(top+(i+.5)*height/21)
+                bg = hexcode(arr[y,x-int(width/16)])
+                if not cv:
+                    assert bg == hexcode(arr[y-12,x-int(width/16)])
+                area = arr[y-16:y+16,x-44:x+44]
+                colours_here = {hexcode(c) for n,c in Image.fromarray(area).getcolors(10000) if n>8}
+                glyph = [c for c in ([white,ink] if old else [white,black]) if c in colours_here]
+                assert len(glyph)==1, (group,i,j,glyph)
+                check(group, f'{label} {region} {2020+j}', glyph[0],bg,4.5)
+                if cv and values[region,2020+j]==min(values[n,2020+j] for n in names):
+                    check(group,'Minimum outline '+str(2020+j),rust if old else ink,bg)
+for file in sorted((VIS/'tableau/history').glob('*.png')):
+    before = np.asarray(Image.open(file).convert('RGB'))
+    for year in range(6):
+        check('Tableau '+file.stem,str(2020+year),hexcode(before[221+20*year,690]))
+    check('Tableau '+file.stem,'X ticks',darkest(before[660:680,61:670]),white,4.5)
+
 with (OUT / 'contrast.csv').open('w', newline='') as f:
     writer = csv.writer(f, lineterminator='\n')
     writer.writerow(['chart','element','colour','adjacent','ratio','reference','result'])
     writer.writerows(checks)
 
 # Simulate sampled colours, preserving the original PNGs.
-colours = sorted(set(markers + [teal,rust] + [c for pair in pairs for c in pair]))
+colours = sorted({c for row in checks for c in row[2:4]})
+probes = []
 values = np.array([rgb(c) for c in colours])
 with (OUT / 'simulation.csv').open('w', newline='') as f:
     writer = csv.writer(f, lineterminator='\n')
@@ -122,6 +178,9 @@ with (OUT / 'simulation.csv').open('w', newline='') as f:
             sim = cspace_convert(values, {'name':'sRGB1+CVD','cvd_type':mode,'severity':100}, 'sRGB1')
         lookup = dict(zip(colours, map(hexcode, np.rint(np.clip(sim,0,1)*255).astype(int))))
         writer.writerows([mode, c, v] for c,v in lookup.items())
+        for name,item,a,b,_,ref,_ in checks:
+            test = ratio(lookup[a],lookup[b])
+            probes.append([mode,name,item,lookup[a],lookup[b],f'{test:.4f}',ref,'Pass' if test >= ref else 'Below'])
         low = sum(ratio(lookup[a],lookup[b]) < 3 for a,b in pairs)
         passed = [2020+i for i,c in enumerate(markers) if ratio(lookup[c],'#FFFFFF') >= 3]
         print(mode, 'heatmap below', low, 'marker years passing', passed,
@@ -143,3 +202,8 @@ with (OUT / 'regional-shares.md').open('w') as f:
                 print(f"| {r['region']} | {a:.2f}% | {b:.2f}% | {b-a:+.2f} |", file=f)
         if year < 2025:
             print(file=f)
+
+with (OUT / 'simulated-pairs.csv').open('w', newline='') as f:
+    writer = csv.writer(f, lineterminator='\n')
+    writer.writerow(['mode','chart','element','foreground','background','ratio','reference','result'])
+    writer.writerows(probes)

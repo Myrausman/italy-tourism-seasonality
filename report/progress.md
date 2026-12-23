@@ -1,10 +1,10 @@
 # Beyond Summer · My project progress
 
-22 December 2026
+23 December 2026
 
 ## Where I am now
 
-I’m in Module 8, *Present*. I’ve prepared evidence for [Exercises 1–8](../exercises/README.md). [Exercise 8](../exercises/08-research-questions.md) connects my chart experiments to the [revised questions](../README.md#current-research-questions).
+I’m in Module 8, *Present*. Repository evidence is ready for eight exercises, including four of the five mandatory exercises. Exercise 11 is still in progress. Mandatory exercises also need proof links in Section 8 of the project PDF. The project PDF is still at the outline stage. I’ve prepared evidence for [Exercises 1–8](../exercises/README.md). [Exercise 8](../exercises/08-research-questions.md) connects my chart experiments to the [revised questions](../README.md#current-research-questions).
 
 **Primary research question**
 
@@ -27,17 +27,21 @@ One [finding](README.md#findings-by-research-question) I want to discuss is that
 
 For [Exercise 7](../exercises/exercise_7_visualisation_log.md), I tested three charts in Matplotlib and three in RAWGraphs. I kept five and dropped the RAWGraphs arrivals-only chart because the Matplotlib version also showed overnight stays. I later added four seasonal Matplotlib charts for Exercise 9 and the Tableau Cloud scatterplot for Q3. The log now covers 11 tests across three tools.
 
-For Exercise 8, I used the national trends to establish context for Q1. I compared regional rankings and the gap between measures for Q2 and Q3. I also compared the July peak for foreign nights with the August peak for domestic nights in the 2022–2025 national profiles for Q4. Regional differences by residence, the three-region comparison, winter results, year-round balance and sensitivity checks remain available as supplementary analysis.
+For Exercise 8, I used the national trends to establish context for Q1. I compared regional rankings and the gap between measures for Q2 and Q3. I also compared the July peak for foreign nights with the August peak for domestic nights in the 2022–2025 national profiles for Q4. The regional winter ranking and three 2024 calendars now close the main story. Regional differences by residence, national winter trends, the CV heatmap and sensitivity checks remain available for deeper analysis.
 
 ## What I still need to verify
 
 An automated rerun reproduced the cleaned data, merged table, chart inputs and Matplotlib figures exactly. A separate calculation also checked all 110 winter results. I still need to verify the AI-assisted findings myself, including the 123 out of 126 comparison, and record how I checked them in [Appendix A](../ai/appendix-a.md).
 
+## Presentation progress
+
+For [Exercise 9](../exercises/09-alternative-output/README.md), I selected the 90-second seasonal video. The story, captions and four stills are in the repository. The video and production files stay local. The latest [Beyond Summer story](../exercises/09-alternative-output/beyond-summer.md) adds five winters and year-round variation to the national and regional comparisons. Notebook 05 now includes a [ranking of all 21 regions](../visualisations/matplotlib/regional_winter_share_2024_25.png) by the share of July 2024–June 2025 overnight stays that fell in December–February. Automated checks against Eurostat reproduced 110 winter results and 126 regional CVs. I watched the final video. I chose [CC BY-NC-ND 4.0](../LICENSE.md) for my original report, charts, text and video. My original scripts and notebook code cells use the [MIT License](../LICENSE). I’ll add the viewing link when preparing the draft for the professor.
+
 ## What I’ll do next
 
-For [Exercise 9](../exercises/09-alternative-output/README.md), I selected the 90-second seasonal video. The story, captions and four stills are in the repository. The video and production files stay local. The latest [Beyond Summer story](../exercises/09-alternative-output/beyond-summer.md) adds five winters and year-round variation to the national and regional comparisons. Notebook 05 now includes a [ranking of all 21 regions](../visualisations/matplotlib/regional_winter_share_2024_25.png) by the share of July 2024–June 2025 overnight stays that fell in December–February. Automated checks against Eurostat reproduced 110 winter results and 126 regional CVs. I still need to listen to the narration, check the captions and decide on the output licence. Exercise 10 is an optional communication plan.
+The optional [Exercise 10 plan](../exercises/10-communication-plan.md) now covers all six parts. I still need to confirm and justify the proposed audience and message.
 
-1. **Prepare the four selected charts.** I chose the three Matplotlib charts for national trends, regional summer shares and guest residence. The Tableau scatterplot replaces the earlier RAWGraphs experiment for Q3.
-2. **Complete [Exercise 11](../exercises/exercise_11_accessibility_report.md).** Automated checks flagged three Tableau marker colours and the horizontal tick labels. I’ll revise the Tableau export, verify the measurements personally and check the alternative text and chart legibility in the PDF. The [regional table](../exercises/11-checks/regional-shares.md) gives readers the percentages without relying on shading or tooltips.
-3. **Prepare my draft PDF.** I’ll follow the 2026/27 template, answer each question, show one worked calculation and link my exercise evidence in Section 8. I’ll also choose a compatible Creative Commons licence and credit the sources and tools for each chart.
+1. **Use the six selected charts in the PDF.** I chose national trends, regional summer shares, the Tableau scatterplot, guest residence, regional winter shares and three tourism calendars. The national winter trend and CV heatmap remain supplementary. Exercise 11 covers all eight.
+2. **Complete [Exercise 11](../exercises/exercise_11_accessibility_report.md).** The [chart review PDF](checked-charts.pdf) contains the eight tested exports and their alternative text. All six Tableau marker colours pass against white and gridlines. The horizontal tick numbers measure 4.48:1 against a 4.5:1 reference. I’ll revise the Tableau export, verify the measurements personally and check the alternative text and chart legibility in the PDF. The [regional table](../exercises/11-checks/regional-shares.md) gives readers the percentages without relying on shading or tooltips.
+3. **Prepare my draft PDF.** I’ll follow the 2026/27 template, answer each question, show one worked calculation and link my exercise evidence in Section 8. I’ll include the CC BY-NC-ND 4.0 notice and credit the sources and tools for each chart.
 4. **Finish my AI appendix and submit the draft.** I’ll add the missing conversation records, explain why I used AI for restricted tasks and test the links. I’ll allow up to seven days for feedback before revising and submitting my final PDF.

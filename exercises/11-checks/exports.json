@@ -1,0 +1,58 @@
+[
+  {
+    "number": 1,
+    "path": "visualisations/matplotlib/italy_monthly_tourism_2020_2025.png",
+    "sha256": "15690b484a1702cb5fa1292eeff1b140514bfc0a6d820eb781fd976b1f7dd4a6",
+    "alt": "Two line charts show monthly arrivals and overnight stays in Italy from 2020 to 2025.",
+    "pending": ""
+  },
+  {
+    "number": 2,
+    "path": "visualisations/checked/regional_summer_concentration_2020_2025.png",
+    "sha256": "2ec09c9bdc8f667d0e204159860856ab86b9e7919d946fe94e21afdf52ec8f91",
+    "alt": "Paired heatmaps show the June–August shares of arrivals and nights for 21 regions over six years.",
+    "pending": ""
+  },
+  {
+    "number": 3,
+    "path": "visualisations/checked/overnight_stays_by_residence_2022_2025.png",
+    "sha256": "0083b5987fdb79272deb401f036b81dba1159f0e97215be6d6c1b3ef722f4ad0",
+    "alt": "Two lines compare the monthly pattern of domestic and foreign overnight stays in Italy, averaged over 2022–2025.",
+    "pending": ""
+  },
+  {
+    "number": 4,
+    "path": "visualisations/tableau/summer_concentration_arrivals_vs_nights.png",
+    "sha256": "38e85ca2da3e6d791b1ff7dba83680b9d5130006edaeda715de0eba9e3906cea",
+    "alt": "Scatterplot comparing arrivals and overnight stays in June–August as shares of annual totals for 21 Italian regions, 2020–2025.",
+    "pending": "Tableau horizontal tick labels still measure 4.48:1 against white"
+  },
+  {
+    "number": 5,
+    "path": "visualisations/matplotlib/italy_winter_nights_and_shares.png",
+    "sha256": "31ba430c650d4dbaf05d654b47f1ad02c4e75c00c76d0a2473272d14f1d0c6ae",
+    "alt": "Two bar charts show Italy’s overnight stays in December–February and their share of July–June stays over five winters.",
+    "pending": ""
+  },
+  {
+    "number": 6,
+    "path": "visualisations/checked/regional_winter_share_2024_25.png",
+    "sha256": "40eb210a5cf2c919598f8ad283d182860127a7467e289eff619c52b078af3935",
+    "alt": "Ranked bars compare winter shares for 21 regions. A dashed line marks Italy’s share of 13.15%.",
+    "pending": ""
+  },
+  {
+    "number": 7,
+    "path": "visualisations/checked/regional_overnight_cv.png",
+    "sha256": "042be5e1fa0e09968158803f872f3849a26a1f1b0fa0562f54e91aedcaabff4b",
+    "alt": "Heatmap of the coefficient of variation of monthly overnight stays for 21 regions from 2020 to 2025. A lower value means a more even spread.",
+    "pending": ""
+  },
+  {
+    "number": 8,
+    "path": "visualisations/checked/three_tourism_calendars_2024.png",
+    "sha256": "3c631a345a09be33b8eba4896340e01ccf89bc59cb8ff2852efdcb06263313ee",
+    "alt": "Three labelled bar charts compare monthly overnight stays in Calabria, Valle d’Aosta and Lazio in 2024.",
+    "pending": ""
+  }
+]

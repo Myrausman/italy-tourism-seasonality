@@ -10,19 +10,19 @@ The [experiment log](../exercise_7_visualisation_log.md) records each test, data
 | 5 | Q2 and Q3 · Which regions have the highest summer shares for each measure? | [Regional heatmaps](../../visualisations/matplotlib/regional_summer_concentration_2020_2025.png) | Matplotlib |
 | 11 | Q3 · How do the two summer shares compare? | [Arrivals versus overnight stays](../../visualisations/tableau/summer_concentration_arrivals_vs_nights.png) | Tableau Cloud |
 | 6 | Q4 · When do domestic and foreign nights peak? | [Guest residence profiles](../../visualisations/matplotlib/overnight_stays_by_residence_2022_2025.png) | Matplotlib |
+| 8 | How much of July–June tourism falls in winter? | [Regional winter shares](../../visualisations/matplotlib/regional_winter_share_2024_25.png) | Matplotlib |
+| 10 | When do the three regions peak? | [Three calendars](../../visualisations/matplotlib/three_tourism_calendars_2024.png) | Matplotlib |
 
-The [accessibility report](../exercise_11_accessibility_report.md) includes draft alternative text for all four charts and the remaining Tableau contrast changes.
+The [accessibility report](../exercise_11_accessibility_report.md) covers all eight charts. The six main figures correspond to review pages 1, 2, 4, 3, 6 and 8 in project order. Pages 5 and 7 are supplementary. Use its [print versions](../../visualisations/checked/) and [export list](../11-checks/exports.json) when preparing the PDF. The links above preserve the original Matplotlib experiments.
 
-## Additional figures for Exercise 9
+## Supplementary figures
 
-The [video](../09-alternative-output/README.md) opens with tests 4 and 5, then uses these four Matplotlib figures.
+The [video](../09-alternative-output/README.md) uses tests 4, 5, 7, 8, 9 and 10. The two figures below provide additional evidence for the video and remain outside the main PDF.
 
 | Test | Chart | Comparison |
 | --- | --- | --- |
 | 7 | [Five complete winters](../../visualisations/matplotlib/italy_winter_nights_and_shares.png) | National winter counts and shares of July–June nights |
-| 8 | [Regional winter shares](../../visualisations/matplotlib/regional_winter_share_2024_25.png) | All 21 regions against Italy in 2024/25 |
 | 9 | [Monthly variation](../../visualisations/matplotlib/regional_overnight_cv.png) | Relative variation in monthly nights across six calendar years |
-| 10 | [Three calendars](../../visualisations/matplotlib/three_tourism_calendars_2024.png) | Calabria, Valle d’Aosta and Lazio in 2024 |
 
 ## Earlier experiments
 

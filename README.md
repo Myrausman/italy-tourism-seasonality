@@ -1,8 +1,10 @@
 # Beyond Summer: Visualizing Tourism Seasonality Across Italian Regions (2020–2025)
 
+**[Beyond Summer · Exercise 9](exercises/09-alternative-output/README.md)** · [Read the story](exercises/09-alternative-output/beyond-summer.md) · [View selected frames](exercises/09-alternative-output/README.md#selected-frames) · [Captions](exercises/09-alternative-output/seasons.srt)
+
 Individual Data Visualization project · MSc in Data Science · University of Milano-Bicocca · 2026/27
 
-**Current stage** — [Exercise 11](exercises/exercise_11_accessibility_report.md) covers the four figures selected for the PDF, including the Tableau scatterplot. [Exercises 1–8](exercises/README.md) are documented. [Exercise 8](exercises/08-research-questions.md) explains how the charts shaped the questions below. The next steps are correcting contrast in Tableau, verifying the checks and preparing the draft PDF. See the [progress report](report/progress.md).
+**Current stage** — [Exercise 11](exercises/exercise_11_accessibility_report.md) covers the six figures selected for the PDF and two supplementary figures. The [chart review PDF](report/checked-charts.pdf) includes the current Tableau draft. [Exercises 1–8](exercises/README.md) are documented. The Exercise 9 video has been viewed locally and the [Exercise 10 plan](exercises/10-communication-plan.md) is in draft. [Exercise 8](exercises/08-research-questions.md) explains how the charts shaped the questions below. The next steps are correcting contrast in Tableau, verifying the checks and preparing the draft PDF. See the [progress report](report/progress.md).
 
 ## Is summer the whole story?
 
@@ -58,6 +60,8 @@ Tested with Python 3.13.9, pandas 3.1.2 and JupyterLab 4.7.0. From the repositor
 python3 -m venv .venv
 source .venv/bin/activate
 python -m pip install pandas==3.1.2 jupyterlab==4.7.0 matplotlib==3.11.2
+# Additional packages for the accessibility and PDF checks
+python -m pip install Pillow numpy colorspacious==1.1.2 PyMuPDF==1.25.5
 jupyter lab notebooks/01_initial_exploration.ipynb
 ```
 
@@ -91,7 +95,7 @@ The [methods and results](docs/indicator-options.md#notebook-04) explain how the
 
 ## Visualisation · Exercise 7
 
-[Notebook 05](notebooks/05_visualizations.ipynb) uses the [five prepared tables](data/processed/README.md) from Notebook 04. The [Exercise 7 log](exercises/exercise_7_visualisation_log.md) records seven Matplotlib charts, three RAWGraphs experiments and one Tableau Cloud scatterplot. The PDF selection pairs the [Tableau scatterplot](visualisations/tableau/summer_concentration_arrivals_vs_nights.png) with the three original Matplotlib figures. Four additional Matplotlib charts support Exercise 9.
+[Notebook 05](notebooks/05_visualizations.ipynb) uses the [five prepared tables](data/processed/README.md) from Notebook 04. The [Exercise 7 log](exercises/exercise_7_visualisation_log.md) records seven Matplotlib charts, three RAWGraphs experiments and one Tableau Cloud scatterplot. The PDF selection pairs the [Tableau scatterplot](visualisations/tableau/summer_concentration_arrivals_vs_nights.png) with five Matplotlib figures. The regional winter ranking and three tourism calendars appear in both the PDF plan and Exercise 9. The national winter trend and monthly variation heatmap remain supplementary.
 
 ## Source checks
 
@@ -105,4 +109,6 @@ The provincial downloads for Lombardia and Piemonte are archived for [optional E
 
 The [source register](data/README.md) lists the Eurostat and ISTAT tables, reuse terms and chart credits.
 
-**Proposed licence for the original report and visualizations** — [Creative Commons Attribution 4.0 International](https://creativecommons.org/licenses/by/4.0/). This would allow sharing and adaptation, including commercial reuse, with attribution. The author has yet to adopt a licence. The proposal excludes third-party data, software and project code.
+**Open-source code.** The original Python scripts and Jupyter notebook code cells are available under the [MIT License](LICENSE).
+
+**Project content.** © 2026 Maira Usman. The original report, charts, text and video are licensed under [Creative Commons Attribution–NonCommercial–NoDerivatives 4.0 International](https://creativecommons.org/licenses/by-nc-nd/4.0/) (CC BY-NC-ND 4.0). See [licence scope and suggested credit](LICENSE.md). Source data retain their own terms. Private voice samples are excluded.

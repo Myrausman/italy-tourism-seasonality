@@ -1,5 +1,7 @@
 # Sources and licences
 
+© 2026 Maira Usman. The original report, charts, text and video are licensed under [Creative Commons Attribution–NonCommercial–NoDerivatives 4.0 International](https://creativecommons.org/licenses/by-nc-nd/4.0/) (CC BY-NC-ND 4.0). The [MIT License](../LICENSE) covers original Python scripts and notebook code cells. See [scope and exclusions](../LICENSE.md). The source data retain the separate terms below.
+
 OpenSDMX 0.35.0 retrieved the two Eurostat tables on 16 December 2026 and the ISTAT arrivals table on 17 December 2026.
 
 ## Eurostat data for the regional and national comparisons
