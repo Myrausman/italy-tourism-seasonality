@@ -1,11 +1,15 @@
-# Final PDF outline
+# Beyond Summer · Draft presentation
+
+[Google Slides](https://docs.google.com/presentation/d/1mgWUAJBPPLr6frgTN4HRSzDFIww5VvlA9VBgunC72HM/edit) · [AI usage and conversations](../ai/appendix-a.md) · [Final-report conversation](https://chatgpt.com/s/cx_6b2d0da4cfe88191ba474420f7ce0626)
+
+## Report outline
 
 - Cover
 - [Research questions](../README.md#current-research-questions)
 - [About the data](about-the-data.md) · [Cleaning report](../exercises/04-cleaning-report.pdf) · [Quality comparison](../exercises/05-quality-comparison.pdf) · [Merge log](../exercises/06-merge-log.pdf)
 - [Sources and licences](sources-and-licences.md) · [Chart credit examples](../data/README.md#chart-credits-for-the-report)
 - [Methodology and worked example](../docs/data-trail.md) · [Indicator definitions](../docs/indicator-options.md)
-- [Findings for Q1–Q4](#findings-by-research-question)
+- [Findings for Q2–Q5](#findings-by-research-question)
 - [Visualisations and story](../exercises/09-video-story-and-script.pdf)
 - Answer and limits
 - [Exercises and evidence links](../exercises/README.md) · [Accessibility report and figure descriptions](../exercises/11-accessibility-report.pdf)
@@ -13,22 +17,22 @@
 - [Appendix A · Generative AI Usage](../ai/appendix-a.md)
 - Appendix B: Changes after feedback (optional)
 
-Use the course template. Check slide numbers, English text, a consistent accessible repository link, the CC BY-NC-ND 4.0 notice, and a source, licence and tool credit under each chart. In Section 8, link Exercises 1–9 and 11 to their PDFs and omit the unused optional row for Exercise 10. Build Appendix A from the [AI log](../ai/README.md) and test each conversation link.
+Slides 17 and 18 link the exercise reports and licences. Slides 19 and 20 summarise AI use and link the conversations.
 
 
 ## Chart versions for the PDF
 
-Use the [eight-page chart review](checked-charts.pdf) and [export list with alternative text](../exercises/11-checks/exports.json) for the six selected figures in presentation order (pages 1, 2, 4, 3, 6 and 8). Pages 5 and 7 remain supplementary for Exercise 9. Page 4 uses the equal-scale Tableau plot. All 24 axis labels passed the contrast check. Run the [PDF checks](../exercises/11-accessibility-report.pdf) on the final export.
+Use the [eight-page chart review](checked-charts.pdf) and [export list with alternative text](../exercises/11-checks/exports.json) for the six selected figures in presentation order (pages 1, 2, 4, 3, 6 and 8). Pages 5 and 7 remain supplementary for Exercise 9. Page 4 uses the equal-scale Tableau plot. All 24 axis labels passed the contrast check. See the [accessibility report](../exercises/11-accessibility-report.pdf).
 
 ## Findings by research question
 
-**Which Italian regions have the highest summer concentration of tourism, and how do the results differ between guest arrivals and overnight stays?**
+**Q1 · Which Italian regions have the highest summer concentration of tourism, and how do the results differ between guest arrivals and overnight stays?**
 
-### Q1 · When is tourism in Italy busiest, and how has it changed between 2020 and 2025?
+### Q2 · When is tourism in Italy busiest, and how has it changed between 2020 and 2025?
 
 Overnight stays peaked in August every year. Arrivals peaked in July in 2022 and 2023 and in August in the other four years. Both measures recovered after the sharp downturn in 2020. The [national chart](../visualisations/matplotlib/italy_monthly_tourism_2020_2025.png) shows this recovery, although the 2025 coverage change complicates comparisons.
 
-### Q2 · Which Italian regions have the highest summer concentration of tourism?
+### Q3 · Which regions have the highest summer shares, and how stable are their rankings?
 
 Calabria had the highest summer shares of both arrivals and nights in every year. In [2024](../docs/data-trail.md#calabria-in-2024), the shares were 59.43% and 72.33% respectively.
 
@@ -36,13 +40,13 @@ Using the top three places as an example of high concentration, two regions appe
 
 Only 3 of 21 regions kept the same rank for arrivals across all six years. For nights, 4 did. Calabria stayed first on both measures. Puglia ranked fourth for arrivals in 2020 and fifth in 2021. Abruzzo moved from fifth to third. For nights, Sardegna moved from third to fourth over the same years. These ranks use the [unrounded summer shares](../data/processed/regional_summer.csv) in descending order within each year.
 
-### Q3 · How do summer concentration patterns differ between guest arrivals and overnight stays?
+### Q4 · How frequently are overnight stays more concentrated in summer than arrivals?
 
 In **123 of 126 region-year observations**, June–August accounted for a larger share of annual overnight stays than of annual arrivals. The exceptions were Valle d’Aosta in 2020 and 2024 and Lazio in 2025.
 
 The [Tableau scatterplot](../visualisations/tableau/summer_concentration_arrivals_vs_nights.png) shows that the two summer shares generally rise together. Comparing the unrounded percentages in the [regional table](../data/processed/regional_summer.csv) adds a practical point. Looking at check-ins alone would usually understate how concentrated overnight accommodation use was in summer. The data do not link individual arrivals to nights, so this finding cannot establish how long each guest stayed.
 
-### Q4 · Do domestic and foreign tourists follow different seasonal patterns in Italy?
+### Q5 · Do domestic and foreign tourists follow different seasonal patterns in Italy?
 
 In the [2022–2025 monthly profiles](../data/processed/residence_indices_2022_2025.csv), foreign nights peaked in July and domestic nights in August. In September, foreign nights were still 54% above their own monthly mean, compared with 10% for domestic nights. Each index compares a month with the same group’s mean month in that year, then averages across the four years.
 

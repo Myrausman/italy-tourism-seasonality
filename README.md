@@ -4,7 +4,7 @@
 
 Individual Data Visualization project · MSc in Data Science · University of Milano-Bicocca · 2026/27
 
-**Current stage** — [Exercise 11](exercises/11-accessibility-report.pdf) covers the six figures selected for the PDF and two supplementary figures. The [chart review PDF](report/checked-charts.pdf) includes the revised Tableau scatterplot. [Exercises 1–8](exercises/README.md) are documented. The Exercise 9 video is available in the repository. [Exercise 8](exercises/08-research-questions.pdf) explains how the charts shaped the questions below. The next steps are personally verifying the measurements and preparing the draft PDF. See the [progress report](report/progress.md).
+I reviewed all ten [exercise reports](exercises/README.md) and all seven notebooks. [Exercise 11](exercises/11-accessibility-report.pdf) covers the six figures used in the presentation and two supplementary figures. The [chart review PDF](report/checked-charts.pdf) includes the revised Tableau scatterplot.
 
 ## Is summer the whole story?
 
@@ -14,18 +14,22 @@ The [Exercise 9 story](exercises/09-video-story-and-script.pdf) follows these di
 
 ## Current research questions
 
+[Google Slides](https://docs.google.com/presentation/d/1mgWUAJBPPLr6frgTN4HRSzDFIww5VvlA9VBgunC72HM/edit) · [AI usage and conversations](ai/appendix-a.md) · [Final-report conversation](https://chatgpt.com/s/cx_6b2d0da4cfe88191ba474420f7ce0626)
+
+The presentation numbers the primary question Q1. Earlier exercise reports and conversation records use Q1–Q4 for the supporting questions now numbered Q2–Q5.
+
 **Primary research question**
 
-**Which Italian regions have the highest summer concentration of tourism, and how do the results differ between guest arrivals and overnight stays?**
+**Q1 · Which Italian regions have the highest summer concentration of tourism, and how do the results differ between guest arrivals and overnight stays?**
 
 **Four questions guiding the analysis**
 
-- **Q1** When is tourism in Italy busiest, and how has it changed between 2020 and 2025?
-- **Q2** Which Italian regions have the highest summer concentration of tourism?
-- **Q3** How do summer concentration patterns differ between guest arrivals and overnight stays?
-- **Q4** Do domestic and foreign tourists follow different seasonal patterns in Italy?
+- **Q2** When is tourism in Italy busiest, and how has it changed between 2020 and 2025?
+- **Q3** Which regions have the highest summer shares, and how stable are their rankings?
+- **Q4** How frequently are overnight stays more concentrated in summer than arrivals?
+- **Q5** Do domestic and foreign tourists follow different seasonal patterns in Italy?
 
-Q1 follows [monthly arrivals and overnight stays in Italy](data/processed/national_monthly.csv) from January 2020 through December 2025. Q2 and Q3 answer the primary question. I divide June–August [ISTAT arrivals](docs/data-trail.md#istat-arrivals) and Eurostat overnight stays by their respective calendar-year totals for each of 21 Italian NUTS 2 areas, with Trento and Bolzano/Bozen separate. I rank the shares separately each year from 2020 to 2025 and compare them before rounding. For Q4, I compare domestic and foreign overnight stays using [national monthly indices](data/processed/residence_indices_2022_2025.csv) averaged over 2022–2025.
+Q2 follows [monthly arrivals and overnight stays in Italy](data/processed/national_monthly.csv) from January 2020 through December 2025. Q3 and Q4 answer the primary question. I divide June–August [ISTAT arrivals](docs/data-trail.md#istat-arrivals) and Eurostat overnight stays by their respective calendar-year totals for each of 21 Italian NUTS 2 areas, with Trento and Bolzano/Bozen separate. I rank the shares separately each year from 2020 to 2025 and compare them before rounding. For Q5, I compare domestic and foreign overnight stays using [national monthly indices](data/processed/residence_indices_2022_2025.csv) averaged over 2022–2025.
 
 **Why it matters**
 
@@ -77,7 +81,7 @@ Run each cleaning notebook from start to finish with a fresh kernel. The last ce
 
 ## Regional merge
 
-For [Exercise 6](exercises/06-merge-log.pdf), I chose to compare arrivals and overnight stays for the same destination, month and visitor residence group. The [merged CSV](data/merged/regional_arrivals_nights.csv) preserves all three groups. For Q1–Q3, select `residence=TOTAL` to obtain 1,512 destination-months. The [Calabria example](docs/data-trail.md#calabria-in-2024) shows how the two summer shares are calculated.
+For [Exercise 6](exercises/06-merge-log.pdf), I chose to compare arrivals and overnight stays for the same destination, month and visitor residence group. The [merged CSV](data/merged/regional_arrivals_nights.csv) preserves all three groups. For Q2–Q4, select `residence=TOTAL` to obtain 1,512 destination-months. The [Calabria example](docs/data-trail.md#calabria-in-2024) shows how the two summer shares are calculated.
 
 With the environment activated, run `python scripts/merge_regional.py` from the repository root. This regenerates the merged CSV and checks it against both cleaned inputs. The inputs stay unchanged.
 

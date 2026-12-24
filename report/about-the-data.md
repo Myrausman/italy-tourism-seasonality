@@ -12,7 +12,7 @@ Eurostat publishes the two overnight-stay tables. I used OpenSDMX to retrieve mo
 | [National overnight stays · TOUR_OCC_NIM](https://ec.europa.eu/eurostat/databrowser/view/tour_occ_nim/default/table) | 216 observations for Italy (`IT`). Each row gives the published national count for one year-month and residence category. This series provides the national comparison for the winter question. |
 | [ISTAT regional arrivals · 122_54_DF_DCSC_TUR_3](../data/raw/istat/2026-12-17/arrivals.csv) | 4,536 monthly observations across the same 21 areas from January 2020 through December 2025. Each row gives arrivals for one destination, month and residence category. The extract covers residents of Italy (`IT`), residents abroad (`WRL_X_ITA`) and all origins (`WORLD`). |
 
-Q1 follows national monthly arrivals and nights from 2020 to 2025. Q2 and Q3 compare the summer share of ISTAT arrivals (`WORLD`) with the summer share of Eurostat nights (`TOTAL`). This distinguishes when guests check in from how many nights they spend.
+Q2 follows national monthly arrivals and nights from 2020 to 2025. Q3 and Q4 compare the summer share of ISTAT arrivals (`WORLD`) with the summer share of Eurostat nights (`TOTAL`). This distinguishes when guests check in from how many nights they spend.
 
 ## Quality and limits
 
@@ -26,7 +26,7 @@ The [ISTAT checks](../exercises/03-opensdmx.pdf) found that domestic and foreign
 
 The [Exercise 4 report](../exercises/04-cleaning-report.pdf) documents the three [cleaned tables](../data/cleaned/v1/). I combined Eurostat regional dates, standardised residence labels and aligned nine ISTAT destination codes with Eurostat. Each table keeps four fields. All 9,288 observations matched their original counts. No missing counts required estimation.
 
-For [Exercise 6](../exercises/06-merge-log.pdf), I chose to pair ISTAT arrivals with Eurostat overnight stays to compare their summer concentration. Each [merged row](../data/merged/regional_arrivals_nights.csv) covers the same destination, month and residence group in both sources. A full outer join checked for missing counterparts on either side. All 4,536 keys matched once, with no duplicates or corrections. Selecting the published total leaves 1,512 destination-months for Q1–Q3. For Q4, I sum nights across regions separately for domestic and foreign guests and compare their national monthly indices over 2022–2025. For the regional analysis, I calculate each measure’s summer share using its own annual total.
+For [Exercise 6](../exercises/06-merge-log.pdf), I chose to pair ISTAT arrivals with Eurostat overnight stays to compare their summer concentration. Each [merged row](../data/merged/regional_arrivals_nights.csv) covers the same destination, month and residence group in both sources. A full outer join checked for missing counterparts on either side. All 4,536 keys matched once, with no duplicates or corrections. Selecting the published total leaves 1,512 destination-months for Q2–Q4. For Q5, I sum nights across regions separately for domestic and foreign guests and compare their national monthly indices over 2022–2025. For the regional analysis, I calculate each measure’s summer share using its own annual total.
 
 ## Why these sources
 

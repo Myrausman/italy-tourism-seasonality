@@ -6,9 +6,9 @@ Use this page for the methodology section. The [source register](../data/README.
 
 | Source and original file | How it was obtained | Where to inspect it | Intended use |
 | --- | --- | --- | --- |
-| [Eurostat regional](../data/raw/eurostat/2026-12-16/tour_occ_nin2m.csv) | [OpenSDMX script](../scripts/download_eurostat.py) | Sections 1 and 3 | Q1–Q4, 21 NUTS 2 areas. Combine year in `TIME_PERIOD` with `month`. |
+| [Eurostat regional](../data/raw/eurostat/2026-12-16/tour_occ_nin2m.csv) | [OpenSDMX script](../scripts/download_eurostat.py) | Sections 1 and 3 | Q2–Q5, 21 NUTS 2 areas. Combine year in `TIME_PERIOD` with `month`. |
 | [Eurostat Italy](../data/raw/eurostat/2026-12-16/tour_occ_nim.csv) | [OpenSDMX script](../scripts/download_eurostat.py) | Sections 2 and 3 | National checks and supplementary winter analysis. `TIME_PERIOD` already contains year and month. |
-| [ISTAT guest arrivals](../data/raw/istat/2026-12-17/arrivals.csv) | [OpenSDMX script](../scripts/download_istat.py) | Section 4 · [Coverage checks](../exercises/03-opensdmx.pdf) | Q1–Q3, all origins (`WORLD`) |
+| [ISTAT guest arrivals](../data/raw/istat/2026-12-17/arrivals.csv) | [OpenSDMX script](../scripts/download_istat.py) | Section 4 · [Coverage checks](../exercises/03-opensdmx.pdf) | Q2–Q4, all origins (`WORLD`) |
 
 The section numbers refer to the [exploration notebook](../notebooks/01_initial_exploration.ipynb). The [Eurostat checks](../scripts/validate_eurostat.py) also run directly on the archived extracts.
 
@@ -22,10 +22,10 @@ The section numbers refer to the [exploration notebook](../notebooks/01_initial_
 
 | Question or supplementary topic | Analysis | Calculation |
 | --- | --- | --- |
-| Q1 | Notebook 04 §2 | Sum regional totals for each month from January 2020 to December 2025. Compare peak months and changes in the [national series](../data/processed/national_monthly.csv). |
-| Q2 | Notebook 03 §5 and Notebook 04 §3 | Divide June–August counts by calendar-year totals for each measure and multiply by 100. Rank the [regional shares](../data/processed/regional_summer.csv) from highest to lowest within each year and measure, then compare years. |
-| Q3 | Notebook 04 §3 | Count the region-years with a strictly positive nights share minus arrivals share, using all 126 unrounded pairs. |
-| Q4 | Notebook 04 §5.1 | Sum nights across Italy separately for domestic and foreign guests. Average each calendar month’s ratio to its own group’s annual monthly mean over 2022–2025. |
+| Q2 | Notebook 04 §2 | Sum regional totals for each month from January 2020 to December 2025. Compare peak months and changes in the [national series](../data/processed/national_monthly.csv). |
+| Q3 | Notebook 03 §5 and Notebook 04 §3 | Divide June–August counts by calendar-year totals for each measure and multiply by 100. Rank the [regional shares](../data/processed/regional_summer.csv) from highest to lowest within each year and measure, then compare years. |
+| Q4 | Notebook 04 §3 | Count the region-years with a strictly positive nights share minus arrivals share, using all 126 unrounded pairs. |
+| Q5 | Notebook 04 §5.1 | Sum nights across Italy separately for domestic and foreign guests. Average each calendar month’s ratio to its own group’s annual monthly mean over 2022–2025. |
 | Regional residence comparison | Notebook 04 §5.2 | Compare the groups’ mean annual summer shares by region over 2022–2025. |
 | Regional profiles | Notebook 04 §4.1 | Monthly nights divided by the region’s monthly mean for the same year, then averaged by calendar month for Lombardia, Liguria and Puglia |
 | [Winter](../data/processed/winter_nights.csv) | Notebook 04 §4.4 and Notebook 05 §4 | December–February nights and 100 × those nights / July–June nights. Winter 2020/21 runs from December 2020 through February 2021 within July 2020–June 2021. |

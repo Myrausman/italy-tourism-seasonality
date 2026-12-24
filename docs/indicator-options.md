@@ -1,13 +1,13 @@
 # Measuring tourism seasonality · Decisions and alternatives
 
-The [revised questions](../README.md#current-research-questions) use national monthly trends for Q1, regional summer shares for Q2–Q3 and national monthly overnight indices by residence for Q4. The original numbering below records the earlier design. Regional profiles, winter and evenness remain supplementary. See [Exercise 8](../exercises/08-research-questions.pdf).
+The [revised questions](../README.md#current-research-questions) use national monthly trends for Q2, regional summer shares for Q3–Q4 and national monthly overnight indices by residence for Q5. The original numbering below records the earlier design. Regional profiles, winter and evenness remain supplementary. See [Exercise 8](../exercises/08-research-questions.pdf).
 
 ## Decisions recorded on 16 December 2026
 
 | Decision | Choice for the original four research questions |
 | --- | --- |
 | Study period | 2020–2025, with a separate 2022–2025 comparison using the same definitions |
-| Summer share | Separate June–August shares of annual guest arrivals and annual nights for Q1 |
+| Summer share | Separate June–August shares of annual guest arrivals and annual nights for Q2 |
 | Coastal cases | Compare Lombardia with Liguria and Puglia individually |
 | Winter | Continuous December–February seasons, with shares based on July–June nights |
 | Evenness | Coefficient of variation (CV) of monthly overnight stays from January through December of each year |
@@ -99,7 +99,7 @@ Apply the same definitions to both windows. Report whether rankings or interpret
 
 The national series sums the 21 regions separately for each residence group. August recorded the most nights in all six years. In 2022 and 2023 arrivals peaked in July, so the timing of check-ins alone would place the peak in overnight demand a month early. A stay can cross a month boundary, and the sources cannot link a guest’s arrival with their individual nights.
 
-For Q2 and Q3, the two heatmaps use the same scale and regional ordering. From 2022 through 2025, Calabria and Sardegna recorded over 60% of annual nights in June–August every year. Lazio remained below 34% throughout those years.
+For Q3 and Q4, the two heatmaps use the same scale and regional ordering. From 2022 through 2025, Calabria and Sardegna recorded over 60% of annual nights in June–August every year. Lazio remained below 34% throughout those years.
 
 ### Comparing the shape of the year
 

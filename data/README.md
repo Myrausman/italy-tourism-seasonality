@@ -44,7 +44,7 @@ In [Exercise 2](../exercises/02-ckan.pdf), searches of the Italian CKAN catalogu
 
 Use the relevant source line below and replace the bracketed text with the actual charting tool and any changes. For a chart combining both Eurostat tables, include both DOIs. Keep the licence link in the PDF.
 
-For comparisons of arrivals and nights in Q1–Q3, include both the ISTAT arrivals and Eurostat regional nights credits.
+For comparisons of arrivals and nights in Q2–Q4, include both the ISTAT arrivals and Eurostat regional nights credits.
 
 - **Regional arrivals** — ISTAT, [monthly guest arrivals](https://www.istat.it/informazioni-sulla-rilevazione/movimento-dei-clienti-negli-esercizi-ricettivi/), `122_54_DF_DCSC_TUR_3`, accessed 17 December 2026 · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) · [Changes] · Chart by Maira Usman using [tool].
 - **Regional nights** — Eurostat, [10.2908/TOUR_OCC_NIN2M](https://doi.org/10.2908/TOUR_OCC_NIN2M), accessed 16 December 2026 · [Eurostat reuse policy](https://ec.europa.eu/eurostat/web/main/help/copyright-notice) · Retrieved with OpenSDMX · Chart by Maira Usman using [tool].
