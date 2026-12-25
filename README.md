@@ -1,6 +1,6 @@
 # Beyond Summer: Visualizing Tourism Seasonality Across Italian Regions (2020–2025)
 
-**[Watch Beyond Summer (90 seconds)](https://raw.githubusercontent.com/Myrausman/italy-tourism-seasonality/main/exercises/09-alternative-output/beyond-summer-seasons.mp4)** · [Video story and script](exercises/09-video-story-and-script.pdf) · [English captions](exercises/09-alternative-output/seasons.srt) · [10 exercise PDFs](exercises/README.md)
+**[Open the interactive report](https://myrausman.github.io/italy-tourism-seasonality/)** · **[Watch Beyond Summer (90 seconds)](https://raw.githubusercontent.com/Myrausman/italy-tourism-seasonality/main/exercises/09-alternative-output/beyond-summer-seasons.mp4)** · [Video story and script](exercises/09-video-story-and-script.pdf) · [English captions](exercises/09-alternative-output/seasons.srt) · [10 exercise PDFs](exercises/README.md)
 
 Individual Data Visualization project · MSc in Data Science · University of Milano-Bicocca · 2026/27
 
